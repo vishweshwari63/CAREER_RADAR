@@ -1,0 +1,812 @@
+{
+    "generated_at": "2026-12-05T04:20:00.887858+00:00",
+    "database_modified": false,
+    "total_excluded_from_new_import": 23,
+    "not_relevant_count": 12,
+    "existing_database_record_count": 5,
+    "eligibility_review_held_count": 6,
+    "not_relevant": [
+        {
+            "company": "CubenSquare",
+            "company_id": 795,
+            "role": "Data Science Internship",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "0–0 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "HTML",
+                "CSS",
+                "AWS",
+                "Machine Learning",
+                "Artificial Intelligence",
+                "Git"
+            ],
+            "job_url": "https://cubensquare.com/datascience-internship/",
+            "application_url": "https://cubensquare.com/datascience-internship/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (cubensquare.com)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (it training, combo courses)"
+            ]
+        },
+        {
+            "company": "CubenSquare",
+            "company_id": 795,
+            "role": "Full Stack Internship",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "React",
+                "Angular",
+                "JavaScript",
+                "Node.js",
+                "SQL",
+                "MySQL",
+                "PostgreSQL",
+                "MongoDB",
+                "HTML",
+                "CSS",
+                "AWS",
+                "Git"
+            ],
+            "job_url": "https://cubensquare.com/full-stack-internship-chennai/",
+            "application_url": "https://cubensquare.com/full-stack-internship-chennai/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (cubensquare.com)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (it training, combo courses)"
+            ]
+        },
+        {
+            "company": "CubenSquare",
+            "company_id": 795,
+            "role": "Internship",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "0–0 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "AWS"
+            ],
+            "job_url": "https://cubensquare.com/internships/",
+            "application_url": "https://cubensquare.com/internships/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (cubensquare.com)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (it training, combo courses, inplant training)"
+            ]
+        },
+        {
+            "company": "CubenSquare",
+            "company_id": 795,
+            "role": "Linux Internship",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "HTML",
+                "CSS",
+                "AWS",
+                "Git"
+            ],
+            "job_url": "https://cubensquare.com/linux-internship/",
+            "application_url": "https://cubensquare.com/linux-internship/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (cubensquare.com)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (it training, combo courses)"
+            ]
+        },
+        {
+            "company": "CubenSquare",
+            "company_id": 795,
+            "role": "Python Internship",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "HTML",
+                "CSS",
+                "AWS",
+                "Git"
+            ],
+            "job_url": "https://cubensquare.com/python-internship-chennai/",
+            "application_url": "https://cubensquare.com/python-internship-chennai/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (cubensquare.com)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (it training, combo courses)"
+            ]
+        },
+        {
+            "company": "Rubixe - AI Company In Chennai",
+            "company_id": 788,
+            "role": "AI Internship Projects",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [],
+            "job_url": "https://rubixe.com/ai-internship-projects",
+            "application_url": "https://rubixe.com/ai-internship-projects",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (rubixe.com)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (book my free consultation, book slot)"
+            ]
+        },
+        {
+            "company": "Tectra Technologies",
+            "company_id": 423,
+            "role": "Graphic Designer Intern",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai, On-site",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "0–0 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Git"
+            ],
+            "job_url": "https://www.tectratechnologies.com/careers/graphic-designer-intern",
+            "application_url": "https://www.tectratechnologies.com/careers/business-development-intern",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (tectratechnologies.com)",
+            "verification_status": "EXCLUDED_UNRELATED_ROLE",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Unrelated design role excluded from software engineering shortlist"
+            ]
+        },
+        {
+            "company": "Vestel Telecom Services",
+            "company_id": 507,
+            "role": "Inplant Training / Internship",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Git"
+            ],
+            "job_url": "https://vestel.co.in/inplant-training-internship/",
+            "application_url": "https://vestel.co.in/inplant-training-internship/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (vestel.co.in)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (inplant training)"
+            ]
+        },
+        {
+            "company": "FIIT",
+            "company_id": 557,
+            "role": "Supervised Experiential Internships",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 99,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [],
+            "job_url": "http://www.fiit.co.in/internships",
+            "application_url": "http://www.fiit.co.in/internships",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (fiit.co.in)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (campuses)"
+            ]
+        },
+        {
+            "company": "Syncfusion Software Private Limited",
+            "company_id": 2,
+            "role": "Motion Graphics Designer",
+            "classification": "NOT_RELEVANT",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 99,
+            "experience": "0–1 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Git"
+            ],
+            "job_url": "https://www.syncfusion.com/careers/motion-graphics-designer/",
+            "application_url": "https://www.syncfusion.com/careers/motion-graphics-designer/apply/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (syncfusion.com)",
+            "verification_status": "EXCLUDED_UNRELATED_ROLE",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Unrelated design role excluded from software engineering shortlist"
+            ]
+        },
+        {
+            "company": "Techvolt Software",
+            "company_id": 44,
+            "role": "Final Year Students Internship",
+            "classification": "NOT_RELEVANT",
+            "location": "Coimbatore",
+            "city": "Coimbatore",
+            "priority_rank": 5,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "Node.js",
+                "MongoDB",
+                "Machine Learning",
+                "Git"
+            ],
+            "job_url": "https://www.techvoltcoimbatore.com/final-year-internship-coimbatore.php",
+            "application_url": "https://www.techvoltcoimbatore.com/final-year-internship-coimbatore.php",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (techvoltcoimbatore.com)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role (final year students, internship with placement)"
+            ]
+        },
+        {
+            "company": "Live Stream Technologies",
+            "company_id": 54,
+            "role": "Internships",
+            "classification": "NOT_RELEVANT",
+            "location": "Coimbatore",
+            "city": "Coimbatore",
+            "priority_rank": 5,
+            "role_priority": 99,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "React",
+                "SQL",
+                "MySQL",
+                "AWS",
+                "Machine Learning",
+                "Artificial Intelligence"
+            ],
+            "job_url": "https://livestreamtechnologies.co.in/final-year-internship-coimbatore.php",
+            "application_url": "https://livestreamtechnologies.co.in/final-year-internship-coimbatore.php",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (livestreamtechnologies.co.in)",
+            "verification_status": "EXCLUDED_TRAINING_AD",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Training institute / paid course / student inquiry advertisement rather than employer role"
+            ]
+        }
+    ],
+    "existing_database_records": [
+        {
+            "company": "Syncfusion Software Private Limited",
+            "company_id": 2,
+            "role": ".NET Developer (Fresher)",
+            "classification": "EXISTING_DATABASE_RECORD",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 1,
+            "experience": "0–1 years",
+            "graduation_eligibility": {
+                "status": "INELIGIBLE_GRAD_YEAR",
+                "target_year": 2026,
+                "extracted_years": [
+                    "2023 graduates"
+                ],
+                "reason": "Restricted to [2023] graduates; candidate is 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "React",
+                "Angular",
+                "JavaScript",
+                "SQL",
+                "AWS",
+                "Azure",
+                "C#",
+                "C++",
+                "Git",
+                "Vue"
+            ],
+            "job_url": "https://www.syncfusion.com/careers/dotnet-developer-fresher/",
+            "application_url": "https://www.syncfusion.com/careers/dotnet-developer-fresher/apply/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (syncfusion.com)",
+            "verification_status": "ALREADY_IN_DATABASE",
+            "already_in_db": true,
+            "existing_db_record_id": "CR-00005",
+            "ats_platform": "Custom",
+            "reasons": [
+                "Already registered in PostgreSQL as CR-00005",
+                "Restricted to [2023] graduates; candidate is 2026 batch"
+            ]
+        },
+        {
+            "company": "Syncfusion Software Private Limited",
+            "company_id": 2,
+            "role": "Software Developer Coordinator",
+            "classification": "EXISTING_DATABASE_RECORD",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 1,
+            "experience": "0–1 years",
+            "graduation_eligibility": {
+                "status": "INELIGIBLE_GRAD_YEAR",
+                "target_year": 2026,
+                "extracted_years": [
+                    "2021 graduates",
+                    "2023 graduates"
+                ],
+                "reason": "Restricted to [2021, 2023] graduates; candidate is 2026 batch"
+            },
+            "skills": [],
+            "job_url": "https://www.syncfusion.com/careers/software-developer-coordinator/",
+            "application_url": "https://www.syncfusion.com/careers/software-developer-coordinator/apply/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (syncfusion.com)",
+            "verification_status": "ALREADY_IN_DATABASE",
+            "already_in_db": true,
+            "existing_db_record_id": "CR-00011",
+            "ats_platform": "Custom",
+            "reasons": [
+                "Already registered in PostgreSQL as CR-00011",
+                "Restricted to [2021, 2023] graduates; candidate is 2026 batch"
+            ]
+        },
+        {
+            "company": "Syncfusion Software Private Limited",
+            "company_id": 2,
+            "role": "Testing Engineer (Fresher)",
+            "classification": "EXISTING_DATABASE_RECORD",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 3,
+            "experience": "0–1 years",
+            "graduation_eligibility": {
+                "status": "INELIGIBLE_GRAD_YEAR",
+                "target_year": 2026,
+                "extracted_years": [
+                    "2023 graduates"
+                ],
+                "reason": "Restricted to [2023] graduates; candidate is 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "Python",
+                "Selenium",
+                "C++"
+            ],
+            "job_url": "https://www.syncfusion.com/careers/testing-engineer-fresher/",
+            "application_url": "https://www.syncfusion.com/careers/testing-engineer-fresher/apply/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (syncfusion.com)",
+            "verification_status": "ALREADY_IN_DATABASE",
+            "already_in_db": true,
+            "existing_db_record_id": "CR-00007",
+            "ats_platform": "Custom",
+            "reasons": [
+                "Already registered in PostgreSQL as CR-00007",
+                "Restricted to [2023] graduates; candidate is 2026 batch"
+            ]
+        },
+        {
+            "company": "Syncfusion Software Private Limited",
+            "company_id": 2,
+            "role": "UI Designer",
+            "classification": "EXISTING_DATABASE_RECORD",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 99,
+            "experience": "0–1 years",
+            "graduation_eligibility": {
+                "status": "INELIGIBLE_GRAD_YEAR",
+                "target_year": 2026,
+                "extracted_years": [
+                    "2022 graduates",
+                    "2023 graduates"
+                ],
+                "reason": "Restricted to [2022, 2023] graduates; candidate is 2026 batch"
+            },
+            "skills": [],
+            "job_url": "https://www.syncfusion.com/careers/ui-designer/",
+            "application_url": "https://www.syncfusion.com/careers/ui-designer/apply/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (syncfusion.com)",
+            "verification_status": "ALREADY_IN_DATABASE",
+            "already_in_db": true,
+            "existing_db_record_id": "CR-00010",
+            "ats_platform": "Custom",
+            "reasons": [
+                "Already registered in PostgreSQL as CR-00010",
+                "Restricted to [2022, 2023] graduates; candidate is 2026 batch",
+                "Unrelated design role (not software engineering)"
+            ]
+        },
+        {
+            "company": "Syncfusion Software Private Limited",
+            "company_id": 2,
+            "role": "UX Designer",
+            "classification": "EXISTING_DATABASE_RECORD",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 99,
+            "experience": "0–1 years",
+            "graduation_eligibility": {
+                "status": "INELIGIBLE_GRAD_YEAR",
+                "target_year": 2026,
+                "extracted_years": [
+                    "2022 graduates",
+                    "2023 graduates"
+                ],
+                "reason": "Restricted to [2022, 2023] graduates; candidate is 2026 batch"
+            },
+            "skills": [
+                "Git"
+            ],
+            "job_url": "https://www.syncfusion.com/careers/ux-designer/",
+            "application_url": "https://www.syncfusion.com/careers/ux-designer/apply/",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (syncfusion.com)",
+            "verification_status": "ALREADY_IN_DATABASE",
+            "already_in_db": true,
+            "existing_db_record_id": "CR-00009",
+            "ats_platform": "Custom",
+            "reasons": [
+                "Already registered in PostgreSQL as CR-00009",
+                "Restricted to [2022, 2023] graduates; candidate is 2026 batch",
+                "Unrelated design role (not software engineering)"
+            ]
+        }
+    ],
+    "held_for_manual_review": [
+        {
+            "company": "Shiash Info Solutions Private Limited",
+            "company_id": 207,
+            "role": "Internship",
+            "classification": "ELIGIBILITY_REVIEW",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 1,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [],
+            "job_url": "https://www.shiash.com/internship.php",
+            "application_url": "https://www.shiash.com/internship.php",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (shiash.com)",
+            "verification_status": "MANUAL_REVIEW_ELIGIBILITY",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Description mentions training workshops / learning centre; confirm unpaid vs paid employment"
+            ]
+        },
+        {
+            "company": "Soft Suave Technologies",
+            "company_id": 420,
+            "role": "Apply Now : Trainee - Software Engineer",
+            "classification": "ELIGIBILITY_REVIEW",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 2,
+            "experience": "0–2 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [],
+            "job_url": "https://www.softsuave.com/softsuave-career?role=trainee-se",
+            "application_url": "https://www.softsuave.com/softsuave-career?role=trainee-se",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (softsuave.com)",
+            "verification_status": "MANUAL_REVIEW_ELIGIBILITY",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Posting contains explicit gender restriction requiring manual verification"
+            ]
+        },
+        {
+            "company": "CODEWORK Pvt Ltd",
+            "company_id": 429,
+            "role": "Kickstart Your Career with Our Internship Program",
+            "classification": "ELIGIBILITY_REVIEW",
+            "location": "Chennai",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "Not specified",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Git"
+            ],
+            "job_url": "https://codework.ai/internship",
+            "application_url": "https://codework.ai/internship",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (codework.ai)",
+            "verification_status": "MANUAL_REVIEW_ELIGIBILITY",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Description mentions training workshops / learning centre; confirm unpaid vs paid employment"
+            ]
+        },
+        {
+            "company": "Tectra Technologies",
+            "company_id": 423,
+            "role": "UI/UX Developer Intern",
+            "classification": "ELIGIBILITY_REVIEW",
+            "location": "Chennai, On-site",
+            "city": "Chennai",
+            "priority_rank": 2,
+            "role_priority": 4,
+            "experience": "0–0 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Git"
+            ],
+            "job_url": "https://www.tectratechnologies.com/careers/ui-ux-developer-intern",
+            "application_url": "https://www.tectratechnologies.com/careers/graphic-designer-intern",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (tectratechnologies.com)",
+            "verification_status": "MANUAL_REVIEW_ELIGIBILITY",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Listed as unpaid internship",
+                "Extracted application URL (https://www.tectratechnologies.com/careers/graphic-designer-intern) differs from job URL (https://www.tectratechnologies.com/careers/ui-ux-developer-intern)"
+            ]
+        },
+        {
+            "company": "GegoSoft Technologies",
+            "company_id": 286,
+            "role": "Web Developer – Fresher",
+            "classification": "ELIGIBILITY_REVIEW",
+            "location": "Madurai",
+            "city": "Madurai",
+            "priority_rank": 6,
+            "role_priority": 1,
+            "experience": "0–0 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "React",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Git"
+            ],
+            "job_url": "https://gegosoft.com/careers/web-developer-fresher",
+            "application_url": "https://gegosoft.com/careers/web-developer-fresher",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (gegosoft.com)",
+            "verification_status": "MANUAL_REVIEW_ELIGIBILITY",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Requires Master's degree in Computer Science (candidate holds B.E.)",
+                "Posting dated Jan 19, 2024; verify if still actively hiring for 2026"
+            ]
+        },
+        {
+            "company": "GegoSoft Technologies",
+            "company_id": 286,
+            "role": "PHP Developer – Entry Level",
+            "classification": "ELIGIBILITY_REVIEW",
+            "location": "Madurai",
+            "city": "Madurai",
+            "priority_rank": 6,
+            "role_priority": 3,
+            "experience": "0–0 years",
+            "graduation_eligibility": {
+                "status": "OPEN_OR_UNSPECIFIED",
+                "target_year": 2026,
+                "extracted_years": [],
+                "reason": "No graduation-year restriction blocking 2026 batch"
+            },
+            "skills": [
+                "Java",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Git"
+            ],
+            "job_url": "https://gegosoft.com/careers/php-developer",
+            "application_url": "https://gegosoft.com/careers/php-developer",
+            "employer_url_verified": true,
+            "employer_url_check": "Official employer domain (gegosoft.com)",
+            "verification_status": "MANUAL_REVIEW_ELIGIBILITY",
+            "already_in_db": false,
+            "existing_db_record_id": null,
+            "ats_platform": "Custom",
+            "reasons": [
+                "Requires Master's degree in Computer Science (candidate holds B.E.)",
+                "Posting dated Jan 19, 2024; verify if still actively hiring for 2026"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "generated_at": "2026-12-02T17:01:52.548134+00:00",
+    "total_boards": 1,
+    "successful_boards": 0,
+    "skipped_boards": 1,
+    "failed_boards": 0,
+    "total_jobs_collected": 0,
+    "results": [
+        {
+            "company": "Temenos India Pvt. Ltd.",
+            "platform": "Workday",
+            "status": "RATE_LIMITED",
+            "jobs_collected": 0,
+            "error": "Client error '429 Too Many Requests' for url 'https://temenos.wd103.myworkdayjobs.com/wday/cxs/temenos/Temenoscareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+        }
+    ]
+}

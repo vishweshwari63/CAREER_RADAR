@@ -1,0 +1,31 @@
+{
+    "graduation_year": 2026,
+    "degree": "B.E.",
+    "branch": "Computer Science and Engineering",
+    "experience_years": 0,
+    "experience_months": 0,
+    "skills": [
+        "Java",
+        "Spring Boot",
+        "Python",
+        "React",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "FastAPI",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "Git"
+    ],
+    "preferred_locations": [
+        "Chennai",
+        "Madurai",
+        "Bengaluru",
+        "Coimbatore"
+    ],
+    "preferred_industries": []
+}

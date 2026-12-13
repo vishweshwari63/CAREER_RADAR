@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-12T14:37:52.647230+00:00",
+  "dry_run": false,
+  "database_modified": true,
+  "existing_companies_count": 1,
+  "planned_companies": [
+    {
+      "name": "Aptean",
+      "aliases": [
+        "aptean india",
+        "aptean software"
+      ],
+      "city": "Bengaluru",
+      "website": "https://www.aptean.com/",
+      "career_url": "https://careers.aptean.com/jobs/locations/city/Bengaluru",
+      "ats_platform": "iCIMS",
+      "verification_status": "CAREER_PAGE_FOUND",
+      "monitoring_enabled": true,
+      "sources_count": 2
+    },
+    {
+      "name": "Remnow Solutions",
+      "aliases": [
+        "remnow"
+      ],
+      "city": "Madurai",
+      "website": "https://remnow.co.in/",
+      "career_url": "https://remnow.co.in/careers",
+      "ats_platform": "Custom",
+      "verification_status": "NO_CAREER_PAGE_FOUND",
+      "monitoring_enabled": true,
+      "sources_count": 1
+    }
+  ],
+  "reused_existing_companies": [
+    {
+      "company_id": 10,
+      "existing_name": "LTIMindtree Limited",
+      "candidate_name": "LTM",
+      "reason": "Matched existing company name (id=10, name=LTIMindtree Limited)"
+    }
+  ],
+  "planned_sources": [
+    {
+      "company": "Aptean",
+      "company_id": 11,
+      "source_url": "https://careers.aptean.com/jobs/locations/city/Madurai",
+      "source_type": "LOCATION_CAREER_PAGE",
+      "location_filter": "Madurai",
+      "ats_platform": "iCIMS",
+      "extraction_status": "ACTIVE",
+      "last_discovered_job_count": 1,
+      "monitoring_enabled": true
+    },
+    {
+      "company": "Aptean",
+      "company_id": 11,
+      "source_url": "https://careers.aptean.com/jobs/locations/city/Bengaluru",
+      "source_type": "LOCATION_CAREER_PAGE",
+      "location_filter": "Bengaluru",
+      "ats_platform": "iCIMS",
+      "extraction_status": "ACTIVE",
+      "last_discovered_job_count": 13,
+      "monitoring_enabled": true
+    },
+    {
+      "company": "Remnow Solutions",
+      "company_id": 12,
+      "source_url": "https://remnow.co.in/careers",
+      "source_type": "CAREER_PAGE",
+      "location_filter": "Madurai",
+      "ats_platform": "Custom",
+      "extraction_status": "NO_OPEN_ROLES",
+      "last_discovered_job_count": 0,
+      "monitoring_enabled": true
+    },
+    {
+      "company": "LTM",
+      "company_id": 10,
+      "source_url": "https://www.ltm.com/india-careers",
+      "source_type": "CAREER_HUB",
+      "location_filter": "India",
+      "ats_platform": "Custom",
+      "extraction_status": "CAREER_HUB",
+      "last_discovered_job_count": 0,
+      "monitoring_enabled": true
+    },
+    {
+      "company": "LTM",
+      "company_id": 10,
+      "source_url": "https://ltimindtree.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/search=Fullstack&geo=India",
+      "source_type": "ATS_PORTAL",
+      "location_filter": "India",
+      "ats_platform": "RippleHire",
+      "extraction_status": "EXTRACTION_FAILED",
+      "last_discovered_job_count": 0,
+      "monitoring_enabled": true
+    }
+  ]
+}

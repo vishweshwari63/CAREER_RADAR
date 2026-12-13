@@ -1,0 +1,1552 @@
+[
+    {
+        "company": "Wondersoft Private Limited",
+        "job_title": "Technical Support",
+        "source_url": "https://www.wondersoft.com/career/technical-support/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Wondersoft Private Limited",
+        "job_title": "Data & Database Lead",
+        "source_url": "https://www.wondersoft.com/career/data-database-lead/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 8,
+        "experience_max_years": 12,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "mysql",
+            "postgresql",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws"
+        ],
+        "skill_match_score": 83,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Wondersoft Private Limited",
+        "job_title": "Solution Architect",
+        "source_url": "https://www.wondersoft.com/career/solution-architect/",
+        "opportunity_type": "employment",
+        "eligibility": "REVIEW_REQUIRED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "java",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "System Engineer",
+        "source_url": "https://www.syncfusion.com/careers/wp-content/uploads/sites/16/2026/11/System-Engineer-November-2026.pdf",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 5,
+        "experience_max_years": null,
+        "accepted_graduation_years": [
+            2018,
+            2019,
+            2020,
+            2021
+        ],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "python"
+        ],
+        "missing_skills": [
+            "machinelearning"
+        ],
+        "skill_match_score": 50,
+        "reasons": [
+            "Accepts graduation years [2018, 2019, 2020, 2021], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": ".NET Developer (Fresher)",
+        "source_url": "https://www.syncfusion.com/careers/dotnet-developer-fresher/",
+        "opportunity_type": "employment",
+        "eligibility": "FRESHER",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 0,
+        "experience_max_years": 1,
+        "accepted_graduation_years": [
+            2023
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "git",
+            "java",
+            "javascript",
+            "python",
+            "react",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure",
+            "c#",
+            "c++",
+            "vue"
+        ],
+        "skill_match_score": 58,
+        "reasons": [
+            "Accepts graduation years [2023], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": ".NET Developer (Experience)",
+        "source_url": "https://www.syncfusion.com/careers/dotnet-developer-experience/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 1,
+        "experience_max_years": 3,
+        "accepted_graduation_years": [
+            2019,
+            2022
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "git",
+            "java",
+            "javascript",
+            "python",
+            "react",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure",
+            "c#",
+            "c++",
+            "net",
+            "vue"
+        ],
+        "skill_match_score": 54,
+        "reasons": [
+            "Accepts graduation years [2019, 2022], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Testing Engineer (Fresher)",
+        "source_url": "https://www.syncfusion.com/careers/testing-engineer-fresher/",
+        "opportunity_type": "employment",
+        "eligibility": "FRESHER",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 0,
+        "experience_max_years": 1,
+        "accepted_graduation_years": [
+            2023
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "java",
+            "python"
+        ],
+        "missing_skills": [
+            "c++",
+            "selenium"
+        ],
+        "skill_match_score": 50,
+        "reasons": [
+            "Accepts graduation years [2023], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Testing Engineer (Experience)",
+        "source_url": "https://www.syncfusion.com/careers/testing-engineer-experience/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 1,
+        "experience_max_years": 3,
+        "accepted_graduation_years": [
+            2019,
+            2022
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "java",
+            "python"
+        ],
+        "missing_skills": [
+            "c++",
+            "selenium"
+        ],
+        "skill_match_score": 50,
+        "reasons": [
+            "Accepts graduation years [2019, 2022], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "UX Designer",
+        "source_url": "https://www.syncfusion.com/careers/ux-designer/",
+        "opportunity_type": "employment",
+        "eligibility": "FRESHER",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 0,
+        "experience_max_years": 1,
+        "accepted_graduation_years": [
+            2022,
+            2023
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Accepts graduation years [2022, 2023], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "UI Designer",
+        "source_url": "https://www.syncfusion.com/careers/ui-designer/",
+        "opportunity_type": "employment",
+        "eligibility": "FRESHER",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 0,
+        "experience_max_years": 1,
+        "accepted_graduation_years": [
+            2022,
+            2023
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [],
+        "missing_skills": [],
+        "skill_match_score": null,
+        "reasons": [
+            "Accepts graduation years [2022, 2023], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Software Developer Coordinator",
+        "source_url": "https://www.syncfusion.com/careers/software-developer-coordinator/",
+        "opportunity_type": "employment",
+        "eligibility": "FRESHER",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 0,
+        "experience_max_years": 1,
+        "accepted_graduation_years": [
+            2021,
+            2023
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [],
+        "missing_skills": [],
+        "skill_match_score": null,
+        "reasons": [
+            "Accepts graduation years [2021, 2023], but candidate graduated in 2026"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Technical Trainer",
+        "source_url": "https://www.syncfusion.com/careers/technical-trainer/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 5,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "java",
+            "javascript",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "c#",
+            "c++"
+        ],
+        "skill_match_score": 67,
+        "reasons": [
+            "Requires at least 5 years of experience"
+        ],
+        "branch_match": null
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Technical Writer",
+        "source_url": "https://www.syncfusion.com/careers/technical-writer/",
+        "opportunity_type": "employment",
+        "eligibility": "REVIEW_REQUIRED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [
+            2018,
+            2019,
+            2020
+        ],
+        "location": "Chennai, India I’m Interested",
+        "preferred_location_match": false,
+        "matching_skills": [],
+        "missing_skills": [],
+        "skill_match_score": null,
+        "reasons": [
+            "Graduation restriction conflicts with other eligibility evidence"
+        ]
+    },
+    {
+        "company": "Codeboard Technology Private Limited.",
+        "job_title": "Oracle Data Integrator Developer",
+        "source_url": "https://codeboardtech.com/wp-content/uploads/2026/05/ODI-Developer_-JD.pdf",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 3,
+        "experience_max_years": 3,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "mysql",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Codeboard Technology Private Limited.",
+        "job_title": "Appian Low-Code Senior Developer (Banking",
+        "source_url": "https://codeboardtech.com/wp-content/uploads/2026/05/Appian-Low-Code-Senior-Developer-Banking-Domain.pdf",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 3,
+        "experience_max_years": 6,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [],
+        "missing_skills": [],
+        "skill_match_score": null,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "UI Developer",
+        "source_url": "https://www.techtreeit.com/jobs/ui-developer/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 1,
+        "experience_max_years": 3,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "css",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "typescript"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "Associate QA Engineer",
+        "source_url": "https://www.techtreeit.com/jobs/associate-qa-engineer/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 1,
+        "experience_max_years": 2,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "java",
+            "javascript",
+            "sql"
+        ],
+        "missing_skills": [
+            "selenium"
+        ],
+        "skill_match_score": 83,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "Associate Business Consultant",
+        "source_url": "https://www.techtreeit.com/jobs/business-consultant-2/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "Belgaum/Bangalore, Karnataka",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "Sr. Power Bi Developer",
+        "source_url": "https://www.techtreeit.com/jobs/sr-power-bi-developer-2/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 4,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "SQL Developer",
+        "source_url": "https://www.techtreeit.com/jobs/sql-developer/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "mysql",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "mongodb"
+        ],
+        "skill_match_score": 83,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "Product Engineer – Android",
+        "source_url": "https://www.techtreeit.com/jobs/product-engineer-android/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 3,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "Belgaum/Bangalore, Karnataka",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "java",
+            "react",
+            "sql"
+        ],
+        "missing_skills": [
+            "c++"
+        ],
+        "skill_match_score": 83,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "Associate Product Engineer – Java",
+        "source_url": "https://www.techtreeit.com/jobs/associate-product-engineer-java/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "java",
+            "javascript",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "Senior Product Engineer – Java",
+        "source_url": "https://www.techtreeit.com/jobs/senior-product-engineer-java/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 5,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "css",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "springboot",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "job_title": "Product Engineer – Java",
+        "source_url": "https://www.techtreeit.com/jobs/product-engineer-java/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "java",
+            "javascript",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Full Stack Internship",
+        "source_url": "https://www.nxtlogic.com/full-stack-development-internship-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "css",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "mysql",
+            "postgresql",
+            "python",
+            "react",
+            "springboot",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "mongodb"
+        ],
+        "skill_match_score": 86,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Software Testing & Selenium Internship",
+        "source_url": "https://www.nxtlogic.com/software-testing-selenium-internship-training-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "java"
+        ],
+        "missing_skills": [
+            "selenium"
+        ],
+        "skill_match_score": 67,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "DevOps Engineering Internship",
+        "source_url": "https://www.nxtlogic.com/devops-engineering-internship-training-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "nodejs",
+            "python",
+            "react"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure",
+            "docker"
+        ],
+        "skill_match_score": 57,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Online Internship (Global)",
+        "source_url": "https://www.nxtlogic.com/online-internship-program-for-students",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "python",
+            "react"
+        ],
+        "missing_skills": [
+            "aws"
+        ],
+        "skill_match_score": 75,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Senior Embedded Engineer",
+        "source_url": "https://www.solitontech.com/careers/154",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 3,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Bangalore/Coimbatore/Chennai",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "python"
+        ],
+        "missing_skills": [
+            "c++"
+        ],
+        "skill_match_score": 67,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Strategic Solutions Architect – Semiconductor Design to Test",
+        "source_url": "https://www.solitontech.com/careers/166",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 5,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular"
+        ],
+        "missing_skills": [
+            "c#",
+            "net"
+        ],
+        "skill_match_score": 33,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Forward Deployed Engineer",
+        "source_url": "https://www.solitontech.com/careers/163",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 5,
+        "experience_max_years": 8,
+        "accepted_graduation_years": [],
+        "location": "US - San Jose, CA and Dallas, TX",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "python"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Technical Project Manager",
+        "source_url": "https://www.solitontech.com/careers/165",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 7,
+        "experience_max_years": 12,
+        "accepted_graduation_years": [],
+        "location": "Coimbatore/Bangalore",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "python"
+        ],
+        "missing_skills": [
+            "azure",
+            "c#",
+            "net"
+        ],
+        "skill_match_score": 25,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Hardware & Lab Technician",
+        "source_url": "https://www.solitontech.com/careers/164",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 3,
+        "accepted_graduation_years": [],
+        "location": "schedule calibration, and arrange repair or vendor service when equipment fails",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "FPGA Developer",
+        "source_url": "https://www.solitontech.com/careers/152",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 3,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Coimbatore",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Senior Project Engineer - C#/.NET",
+        "source_url": "https://www.solitontech.com/careers/14",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Bangalore/Coimbatore/Chennai",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "nodejs"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure",
+            "c#",
+            "net"
+        ],
+        "skill_match_score": 33,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Senior Project Engineer - Python",
+        "source_url": "https://www.solitontech.com/careers/134",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Bangalore/Coimbatore",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "mysql",
+            "postgresql",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "mongodb"
+        ],
+        "skill_match_score": 80,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Senior Project Engineer - Full Stack",
+        "source_url": "https://www.solitontech.com/careers/148",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Bangalore/Coimbatore",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "css",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "python",
+            "react"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure"
+        ],
+        "skill_match_score": 80,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Python AI Engineer",
+        "source_url": "https://www.solitontech.com/careers/149",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 3,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Bangalore/Coimbatore",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "fastapi",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure",
+            "docker"
+        ],
+        "skill_match_score": 50,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Software Solutions Architect",
+        "source_url": "https://www.solitontech.com/careers/157",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 12,
+        "experience_max_years": 15,
+        "accepted_graduation_years": [],
+        "location": "Chennai",
+        "preferred_location_match": false,
+        "matching_skills": [],
+        "missing_skills": [
+            "c#",
+            "c++",
+            "net"
+        ],
+        "skill_match_score": 0,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Sales Executive",
+        "source_url": "https://www.solitontech.com/careers/168",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Bangalore/Coimbatore",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "Senior Project Engineer  - Labview",
+        "source_url": "https://www.solitontech.com/careers/145",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 2,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Bangalore/Coimbatore",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "nodejs",
+            "python"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure"
+        ],
+        "skill_match_score": 60,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "job_title": "System Administrator",
+        "source_url": "https://www.solitontech.com/careers/160",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 1,
+        "experience_max_years": 5,
+        "accepted_graduation_years": [],
+        "location": "Coimbatore",
+        "preferred_location_match": false,
+        "matching_skills": [],
+        "missing_skills": [],
+        "skill_match_score": null,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Vital Hosting India Private Limited",
+        "job_title": "PHP Developer - Vital Hosting",
+        "source_url": "https://vitalhosting.in/careers/php-developer/",
+        "opportunity_type": "employment",
+        "eligibility": "EXPERIENCED",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 1,
+        "experience_max_years": 1,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "java",
+            "javascript"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Talent Identification",
+        "source_url": "https://www.syncfusion.com/careers/internship/",
+        "opportunity_type": "unknown",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 0,
+        "experience_max_years": 0,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Not confirmed as a specific job or opportunity"
+        ]
+    },
+    {
+        "company": "Infosys Limited",
+        "job_title": "Internships",
+        "source_url": "https://www.infosys.com/careers/internships.html",
+        "opportunity_type": "unknown",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git"
+        ],
+        "missing_skills": [
+            "machinelearning"
+        ],
+        "skill_match_score": 50,
+        "reasons": [
+            "Not confirmed as a specific job or opportunity"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Internships for B.E / B.Tech (CSE/IT) Students in Coimbatore",
+        "source_url": "https://www.nxtlogic.com/internships-for-be-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "POTENTIAL_MATCH",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "css",
+            "git",
+            "html",
+            "java",
+            "mysql",
+            "nodejs",
+            "python",
+            "react",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "azure",
+            "docker",
+            "machinelearning",
+            "mongodb"
+        ],
+        "skill_match_score": 67,
+        "reasons": [
+            "Degree and branch requirements match, but internship eligibility needs verification"
+        ],
+        "branch_match": true
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Internships for ECE / EEE Students",
+        "source_url": "https://www.nxtlogic.com/internships-for-ece-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "python"
+        ],
+        "missing_skills": [
+            "aws"
+        ],
+        "skill_match_score": 67,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Internships for B.Sc / BCA / MSc / MCA",
+        "source_url": "https://www.nxtlogic.com/internships-for-bsc-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "FRESHER",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": 0,
+        "experience_max_years": 0,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "git",
+            "html",
+            "java",
+            "python",
+            "react",
+            "sql"
+        ],
+        "missing_skills": [
+            "machinelearning",
+            "selenium"
+        ],
+        "skill_match_score": 78,
+        "reasons": [
+            "Candidate degree does not match extracted qualifications"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Internship for B.Com / BBA / MBA Students",
+        "source_url": "https://www.nxtlogic.com/internships-for-bcom-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "python"
+        ],
+        "missing_skills": [
+            "aws"
+        ],
+        "skill_match_score": 67,
+        "reasons": [
+            "Candidate degree does not match extracted qualifications"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Internships for Diploma Students",
+        "source_url": "https://www.nxtlogic.com/internships-for-diploma-in-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "html",
+            "java",
+            "python"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Candidate degree does not match extracted qualifications"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Internship Training with Live Projects (Coimbatore)",
+        "source_url": "https://www.nxtlogic.com/internship-training",
+        "opportunity_type": "training_program",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "fastapi",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "mysql",
+            "nodejs",
+            "python",
+            "react",
+            "sql"
+        ],
+        "missing_skills": [
+            "artificialintelligence",
+            "aws",
+            "docker",
+            "machinelearning",
+            "mongodb"
+        ],
+        "skill_match_score": 69,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "EEE Internship",
+        "source_url": "https://www.nxtlogic.com/internships-for-eee-students-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "python"
+        ],
+        "missing_skills": [
+            "c++"
+        ],
+        "skill_match_score": 67,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "B.Tech Software Engineering Internship",
+        "source_url": "https://www.nxtlogic.com/internships-for-btech-students-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "POTENTIAL_MATCH",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "angular",
+            "css",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "mysql",
+            "nodejs",
+            "postgresql",
+            "python",
+            "react",
+            "springboot",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "c++",
+            "docker",
+            "machinelearning",
+            "mongodb",
+            "selenium"
+        ],
+        "skill_match_score": 68,
+        "reasons": [
+            "Degree and branch requirements match, but internship eligibility needs verification"
+        ],
+        "branch_match": null
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "BBA & MBA Internship Program",
+        "source_url": "https://www.nxtlogic.com/internships-for-bba-mba-students-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Candidate degree does not match extracted qualifications"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "BCA Software Internship",
+        "source_url": "https://www.nxtlogic.com/internships-for-bca-students-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "input",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "mysql",
+            "python",
+            "sql"
+        ],
+        "missing_skills": [],
+        "skill_match_score": 100,
+        "reasons": [
+            "Candidate degree does not match extracted qualifications"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "MSc & MCA Software Internship",
+        "source_url": "https://www.nxtlogic.com/internships-for-msc-mca-students-coimbatore",
+        "opportunity_type": "internship",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "NOT_MATCHING",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "git",
+            "java",
+            "nodejs",
+            "python",
+            "springboot",
+            "sql"
+        ],
+        "missing_skills": [
+            "aws",
+            "docker",
+            "machinelearning",
+            "mongodb",
+            "selenium"
+        ],
+        "skill_match_score": 55,
+        "reasons": [
+            "Candidate degree does not match extracted qualifications"
+        ]
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "job_title": "Internship Training with Live Projects (Coimbatore)",
+        "source_url": "https://www.nxtlogic.com/internship-training.html",
+        "opportunity_type": "training_program",
+        "eligibility": "UNKNOWN",
+        "candidate_match": "REVIEW_REQUIRED",
+        "candidate_graduation_year": 2026,
+        "experience_min_years": null,
+        "experience_max_years": null,
+        "accepted_graduation_years": [],
+        "location": "",
+        "preferred_location_match": false,
+        "matching_skills": [
+            "css",
+            "fastapi",
+            "git",
+            "html",
+            "java",
+            "javascript",
+            "mysql",
+            "nodejs",
+            "python",
+            "react",
+            "sql"
+        ],
+        "missing_skills": [
+            "artificialintelligence",
+            "aws",
+            "docker",
+            "machinelearning",
+            "mongodb"
+        ],
+        "skill_match_score": 69,
+        "reasons": [
+            "Required qualifications could not be established"
+        ]
+    }
+]

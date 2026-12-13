@@ -1,0 +1,675 @@
+{
+    "generated_at": "2026-12-03T15:41:53.485322+00:00",
+    "target_company": {
+        "id": 61,
+        "name": "Changepond Technologies",
+        "website": "https://www.changepond.com/",
+        "career_url": null,
+        "verification_status": "MANUAL_REVIEW",
+        "monitoring_enabled": true
+    },
+    "database_integrity": {
+        "companies_before": 765,
+        "companies_after": 765,
+        "jobs_before": 56,
+        "jobs_after": 56,
+        "db_modified": false
+    },
+    "regression_tests": {
+        "static_company": {
+            "company": "Wondersoft Private Limited",
+            "website": "https://www.wondersoft.com/",
+            "website_accessible": true,
+            "website_status_code": 200,
+            "career_page_found": true,
+            "career_url": "https://www.wondersoft.com/jobs/",
+            "career_urls": [
+                "https://www.wondersoft.com/jobs/"
+            ],
+            "discovered_links": [
+                "https://www.wondersoft.com/jobs/",
+                "https://www.wondersoft.com/careers/"
+            ],
+            "ats_platform": null,
+            "verification_status": "CAREER_PAGE_FOUND",
+            "reason": "Verified career page",
+            "playwright_fallbacks_triggered": 0,
+            "render_errors": []
+        },
+        "ats_company": {
+            "company": "Zuper",
+            "website": "http://www.zuper.co/",
+            "website_accessible": true,
+            "website_status_code": 200,
+            "career_page_found": true,
+            "career_url": "https://www.zuper.co/careers",
+            "career_urls": [
+                "https://www.zuper.co/careers"
+            ],
+            "discovered_links": [
+                "https://www.zuper.co/careers"
+            ],
+            "ats_platform": "Keka",
+            "verification_status": "CAREER_PAGE_FOUND",
+            "reason": "Verified career page",
+            "playwright_fallbacks_triggered": 0,
+            "render_errors": []
+        }
+    },
+    "changepond_career_discovery": {
+        "company": "Changepond Technologies",
+        "website": "https://www.changepond.com/",
+        "website_accessible": true,
+        "website_status_code": 200,
+        "career_page_found": true,
+        "career_url": "https://www.changepond.com/careers/hiring",
+        "career_urls": [
+            "https://www.changepond.com/careers",
+            "https://www.changepond.com/careers/hiring"
+        ],
+        "discovered_links": [
+            "https://www.changepond.com/careers",
+            "https://www.changepond.com/careers/hiring"
+        ],
+        "ats_platform": null,
+        "verification_status": "CAREER_PAGE_FOUND",
+        "reason": "Verified career page",
+        "playwright_fallbacks_triggered": 3,
+        "render_errors": []
+    },
+    "ats_platform_detected": "Custom",
+    "playwright_fallbacks": {
+        "career_discovery": 3,
+        "job_link_discovery": 1,
+        "job_page_verifier": 24,
+        "job_content_extractor": 18,
+        "total_changepond": 46,
+        "total_regression": 0,
+        "render_errors": []
+    },
+    "extraction_summary": {
+        "raw_job_links_discovered": 26,
+        "duplicate_listing_links_skipped": [],
+        "unique_candidate_urls": 24,
+        "verified_page_types": {
+            "CAREER_OR_JOB_LISTING_PAGE": 6,
+            "POSSIBLE_JOB_DETAIL": 18
+        },
+        "target_detail_pages": 18,
+        "jobs_extracted_success": 18,
+        "extraction_failures": [],
+        "normalizer_duplicate_report": {
+            "total_master_records": 18,
+            "total_ats_records": 0,
+            "total_input_records": 18,
+            "unique_records": 18,
+            "normalized_output_records": 18,
+            "duplicate_records": 0,
+            "manual_review_records": 1,
+            "total_duplicate_groups": 0,
+            "groups": []
+        },
+        "database_duplicates_detected": [],
+        "eligibility_breakdown": {
+            "EXPERIENCED": 15,
+            "UNKNOWN": 2,
+            "REVIEW_REQUIRED": 1
+        },
+        "opportunity_type_breakdown": {
+            "EMPLOYMENT": 17,
+            "UNKNOWN": 1
+        }
+    },
+    "extracted_jobs": [
+        {
+            "record_id": "CR-41d93f6f1f68799fe0cfe46f",
+            "job_title": "Senior NOC Engineer – Level 2",
+            "source_url": "https://www.changepond.com/careers/hiring/senior-noc-engineer-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/senior-noc-engineer-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 4,
+            "experience_max_years": 7,
+            "experience_mentions": [
+                "7 years"
+            ],
+            "technologies": [
+                "Python"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 4–7 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 3473
+        },
+        {
+            "record_id": "CR-7c4e489b1503e550989ae365",
+            "job_title": "Backup Engineer – Level 2",
+            "source_url": "https://www.changepond.com/careers/hiring/backup-engineer-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/backup-engineer-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 4,
+            "experience_max_years": 8,
+            "experience_mentions": [
+                "8 years"
+            ],
+            "technologies": [
+                "Python",
+                "AWS",
+                "Azure"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 4–8 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 4028
+        },
+        {
+            "record_id": "CR-98cf802fc89fb8e7726ccfd4",
+            "job_title": "Database Engineer – Level 2",
+            "source_url": "https://www.changepond.com/careers/hiring/database-engineer-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/database-engineer-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 3,
+            "experience_max_years": 5,
+            "experience_mentions": [
+                "5 years"
+            ],
+            "technologies": [
+                "Python",
+                "SQL",
+                "MySQL",
+                "PostgreSQL",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 3–5 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 4938
+        },
+        {
+            "record_id": "CR-462d0a54443f805b685a21c3",
+            "job_title": "Collaboration / DevTools Engineer – Level 2",
+            "source_url": "https://www.changepond.com/careers/hiring/collaboration-devtools-engineer-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/collaboration-devtools-engineer-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 3,
+            "experience_max_years": 5,
+            "experience_mentions": [
+                "5 years"
+            ],
+            "technologies": [
+                "Python",
+                "Docker",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 3–5 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 6655
+        },
+        {
+            "record_id": "CR-1b16c2e211058b89afd8c73c",
+            "job_title": "Digital Workspace Support – L1 / L2",
+            "source_url": "https://www.changepond.com/careers/hiring/digital-workspace-support-l1-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/digital-workspace-support-l1-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 2,
+            "experience_max_years": 4,
+            "experience_mentions": [
+                "4 years"
+            ],
+            "technologies": [
+                "Azure",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "UNKNOWN",
+            "eligibility": "UNKNOWN",
+            "confidence": "LOW",
+            "eligibility_evidence": [
+                "Not identified as a specific employment, internship, or training opportunity"
+            ],
+            "review_status": "MANUAL_REVIEW",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2318
+        },
+        {
+            "record_id": "CR-33dc732dc033820958d5ac2d",
+            "job_title": "Delivery Lead – Technical Operations",
+            "source_url": "https://www.changepond.com/careers/hiring/delivery-lead-technical-operations",
+            "application_url": "https://www.changepond.com/careers/hiring/delivery-lead-technical-operations",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 14,
+            "experience_max_years": 16,
+            "experience_mentions": [
+                "16 years"
+            ],
+            "technologies": [
+                "AWS",
+                "Azure",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 14–16 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 5201
+        },
+        {
+            "record_id": "CR-6588cc186ca3961ecd8d568d",
+            "job_title": "Lead NOC Engineer – Network Operations",
+            "source_url": "https://www.changepond.com/careers/hiring/lead-noc-engineer",
+            "application_url": "https://www.changepond.com/careers/hiring/lead-noc-engineer",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 6,
+            "experience_max_years": 10,
+            "experience_mentions": [
+                "10 years"
+            ],
+            "technologies": [],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 6–10 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2647
+        },
+        {
+            "record_id": "CR-a352d63a7cc12ff0c2c8a461",
+            "job_title": "Network Security Engineer – Mid / Senior Level",
+            "source_url": "https://www.changepond.com/careers/hiring/network-security-engineer-mid-senior",
+            "application_url": "https://www.changepond.com/careers/hiring/network-security-engineer-mid-senior",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": null,
+            "experience_max_years": null,
+            "experience_mentions": [],
+            "technologies": [
+                "Python",
+                "Docker",
+                "AWS",
+                "Azure",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "REVIEW_REQUIRED",
+            "confidence": "LOW",
+            "eligibility_evidence": [
+                "Senior or leadership position requires verification"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2556
+        },
+        {
+            "record_id": "CR-5d9f75a9053349090f24814c",
+            "job_title": "System Engineer – MFT (Managed File Transfer) – Level 2",
+            "source_url": "https://www.changepond.com/careers/hiring/system-engineer-mft-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/system-engineer-mft-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 3,
+            "experience_max_years": 5,
+            "experience_mentions": [
+                "5 years"
+            ],
+            "technologies": [
+                "Python"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 3–5 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 6004
+        },
+        {
+            "record_id": "CR-d627b375e5eb983cd27e94d9",
+            "job_title": "Windows System Engineer – Level 2 Operations",
+            "source_url": "https://www.changepond.com/careers/hiring/windows-system-engineer-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/windows-system-engineer-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 3,
+            "experience_max_years": 5,
+            "experience_mentions": [
+                "5 years"
+            ],
+            "technologies": [
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 3–5 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 3477
+        },
+        {
+            "record_id": "CR-c71b078c9d7de22431c43a8c",
+            "job_title": "Lead Business Analyst – Real-Time Market Data",
+            "source_url": "https://www.changepond.com/careers/hiring/lead-business-analyst-market-data",
+            "application_url": "https://www.changepond.com/careers/hiring/lead-business-analyst-market-data",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 8,
+            "experience_max_years": 8,
+            "experience_mentions": [
+                "8 years",
+                "5+ years"
+            ],
+            "technologies": [
+                "Python",
+                "SQL",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 8–8 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 1914
+        },
+        {
+            "record_id": "CR-33c042d59dc7bd739134e459",
+            "job_title": "Market Data Tester – QA",
+            "source_url": "https://www.changepond.com/careers/hiring/market-data-tester-qa",
+            "application_url": "https://www.changepond.com/careers/hiring/market-data-tester-qa",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": null,
+            "experience_max_years": null,
+            "experience_mentions": [],
+            "technologies": [
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "UNKNOWN",
+            "confidence": "LOW",
+            "eligibility_evidence": [
+                "No reliable eligibility requirement found"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 1722
+        },
+        {
+            "record_id": "CR-2b9a5797bc67ebdf28dec2c6",
+            "job_title": "Linux System Engineer – Level 2 Operations",
+            "source_url": "https://www.changepond.com/careers/hiring/linux-system-engineer-l2",
+            "application_url": "https://www.changepond.com/careers/hiring/linux-system-engineer-l2",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 3,
+            "experience_max_years": 5,
+            "experience_mentions": [
+                "5 years"
+            ],
+            "technologies": [
+                "Python",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 3–5 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 3230
+        },
+        {
+            "record_id": "CR-924d9223033374456731b4d4",
+            "job_title": "Java Engineer",
+            "source_url": "https://www.changepond.com/careers/hiring/java-engineer",
+            "application_url": "https://www.changepond.com/careers/hiring/java-engineer",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 6,
+            "experience_max_years": 15,
+            "experience_mentions": [
+                "15 years"
+            ],
+            "technologies": [
+                "Java",
+                "Spring Boot",
+                "React",
+                "SQL",
+                "PostgreSQL"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 6–15 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2513
+        },
+        {
+            "record_id": "CR-767fa6ca7325935409680b46",
+            "job_title": "DevOps Engineer",
+            "source_url": "https://www.changepond.com/careers/hiring/devops-engineer",
+            "application_url": "https://www.changepond.com/careers/hiring/devops-engineer",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 6,
+            "experience_max_years": 10,
+            "experience_mentions": [
+                "10 years"
+            ],
+            "technologies": [
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 6–10 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2624
+        },
+        {
+            "record_id": "CR-dfd596306451de4eb2dd8462",
+            "job_title": "Linux System Engineer",
+            "source_url": "https://www.changepond.com/careers/hiring/linux-system-engineer",
+            "application_url": "https://www.changepond.com/careers/hiring/linux-system-engineer",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 3,
+            "experience_max_years": 6,
+            "experience_mentions": [
+                "6 years"
+            ],
+            "technologies": [
+                "Python",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 3–6 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2519
+        },
+        {
+            "record_id": "CR-4b859b1b97214f725870f472",
+            "job_title": "Junior Tester",
+            "source_url": "https://www.changepond.com/careers/hiring/junior-tester",
+            "application_url": "https://www.changepond.com/careers/hiring/junior-tester",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 3,
+            "experience_max_years": 5,
+            "experience_mentions": [
+                "5 years",
+                "2 years"
+            ],
+            "technologies": [
+                "Java",
+                "Python",
+                "SQL",
+                "Selenium",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 3–5 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2432
+        },
+        {
+            "record_id": "CR-8732d5178afb49fdebd9dc03",
+            "job_title": "Senior Tester",
+            "source_url": "https://www.changepond.com/careers/hiring/senior-tester",
+            "application_url": "https://www.changepond.com/careers/hiring/senior-tester",
+            "ats_platform": "Custom",
+            "location": "Chennai",
+            "experience_min_years": 6,
+            "experience_max_years": 10,
+            "experience_mentions": [
+                "10 years"
+            ],
+            "technologies": [
+                "Java",
+                "Python",
+                "SQL",
+                "Azure",
+                "Selenium",
+                "Git"
+            ],
+            "required_qualifications": [],
+            "opportunity_type": "EMPLOYMENT",
+            "eligibility": "EXPERIENCED",
+            "confidence": "HIGH",
+            "eligibility_evidence": [
+                "Required experience: 6–10 years"
+            ],
+            "review_status": "PENDING_VERIFICATION",
+            "quality_issues": [],
+            "is_duplicate": false,
+            "duplicate_of": null,
+            "exists_in_db": false,
+            "description_length": 2923
+        }
+    ]
+}

@@ -1,0 +1,710 @@
+{
+    "searches": {
+        "chennai|siruseri|it services & software": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T05:55:53.919745+00:00",
+            "cooldown_until": "2026-12-10T05:55:53.919745+00:00",
+            "pages_fetched": 1,
+            "places_found": 20
+        },
+        "chennai|siruseri|saas & product": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T05:54:18.807817+00:00",
+            "cooldown_until": "2026-12-10T05:54:18.807817+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|sholinganallur|it services & software": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T05:54:18.807817+00:00",
+            "cooldown_until": "2026-12-10T05:54:18.807817+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|sholinganallur|saas & product": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T05:54:18.807817+00:00",
+            "cooldown_until": "2026-12-10T05:54:18.807817+00:00",
+            "pages_fetched": 1,
+            "places_found": 19
+        },
+        "madurai|elcot it park, madurai|it services & software": {
+            "city": "Madurai",
+            "area": "ELCOT IT Park, Madurai",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T05:55:55.143189+00:00",
+            "cooldown_until": "2026-12-10T05:55:55.143189+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "madurai|elcot it park, madurai|saas & product": {
+            "city": "Madurai",
+            "area": "ELCOT IT Park, Madurai",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T05:55:55.143189+00:00",
+            "cooldown_until": "2026-12-10T05:55:55.143189+00:00",
+            "pages_fetched": 2,
+            "places_found": 29
+        },
+        "madurai|vadapalanji it park|it services & software": {
+            "city": "Madurai",
+            "area": "Vadapalanji IT Park",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T05:55:55.143189+00:00",
+            "cooldown_until": "2026-12-10T05:55:55.143189+00:00",
+            "pages_fetched": 2,
+            "places_found": 37
+        },
+        "madurai|vadapalanji it park|saas & product": {
+            "city": "Madurai",
+            "area": "Vadapalanji IT Park",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T05:55:55.143189+00:00",
+            "cooldown_until": "2026-12-10T05:55:55.143189+00:00",
+            "pages_fetched": 1,
+            "places_found": 18
+        },
+        "chennai|siruseri|ai & data analytics": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "AI & Data Analytics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 7
+        },
+        "chennai|siruseri|fintech & banking": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "Fintech & Banking",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 7
+        },
+        "chennai|siruseri|healthcare & healthtech": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "Healthcare & Healthtech",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 10
+        },
+        "chennai|siruseri|automobile & manufacturing": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "Automobile & Manufacturing",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 11
+        },
+        "chennai|siruseri|engineering & electronics": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "Engineering & Electronics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 6
+        },
+        "chennai|siruseri|telecom & consulting": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "Telecom & Consulting",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 2
+        },
+        "chennai|siruseri|startups & tech parks": {
+            "city": "Chennai",
+            "area": "Siruseri",
+            "category": "Startups & Tech Parks",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 28
+        },
+        "chennai|sholinganallur|ai & data analytics": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "AI & Data Analytics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 14
+        },
+        "chennai|sholinganallur|fintech & banking": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "Fintech & Banking",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 18
+        },
+        "chennai|sholinganallur|healthcare & healthtech": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "Healthcare & Healthtech",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 8
+        },
+        "chennai|sholinganallur|automobile & manufacturing": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "Automobile & Manufacturing",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 1
+        },
+        "chennai|sholinganallur|engineering & electronics": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "Engineering & Electronics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 6
+        },
+        "chennai|sholinganallur|telecom & consulting": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "Telecom & Consulting",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 19
+        },
+        "chennai|sholinganallur|startups & tech parks": {
+            "city": "Chennai",
+            "area": "Sholinganallur",
+            "category": "Startups & Tech Parks",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|navalur|it services & software": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|navalur|saas & product": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 23
+        },
+        "chennai|navalur|ai & data analytics": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "AI & Data Analytics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|navalur|fintech & banking": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "Fintech & Banking",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 6
+        },
+        "chennai|navalur|healthcare & healthtech": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "Healthcare & Healthtech",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 17
+        },
+        "chennai|navalur|automobile & manufacturing": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "Automobile & Manufacturing",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 15
+        },
+        "chennai|navalur|engineering & electronics": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "Engineering & Electronics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 13
+        },
+        "chennai|navalur|telecom & consulting": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "Telecom & Consulting",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|navalur|startups & tech parks": {
+            "city": "Chennai",
+            "area": "Navalur",
+            "category": "Startups & Tech Parks",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|kelambakkam|it services & software": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|kelambakkam|saas & product": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 1
+        },
+        "chennai|kelambakkam|ai & data analytics": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "AI & Data Analytics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 7
+        },
+        "chennai|kelambakkam|fintech & banking": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "Fintech & Banking",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 8
+        },
+        "chennai|kelambakkam|healthcare & healthtech": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "Healthcare & Healthtech",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 22
+        },
+        "chennai|kelambakkam|automobile & manufacturing": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "Automobile & Manufacturing",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 1
+        },
+        "chennai|kelambakkam|engineering & electronics": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "Engineering & Electronics",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 1,
+            "places_found": 11
+        },
+        "chennai|kelambakkam|telecom & consulting": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "Telecom & Consulting",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|kelambakkam|startups & tech parks": {
+            "city": "Chennai",
+            "area": "Kelambakkam",
+            "category": "Startups & Tech Parks",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 32
+        },
+        "chennai|perungudi|it services & software": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T06:05:33.596385+00:00",
+            "cooldown_until": "2026-12-10T06:05:33.596385+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|taramani|it services & software": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|taramani|saas & product": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 1,
+            "places_found": 5
+        },
+        "chennai|taramani|ai & data analytics": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "AI & Data Analytics",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 1,
+            "places_found": 2
+        },
+        "chennai|taramani|fintech & banking": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "Fintech & Banking",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 2,
+            "places_found": 24
+        },
+        "chennai|taramani|healthcare & healthtech": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "Healthcare & Healthtech",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 1,
+            "places_found": 9
+        },
+        "chennai|taramani|automobile & manufacturing": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "Automobile & Manufacturing",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|taramani|engineering & electronics": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "Engineering & Electronics",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 1,
+            "places_found": 13
+        },
+        "chennai|taramani|telecom & consulting": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "Telecom & Consulting",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|taramani|startups & tech parks": {
+            "city": "Chennai",
+            "area": "Taramani",
+            "category": "Startups & Tech Parks",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|thoraipakkam|it services & software": {
+            "city": "Chennai",
+            "area": "Thoraipakkam",
+            "category": "IT Services & Software",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|thoraipakkam|saas & product": {
+            "city": "Chennai",
+            "area": "Thoraipakkam",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 1,
+            "places_found": 16
+        },
+        "chennai|thoraipakkam|ai & data analytics": {
+            "city": "Chennai",
+            "area": "Thoraipakkam",
+            "category": "AI & Data Analytics",
+            "last_searched_at": "2026-12-03T06:14:19.904898+00:00",
+            "cooldown_until": "2026-12-10T06:14:19.904898+00:00",
+            "pages_fetched": 2,
+            "places_found": 25
+        },
+        "chennai|perungudi|saas & product": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "SaaS & Product",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|perungudi|ai & data analytics": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "AI & Data Analytics",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 2,
+            "places_found": 28
+        },
+        "chennai|perungudi|fintech & banking": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "Fintech & Banking",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 1,
+            "places_found": 17
+        },
+        "chennai|perungudi|healthcare & healthtech": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "Healthcare & Healthtech",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 2,
+            "places_found": 21
+        },
+        "chennai|perungudi|automobile & manufacturing": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "Automobile & Manufacturing",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|perungudi|engineering & electronics": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "Engineering & Electronics",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 1,
+            "places_found": 7
+        },
+        "chennai|perungudi|telecom & consulting": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "Telecom & Consulting",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 2,
+            "places_found": 40
+        },
+        "chennai|perungudi|startups & tech parks": {
+            "city": "Chennai",
+            "area": "Perungudi",
+            "category": "Startups & Tech Parks",
+            "last_searched_at": "2026-12-03T06:21:45.053974+00:00",
+            "cooldown_until": "2026-12-10T06:21:45.053974+00:00",
+            "pages_fetched": 1,
+            "places_found": 20
+        }
+    },
+    "hubs": {
+        "chennai": {
+            "cooldown_until": "2026-12-10T05:54:18.807817+00:00",
+            "items": [
+                {
+                    "name": "International Tech Park Chennai, Taramani",
+                    "latitude": 12.984803,
+                    "longitude": 80.2460148,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "India Land Tech Park",
+                    "latitude": 13.092465,
+                    "longitude": 80.16229469999999,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "AMBIT IT PARK",
+                    "latitude": 13.0943659,
+                    "longitude": 80.1685711,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Tamarai Tech Park",
+                    "latitude": 13.0121542,
+                    "longitude": 80.203246,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Olympia Technology Park",
+                    "latitude": 13.0149362,
+                    "longitude": 80.203634,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Futura Tech Park",
+                    "latitude": 12.9091118,
+                    "longitude": 80.2282283,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "TRIL",
+                    "latitude": 12.9908148,
+                    "longitude": 80.24641079999999,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Kochar Technology Park",
+                    "latitude": 13.0950905,
+                    "longitude": 80.16850199999999,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Software Technology Parks of India",
+                    "latitude": 12.9853777,
+                    "longitude": 80.25121639999999,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Chennai One IT SEZ",
+                    "latitude": 12.9481979,
+                    "longitude": 80.23197379999999,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Tidel Park Chennai",
+                    "latitude": 12.9890136,
+                    "longitude": 80.2497039,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Global Infocity Park, Chennai",
+                    "latitude": 12.9702998,
+                    "longitude": 80.2450365,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Tecci Park",
+                    "latitude": 12.910205699999999,
+                    "longitude": 80.2285828,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Ramanujan Tech Park - CRC",
+                    "latitude": 12.9910053,
+                    "longitude": 80.2488738,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "The Executive Centre - Tamarai Tech Park",
+                    "latitude": 13.012216400000002,
+                    "longitude": 80.2031647,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Estancia IT Park Pvt Ltd (Krisp IT Park)",
+                    "latitude": 12.8413834,
+                    "longitude": 80.15257969999999,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Ragula Tech Park",
+                    "latitude": 12.982435599999999,
+                    "longitude": 80.2523198,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "ONAS Global Services",
+                    "latitude": 12.9557876,
+                    "longitude": 80.2480191,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "ELCOT IT PARK, Sholinganallur, Chennai",
+                    "latitude": 12.902422099999999,
+                    "longitude": 80.2186203,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "VSion Tech Park Pvt Ltd",
+                    "latitude": 13.030627899999999,
+                    "longitude": 80.2379692,
+                    "source": "places_hub_discovery"
+                }
+            ]
+        },
+        "madurai": {
+            "cooldown_until": "2026-12-10T05:55:55.143189+00:00",
+            "items": [
+                {
+                    "name": "ELCOT IT Park, Madurai",
+                    "latitude": 9.9376482,
+                    "longitude": 78.16751610000001,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Vadapalanji IT Park",
+                    "latitude": 9.9347744,
+                    "longitude": 78.0009861,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "Web Tech Park",
+                    "latitude": 9.920911199999999,
+                    "longitude": 78.11607289999999,
+                    "source": "places_hub_discovery"
+                },
+                {
+                    "name": "TIDEL Park Madurai",
+                    "latitude": 9.9434238,
+                    "longitude": 78.1538063,
+                    "source": "places_hub_discovery"
+                }
+            ]
+        }
+    },
+    "last_run": "2026-12-03T06:21:45.053974+00:00"
+}

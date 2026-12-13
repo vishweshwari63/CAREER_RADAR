@@ -1,0 +1,55 @@
+[
+    {
+        "company": "Temenos India Pvt. Ltd.",
+        "platforms": [
+            "Workday"
+        ],
+        "ats_links": [
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers",
+                "link_text": "Search open positions"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07de25964fe0000",
+                "link_text": "View Sales Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07d1aa01a760000",
+                "link_text": "View Pre-sales & CS Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07dd271736f0000",
+                "link_text": "View Product Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b083deecf16e0000",
+                "link_text": "View Marketing Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07d58266e620000&jobFamilyGroup=f9ec8703af7e1001b083e0bab81b0000",
+                "link_text": "View Finance & strategy Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07dc499c2e80000&jobFamilyGroup=f9ec8703af7e1001b07d213ed2720000",
+                "link_text": "View Finance & strategy Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07dbaf56c2e0000",
+                "link_text": "View Legal and Compliance Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b08446e72f3d0000&jobFamilyGroup=f9ec8703af7e1001b085091778500000&jobFamilyGroup=f9ec8703af7e1001b07bacad01ec0000&jobFamilyGroup=f9ec8703af7e1001b07d1c6e2e2a0000%20%20%20",
+                "link_text": "View Security Roles"
+            }
+        ]
+    }
+]

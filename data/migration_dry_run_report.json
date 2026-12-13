@@ -1,0 +1,293 @@
+{
+  "generated_at": "2026-12-06T14:11:06.455224+00:00",
+  "dry_run": false,
+  "database_modified": true,
+  "existing_state": {
+    "tables": [
+      "scan_history",
+      "job_sources",
+      "job_skills",
+      "linkedin_opportunities",
+      "job_applications",
+      "companies",
+      "jobs"
+    ],
+    "companies_count": 765,
+    "jobs_count": 249,
+    "job_sources_count": 263
+  },
+  "schema_plan": {
+    "missing_tables_to_create": [],
+    "missing_company_columns": [],
+    "missing_job_columns": [],
+    "ddl_statements_count": 39
+  },
+  "backfill_plan": {
+    "companies_to_enrich": 745,
+    "existing_jobs_preserved_and_enriched": 249,
+    "experience_level_distribution": {
+      "JUNIOR_MID": 53,
+      "LEAD_PRINCIPAL": 21,
+      "NOT_SPECIFIED": 22,
+      "SENIOR": 33,
+      "FRESHER": 15,
+      "MID_LEVEL": 64,
+      "INTERNSHIP": 34,
+      "ENTRY_LEVEL": 7
+    },
+    "industry_distribution": {
+      "Customer and Technical Support": 7,
+      "Data and Analytics": 17,
+      "IT and Software": 128,
+      "Design and Creative": 11,
+      "Education": 1,
+      "Banking and Insurance": 2,
+      "Business and Operations": 18,
+      "Internships and Apprenticeships": 8,
+      "Electronics and Embedded Systems": 13,
+      "Engineering": 4,
+      "Sales and Marketing": 22,
+      "Unknown": 4,
+      "Finance and Accounting": 4,
+      "HR and Recruitment": 7,
+      "Logistics and Supply Chain": 2,
+      "Healthcare": 1
+    },
+    "candidate_eligibility_distribution": {
+      "NOT_ELIGIBLE": 189,
+      "ELIGIBLE": 27,
+      "NEEDS_REVIEW": 14,
+      "POTENTIALLY_ELIGIBLE": 9,
+      "UNKNOWN": 10
+    },
+    "sample_job_backfills": [
+      {
+        "record_id": "CR-00001",
+        "company": "Wondersoft Private Limited",
+        "job_title": "Technical Support",
+        "industry": "Customer and Technical Support",
+        "industries": [
+          "Customer and Technical Support"
+        ],
+        "job_function": "Customer & Technical Support",
+        "experience_level": "JUNIOR_MID",
+        "experience_min_months": 24,
+        "experience_max_months": null,
+        "original_experience_text": "2+ years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00002",
+        "company": "Wondersoft Private Limited",
+        "job_title": "Data & Database Lead",
+        "industry": "Data and Analytics",
+        "industries": [
+          "Data and Analytics"
+        ],
+        "job_function": "Data and Analytics",
+        "experience_level": "LEAD_PRINCIPAL",
+        "experience_min_months": 96,
+        "experience_max_months": 144,
+        "original_experience_text": "8-12 years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00003",
+        "company": "Wondersoft Private Limited",
+        "job_title": "Solution Architect",
+        "industry": "IT and Software",
+        "industries": [
+          "IT and Software"
+        ],
+        "job_function": "Software Engineering",
+        "experience_level": "NOT_SPECIFIED",
+        "experience_min_months": null,
+        "experience_max_months": null,
+        "original_experience_text": null,
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00004",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "System Engineer",
+        "industry": "IT and Software",
+        "industries": [
+          "IT and Software"
+        ],
+        "job_function": "IT and Software",
+        "experience_level": "SENIOR",
+        "experience_min_months": 60,
+        "experience_max_months": null,
+        "original_experience_text": "5+ Years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00005",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": ".NET Developer (Fresher)",
+        "industry": "IT and Software",
+        "industries": [
+          "IT and Software"
+        ],
+        "job_function": "Software Engineering",
+        "experience_level": "FRESHER",
+        "experience_min_months": 0,
+        "experience_max_months": 12,
+        "original_experience_text": "0-1 Year",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00006",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": ".NET Developer (Experience)",
+        "industry": "IT and Software",
+        "industries": [
+          "IT and Software"
+        ],
+        "job_function": "Software Engineering",
+        "experience_level": "JUNIOR_MID",
+        "experience_min_months": 12,
+        "experience_max_months": 36,
+        "original_experience_text": "1-3 Years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00007",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Testing Engineer (Fresher)",
+        "industry": "IT and Software",
+        "industries": [
+          "IT and Software"
+        ],
+        "job_function": "Quality Assurance & Testing",
+        "experience_level": "FRESHER",
+        "experience_min_months": 0,
+        "experience_max_months": 12,
+        "original_experience_text": "0-1 Year",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00008",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Testing Engineer (Experience)",
+        "industry": "IT and Software",
+        "industries": [
+          "IT and Software"
+        ],
+        "job_function": "Quality Assurance & Testing",
+        "experience_level": "JUNIOR_MID",
+        "experience_min_months": 12,
+        "experience_max_months": 36,
+        "original_experience_text": "1-3 years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00009",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "UX Designer",
+        "industry": "Design and Creative",
+        "industries": [
+          "Design and Creative"
+        ],
+        "job_function": "Design & Creative",
+        "experience_level": "FRESHER",
+        "experience_min_months": 0,
+        "experience_max_months": 12,
+        "original_experience_text": "0-1 Year",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00010",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "UI Designer",
+        "industry": "Design and Creative",
+        "industries": [
+          "Design and Creative"
+        ],
+        "job_function": "Design & Creative",
+        "experience_level": "FRESHER",
+        "experience_min_months": 0,
+        "experience_max_months": 12,
+        "original_experience_text": "0-1 Year",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00011",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Software Developer Coordinator",
+        "industry": "IT and Software",
+        "industries": [
+          "IT and Software"
+        ],
+        "job_function": "Software Engineering",
+        "experience_level": "FRESHER",
+        "experience_min_months": 0,
+        "experience_max_months": 12,
+        "original_experience_text": "0-1 Year",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00012",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Technical Trainer",
+        "industry": "Education",
+        "industries": [
+          "Education"
+        ],
+        "job_function": "Education & Training",
+        "experience_level": "SENIOR",
+        "experience_min_months": 60,
+        "experience_max_months": null,
+        "original_experience_text": "5+ Years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00013",
+        "company": "Syncfusion Software Private Limited",
+        "job_title": "Technical Writer",
+        "industry": "Design and Creative",
+        "industries": [
+          "Design and Creative"
+        ],
+        "job_function": "Design & Creative",
+        "experience_level": "MID_LEVEL",
+        "experience_min_months": 24,
+        "experience_max_months": 60,
+        "original_experience_text": "2-5 Years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00014",
+        "company": "Codeboard Technology Private Limited.",
+        "job_title": "Oracle Data Integrator Developer",
+        "industry": "Data and Analytics",
+        "industries": [
+          "Data and Analytics",
+          "IT and Software"
+        ],
+        "job_function": "Software Engineering",
+        "experience_level": "MID_LEVEL",
+        "experience_min_months": 36,
+        "experience_max_months": 36,
+        "original_experience_text": "3years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      },
+      {
+        "record_id": "CR-00015",
+        "company": "Codeboard Technology Private Limited.",
+        "job_title": "Appian Low-Code Senior Developer (Banking Domain)",
+        "industry": "Banking and Insurance",
+        "industries": [
+          "Banking and Insurance",
+          "IT and Software"
+        ],
+        "job_function": "Software Engineering",
+        "experience_level": "MID_LEVEL",
+        "experience_min_months": 36,
+        "experience_max_months": 72,
+        "original_experience_text": "3-6 years",
+        "candidate_eligibility": "NOT_ELIGIBLE"
+      }
+    ]
+  }
+}

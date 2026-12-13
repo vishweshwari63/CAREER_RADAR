@@ -1,0 +1,392 @@
+[
+    {
+        "company": "Wondersoft Private Limited",
+        "career_url": "https://www.wondersoft.com/jobs/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers – Wondersoft",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Ecphasis Infotech",
+        "career_url": "https://www.ecphasisinfotech.com/login",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "ECHPHASIS",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Riyadvi Software Technologies Private Limited",
+        "career_url": "https://riyadvisoftwaretechnologies.com/career",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Riyadvi Software Technologies | Custom IT Solutions",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Velozity Global Solutions India Pvt. Ltd.",
+        "career_url": "https://www.velozityglobal.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers in AI & Software Engineering | Velozity Global",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Syncfusion Software Private Limited",
+        "career_url": "https://www.syncfusion.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Company Careers | Benefits and Opportunities | Syncfusion",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Temenos India Pvt. Ltd.",
+        "career_url": "https://www.temenos.com/about-us/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers | Working at Temenos",
+        "ats_links": [
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers",
+                "link_text": "Search open positions"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07de25964fe0000",
+                "link_text": "View Sales Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07d1aa01a760000",
+                "link_text": "View Pre-sales & CS Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07dd271736f0000",
+                "link_text": "View Product Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b083deecf16e0000",
+                "link_text": "View Marketing Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07d58266e620000&jobFamilyGroup=f9ec8703af7e1001b083e0bab81b0000",
+                "link_text": "View Finance & strategy Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07dc499c2e80000&jobFamilyGroup=f9ec8703af7e1001b07d213ed2720000",
+                "link_text": "View Finance & strategy Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b07dbaf56c2e0000",
+                "link_text": "View Legal and Compliance Roles"
+            },
+            {
+                "platform": "Workday",
+                "url": "https://temenos.wd103.myworkdayjobs.com/en-US/Temenoscareers?jobFamilyGroup=f9ec8703af7e1001b08446e72f3d0000&jobFamilyGroup=f9ec8703af7e1001b085091778500000&jobFamilyGroup=f9ec8703af7e1001b07bacad01ec0000&jobFamilyGroup=f9ec8703af7e1001b07d1c6e2e2a0000%20%20%20",
+                "link_text": "View Security Roles"
+            }
+        ],
+        "ats_platforms": [
+            "Workday"
+        ],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Codeboard Technology Private Limited.",
+        "career_url": "https://codeboardtech.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers at Codeboard Technology | Digital Careers",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Infiniti Software Solutions Pvt Ltd",
+        "career_url": "https://www.infinitisoftware.net/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Travel Tech Jobs & Careers at Infiniti Software Solutions",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Rytsense Technologies | Top Artificial Intelligence (AI) Development Company",
+        "career_url": "https://rytsensetech.com/company/career/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers at Rytsense Technologies | AI & Software Jobs in Chennai",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Fair Isaac India Software Private Limited (FICO)",
+        "career_url": "https://www.fico.com/careers",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Techasoft Private Limited",
+        "career_url": "https://www.techasoft.com/careers",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Techasoft Career Opportunities - IT Jobs in Bangalore, India",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "IBeON INFOTECH PVT LTD - BEST IT SUPPORT COMPANY IN BANGALORE",
+        "career_url": "https://ibeoninfotech.com/careers",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers | Build Your Career with Ibeon Infotech | Career Opportunities in Bangalore | IBeON INFOTECH PVT LTD | IT SUPPORT",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Nextbrain Technologies Pvt Ltd | Bangalore",
+        "career_url": "https://www.nextbraintech.com/careers",
+        "analysis_status": "request_error",
+        "error": ""
+    },
+    {
+        "company": "Infosys Limited",
+        "career_url": "https://www.infosys.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Infosys Careers | Move forward. Take the world with you.",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Mindroit Technologies Pvt Ltd",
+        "career_url": "https://www.mindroit.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers | Mindroit Technologies Pvt Ltd",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "EchoPx Technologies",
+        "career_url": "https://echopx.com/career",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Career - Ecommerce Website Design and Development Company Bangalore",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "SUNSYS TECHNOLOGIES INDIA PVT. LTD.",
+        "career_url": "https://www.sunsys.in/career",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Career | Sunsys Technologies",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Reckonsys Tech Labs Pvt Ltd",
+        "career_url": "https://www.reckonsys.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Reckonsys Careers & Job Opportunities",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "TechTree IT Systems Private Limited",
+        "career_url": "https://www.techtreeit.com/careers",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers | TechTree IT System Pvt Ltd",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Nxtlogic Software Solutions",
+        "career_url": "https://www.nxtlogic.com/career",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers & Job Openings at Nxtlogic Software Solutions | Coimbatore",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Kitkat Software Technologies",
+        "career_url": "https://www.kitkatsoftwaretechnologies.com/careers",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Kitkat Software Technologies | Smart Software & Digital Solutions in Coimbatore",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Adhoc Softwares",
+        "career_url": "https://www.adhocsoftwares.com/careers",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Custom Mobile App & Web Development Company",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "M8 IT Solutions Pvt Ltd",
+        "career_url": "https://www.m8itsolutions.com/career",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "M8IT Solutions - IT & Saas Services | Consulting | Digital Marketing",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Soliton Technologies Pvt Ltd",
+        "career_url": "https://www.solitontech.com/careers",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers | Soliton Technologies",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "ITtoALL",
+        "career_url": "https://ittoall.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers at ITtoALL Coimbatore | Current Job Openings",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Sparkout Tech Solutions (Pvt.) Ltd.",
+        "career_url": "https://www.sparkouttech.com/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Take your career to new heights with Sparkout Tech - Career",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Vital Hosting India Private Limited",
+        "career_url": "https://vitalhosting.in/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers at Vital Hosting | Web & Software Jobs in Coimbatore",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Webnox Technologies",
+        "career_url": "https://webnox.in/careers/",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers - Webnox Technologies",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    },
+    {
+        "company": "Thirvu Soft Private Limited",
+        "career_url": "https://www.thirvusoft.com/job_application",
+        "analysis_status": "success",
+        "status_code": 200,
+        "page_title": "Careers & Job Application | Thirvusoft Coimbatore",
+        "ats_links": [],
+        "ats_platforms": [],
+        "structured_job_count": 0,
+        "structured_jobs": [],
+        "possible_login_page": false
+    }
+]

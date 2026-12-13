@@ -1,0 +1,300 @@
+{
+    "generated_at": "2026-12-03T06:21:45.053974+00:00",
+    "dry_run": false,
+    "status": "COMPLETED_WITH_ERRORS",
+    "stopped_reason": "Google Places HTTP 429 rate/quota limit",
+    "locations_searched": [
+        "Chennai"
+    ],
+    "search_areas_covered": [
+        "Chennai :: Perungudi"
+    ],
+    "categories_searched": [
+        "SaaS & Product",
+        "AI & Data Analytics",
+        "Fintech & Banking",
+        "Healthcare & Healthtech",
+        "Automobile & Manufacturing",
+        "Engineering & Electronics",
+        "Telecom & Consulting",
+        "Startups & Tech Parks"
+    ],
+    "search_queries_executed": [
+        "SaaS and software product company in Perungudi, Chennai, India",
+        "artificial intelligence machine learning data analytics company in Perungudi, Chennai, India",
+        "fintech banking financial services company in Perungudi, Chennai, India",
+        "healthcare technology biotech healthtech company in Perungudi, Chennai, India",
+        "automobile engineering manufacturing industrial technology company in Perungudi, Chennai, India",
+        "engineering semiconductor electronics R&D company in Perungudi, Chennai, India",
+        "telecom technology and management consulting firm in Perungudi, Chennai, India",
+        "technology startup and corporate office in Perungudi, Chennai, India"
+    ],
+    "google_places_pages_retrieved": 13,
+    "api_requests_made": 16,
+    "max_api_requests": 45,
+    "skipped_recent_searches": 37,
+    "raw_businesses_discovered": 213,
+    "irrelevant_businesses_filtered": 1,
+    "unique_companies_identified": 188,
+    "existing_companies_matched": 130,
+    "new_companies_registered": 58,
+    "duplicates_skipped": {
+        "in_batch": 24,
+        "existing_place_id": 128,
+        "existing_domain": 2,
+        "existing_name_city": 0,
+        "total": 154
+    },
+    "companies_without_websites": 5,
+    "career_pages_discovered": 16,
+    "manual_review_companies": 27,
+    "no_career_page_companies": 2,
+    "website_unavailable_companies": 8,
+    "category_breakdown": {
+        "IT Services & Software": 53,
+        "Consulting": 18,
+        "SaaS & Product": 12,
+        "Automobile & Manufacturing": 44,
+        "AI & Data Analytics": 17,
+        "Fintech & Banking": 11,
+        "Healthcare & Healthtech": 14,
+        "Engineering & Electronics": 4,
+        "Telecom & Consulting": 11,
+        "Telecom": 3,
+        "Startups & Tech Parks": 1
+    },
+    "new_company_samples": [
+        {
+            "id": 796,
+            "name": "SaaSGold Technologies Private limited",
+            "city": "Chennai",
+            "website": "https://www.saasgold.in/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 797,
+            "name": "Klenty India Pvt Ltd",
+            "city": "Chennai",
+            "website": "http://klenty.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 798,
+            "name": "Scope Thinkers",
+            "city": "Chennai",
+            "website": "https://scopethinkers.com/",
+            "career_url": "https://scopethinkers.com/career/",
+            "ats_platform": null,
+            "verification_status": "CAREER_PAGE_FOUND"
+        },
+        {
+            "id": 799,
+            "name": "Zeetaminds Technologies Private Limited.",
+            "city": "Chennai",
+            "website": "http://zeetaminds.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 800,
+            "name": "SAGOUS SOFTWARE AND SERVICES Pvt Ltd",
+            "city": "Chennai",
+            "website": "https://www.sagous.in/",
+            "career_url": "https://www.sagous.in/careers/",
+            "ats_platform": null,
+            "verification_status": "CAREER_PAGE_FOUND"
+        },
+        {
+            "id": 801,
+            "name": "iFenSys InfoTech Private Limited",
+            "city": "Chennai",
+            "website": "https://www.ifensys.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 802,
+            "name": "SoftwareOne India Private Ltd",
+            "city": "Chennai",
+            "website": "https://www.softwareone.com/en-in",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "WEBSITE_UNAVAILABLE"
+        },
+        {
+            "id": 803,
+            "name": "Merfantz Technologies Pvt Ltd",
+            "city": "Chennai",
+            "website": "http://www.merfantz.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 804,
+            "name": "Antosa Technology",
+            "city": "Chennai",
+            "website": null,
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "NEEDS_RESEARCH"
+        },
+        {
+            "id": 805,
+            "name": "Jargon Handlers",
+            "city": "Chennai",
+            "website": "https://jargonhandlers.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 806,
+            "name": "iProAT Solutions",
+            "city": "Chennai",
+            "website": "https://iproat.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 807,
+            "name": "Zuper",
+            "city": "Chennai",
+            "website": "http://www.zuper.co/",
+            "career_url": "https://www.zuper.co/careers",
+            "ats_platform": "Keka",
+            "verification_status": "CAREER_PAGE_FOUND"
+        },
+        {
+            "id": 808,
+            "name": "Xobin Technologies Pvt. Ltd",
+            "city": "Chennai",
+            "website": "https://xobin.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 809,
+            "name": "Growfin.ai",
+            "city": "Chennai",
+            "website": "https://www.growfin.ai/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 810,
+            "name": "Tiger Analytics",
+            "city": "Chennai",
+            "website": "http://www.tigeranalytics.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 811,
+            "name": "Tredence",
+            "city": "Chennai",
+            "website": "https://www.tredence.com/",
+            "career_url": "https://www.tredence.com/careers/greatest-of-ai",
+            "ats_platform": null,
+            "verification_status": "CAREER_PAGE_FOUND"
+        },
+        {
+            "id": 812,
+            "name": "BTree Systems",
+            "city": "Chennai",
+            "website": "https://www.btreesystems.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 813,
+            "name": "Quantrium Tech Private Ltd",
+            "city": "Chennai",
+            "website": "http://www.quantrium.ai/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 814,
+            "name": "Thirumoolar IT Solutions Pvt Ltd",
+            "city": "Chennai",
+            "website": "https://www.thirumoolaritsolutions.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "WEBSITE_UNAVAILABLE"
+        },
+        {
+            "id": 815,
+            "name": "Aimore Technologies - OMR, Karapakkam",
+            "city": "Chennai",
+            "website": "https://www.aimoretechnologies.com/software-training-institute-karapakkam-omr/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 816,
+            "name": "AICL.TRAINING",
+            "city": "Chennai",
+            "website": "http://aicl.training/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "WEBSITE_UNAVAILABLE"
+        },
+        {
+            "id": 817,
+            "name": "Kapitus Strategy Services Private Limited",
+            "city": "Chennai",
+            "website": "http://www.kapitus.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 818,
+            "name": "Giottus",
+            "city": "Chennai",
+            "website": "https://www.giottus.com/",
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "MANUAL_REVIEW"
+        },
+        {
+            "id": 819,
+            "name": "THERAGEN LIFESCIENCES PRIVATE LIMITED",
+            "city": "Chennai",
+            "website": null,
+            "career_url": null,
+            "ats_platform": null,
+            "verification_status": "NEEDS_RESEARCH"
+        },
+        {
+            "id": 820,
+            "name": "Theragen Biologics Pvt. Ltd.",
+            "city": "Chennai",
+            "website": "http://www.theragenbiologics.com/index.html",
+            "career_url": "http://www.theragenbiologics.com/job-apply.php",
+            "ats_platform": null,
+            "verification_status": "CAREER_PAGE_FOUND"
+        }
+    ],
+    "api_errors": [
+        {
+            "context": "technology startup and corporate office in Perungudi, Chennai, India",
+            "status_code": 429,
+            "message": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'SearchTextRequest' and limit 'SearchTextRequest per day' of service 'places.googleapis.com' for consumer 'project_number:960668127221'.\",\n    \"status\": \"RESOURCE_EXHAUST"
+        }
+    ]
+}

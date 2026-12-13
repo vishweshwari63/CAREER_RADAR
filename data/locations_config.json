@@ -1,0 +1,46 @@
+{
+    "country": "India",
+    "locations": [
+        {
+            "city": "Chennai",
+            "areas": [
+                "Siruseri",
+                "Sholinganallur",
+                "Navalur",
+                "Kelambakkam",
+                "Perungudi",
+                "Taramani",
+                "Thoraipakkam",
+                "Kandanchavadi",
+                "Guindy",
+                "Ambattur",
+                "OMR corridor"
+            ]
+        },
+        {
+            "city": "Bangalore",
+            "areas": [
+                "Whitefield",
+                "Electronic City",
+                "HSR Layout",
+                "Koramangala",
+                "Marathahalli",
+                "Bellandur",
+                "Manyata Tech Park",
+                "Outer Ring Road"
+            ]
+        },
+        {
+            "city": "Coimbatore",
+            "areas": [
+                "Saravanampatti",
+                "Peelamedu",
+                "Ganapathy",
+                "Avinashi Road",
+                "RS Puram",
+                "TIDEL Park Coimbatore",
+                "CHIL SEZ"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node & build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Logs, backups, local DB dumps
+*.log
+*.dump
+backups/
+
+# Google OAuth credentials
+secrets/
+token.json
+credentials.json
+client_secret*.json
+
+secrets/
+data/gmail_oauth_token.json

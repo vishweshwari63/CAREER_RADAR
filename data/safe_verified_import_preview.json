@@ -1,0 +1,3612 @@
+{
+  "generated_at": "2026-12-06T05:15:37.068141+00:00",
+  "dry_run": true,
+  "database_modified": false,
+  "existing_jobs_preserved": 56,
+  "existing_job_sources_preserved": 57,
+  "policy": {
+    "employer_identity_verified_required": true,
+    "active_application_url_required": true,
+    "exclude_unverified_and_unknown_eligibility": true,
+    "exclude_expired_duplicate_invalid": true
+  },
+  "counts": {
+    "new_verified_jobs": 132,
+    "fresher_opportunities": 4,
+    "internships": 17,
+    "graduate_trainee": 1,
+    "experienced_jobs": 110,
+    "needs_manual_review": 165,
+    "expired_jobs": 17,
+    "duplicates": 106,
+    "invalid_jobs": 13,
+    "jobs_rejected_during_validation": 195
+  },
+  "verified_new_jobs_ready_for_import": [
+    {
+      "raw_index": 33,
+      "company_id": 183,
+      "company": "iBeris Software Solutions",
+      "city": "Chennai",
+      "job_title": "Sr Business Analyst – ServiceNow",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iberissoftware.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iberissoftware.com/job/sr-business-analyst-servicenow/",
+      "application_url": "https://www.iberissoftware.com/job/sr-business-analyst-servicenow/",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iberissoftware.com)"
+      ]
+    },
+    {
+      "raw_index": 34,
+      "company_id": 184,
+      "company": "Aristostech India Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (aristostechindia.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://aristostechindia.com/internship/",
+      "application_url": "https://aristostechindia.com/internship/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (aristostechindia.com)"
+      ]
+    },
+    {
+      "raw_index": 41,
+      "company_id": 193,
+      "company": "BuildingBlocks Software services Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "Backend Full Stack Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (buildingblockssoftware.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.buildingblockssoftware.com/jobs/backend-full-stack-developer/",
+      "application_url": "https://www.buildingblockssoftware.com/jobs/backend-full-stack-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "React",
+        "Angular",
+        "FastAPI",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "4+  years",
+        "8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (buildingblockssoftware.com)"
+      ]
+    },
+    {
+      "raw_index": 43,
+      "company_id": 193,
+      "company": "BuildingBlocks Software services Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "Senior Backend Fullstack Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (buildingblockssoftware.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.buildingblockssoftware.com/jobs/senior-backend-fullstack-developer/",
+      "application_url": "https://www.buildingblockssoftware.com/jobs/senior-backend-fullstack-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "React",
+        "Angular",
+        "FastAPI",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "7+  years",
+        "8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (buildingblockssoftware.com)"
+      ]
+    },
+    {
+      "raw_index": 45,
+      "company_id": 193,
+      "company": "BuildingBlocks Software services Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "Senior Data Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (buildingblockssoftware.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.buildingblockssoftware.com/jobs/senior-data-engineer/",
+      "application_url": "https://www.buildingblockssoftware.com/jobs/senior-data-engineer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "PostgreSQL",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "7+  years",
+        "7 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (buildingblockssoftware.com)"
+      ]
+    },
+    {
+      "raw_index": 46,
+      "company_id": 193,
+      "company": "BuildingBlocks Software services Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "Product Analyst",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (buildingblockssoftware.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.buildingblockssoftware.com/jobs/product-analyst/",
+      "application_url": "https://www.buildingblockssoftware.com/jobs/product-analyst/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "experience_mentions": [
+        "6+  years",
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (buildingblockssoftware.com)"
+      ]
+    },
+    {
+      "raw_index": 49,
+      "company_id": 196,
+      "company": "CONTUS TECH",
+      "city": "Chennai",
+      "job_title": "Angular Web Developer Jobs in Chennai | Angular Web Developer Openings in Chennai",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (contus.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.contus.com/angular-web-developer.php",
+      "application_url": "https://www.contus.com/angular-web-developer.php",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "CSS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "8 years",
+        "5 years",
+        "3 years",
+        "3-4 Years",
+        "4-5 Years",
+        "5 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (contus.com)"
+      ]
+    },
+    {
+      "raw_index": 50,
+      "company_id": 196,
+      "company": "CONTUS TECH",
+      "city": "Chennai",
+      "job_title": "Business Analyst Jobs in Chennai | Business Analyst in Chennai for Fresher",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (contus.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.contus.com/business-analyst.php",
+      "application_url": "https://www.contus.com/business-analyst.php",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Angular",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "AWS",
+        ".NET"
+      ],
+      "experience_mentions": [
+        "Fresher",
+        "8 years",
+        "5 years",
+        "5+ years",
+        "3-4 Years",
+        "4-5 Years",
+        "5 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (contus.com)"
+      ]
+    },
+    {
+      "raw_index": 51,
+      "company_id": 200,
+      "company": "Vriksha Techno Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Digital Marketing Executive",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (vrikshatech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.vrikshatech.com/career/digital-marketing-executive",
+      "application_url": "https://www.vrikshatech.com/career/digital-marketing-executive",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "freshers",
+        "1 year",
+        "Freshers",
+        "20+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (vrikshatech.com)"
+      ]
+    },
+    {
+      "raw_index": 52,
+      "company_id": 207,
+      "company": "Shiash Info Solutions Private Limited",
+      "city": "Chennai",
+      "job_title": "Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (shiash.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.shiash.com/internship.php",
+      "application_url": "https://www.shiash.com/internship.php",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (shiash.com)"
+      ]
+    },
+    {
+      "raw_index": 54,
+      "company_id": 212,
+      "company": "vThink Global Technologies",
+      "city": "Chennai",
+      "job_title": "Business Development Manager",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (vthink.co.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.vthink.co.in/careers/business-development-manager",
+      "application_url": "https://www.vthink.co.in/careers/business-development-manager#Job-Form",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "5-8 years",
+        "8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (vthink.co.in)"
+      ]
+    },
+    {
+      "raw_index": 56,
+      "company_id": 212,
+      "company": "vThink Global Technologies",
+      "city": "Chennai",
+      "job_title": "Lead System Admin",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (vthink.co.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.vthink.co.in/careers/lead-system-admin",
+      "application_url": "https://www.vthink.co.in/careers/lead-system-admin#Job-Form",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "Azure"
+      ],
+      "experience_mentions": [
+        "5-8 Years",
+        "8 years",
+        "2 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (vthink.co.in)"
+      ]
+    },
+    {
+      "raw_index": 58,
+      "company_id": 212,
+      "company": "vThink Global Technologies",
+      "city": "Chennai",
+      "job_title": "Technical Project Manager",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (vthink.co.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.vthink.co.in/careers/technical-project-manager",
+      "application_url": "https://www.vthink.co.in/careers/technical-project-manager#Job-Form",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "Azure",
+        "Machine Learning",
+        "Git"
+      ],
+      "experience_mentions": [
+        "10-15 years",
+        "15 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (vthink.co.in)"
+      ]
+    },
+    {
+      "raw_index": 61,
+      "company_id": 324,
+      "company": "Kaleidofin Private Limited",
+      "city": "Chennai",
+      "job_title": "Manager Catalytic Capital",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (kaleidofin.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.kaleidofin.com/careers/manager-catalytic-capital",
+      "application_url": "https://www.kaleidofin.com/careers/manager-catalytic-capital",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "5-8 Years",
+        "5 - 8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (kaleidofin.com)"
+      ]
+    },
+    {
+      "raw_index": 62,
+      "company_id": 324,
+      "company": "Kaleidofin Private Limited",
+      "city": "Chennai",
+      "job_title": "Manager Risk Infra Sales",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (kaleidofin.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.kaleidofin.com/careers/manager-risk-infra-sales",
+      "application_url": "https://www.kaleidofin.com/careers/manager-risk-infra-sales",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "3+ Years",
+        "3+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (kaleidofin.com)"
+      ]
+    },
+    {
+      "raw_index": 64,
+      "company_id": 324,
+      "company": "Kaleidofin Private Limited",
+      "city": "Chennai",
+      "job_title": "Software Development Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (kaleidofin.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.kaleidofin.com/careers/software-development-engineer-backend",
+      "application_url": "https://www.kaleidofin.com/careers/software-development-engineer-backend",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "MySQL",
+        "Docker",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "4+ Years",
+        "4+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (kaleidofin.com)"
+      ]
+    },
+    {
+      "raw_index": 67,
+      "company_id": 353,
+      "company": "Tychon Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Senior Blueyonder WMS Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tychons.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://tychons.com/jobs/senior-blueyonder-wms-developer/",
+      "application_url": "https://tychons.com/jobs/senior-blueyonder-wms-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5+ Years",
+        "5+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tychons.com)"
+      ]
+    },
+    {
+      "raw_index": 68,
+      "company_id": 353,
+      "company": "Tychon Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Blueyonder WMS Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tychons.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://tychons.com/jobs/blueyonder-wms-developer/",
+      "application_url": "https://tychons.com/jobs/blueyonder-wms-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL",
+        "Git"
+      ],
+      "experience_mentions": [
+        "3-5 Years",
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tychons.com)"
+      ]
+    },
+    {
+      "raw_index": 69,
+      "company_id": 353,
+      "company": "Tychon Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Dot Net developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tychons.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://tychons.com/jobs/dot-net-developer/",
+      "application_url": "https://tychons.com/jobs/dot-net-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Angular",
+        "Node.js",
+        "C#",
+        ".NET",
+        "Git"
+      ],
+      "experience_mentions": [
+        "3-5 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tychons.com)"
+      ]
+    },
+    {
+      "raw_index": 70,
+      "company_id": 353,
+      "company": "Tychon Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "AS400 Lead developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tychons.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://tychons.com/jobs/as400-lead-developer/",
+      "application_url": "https://tychons.com/jobs/as400-lead-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL",
+        "Git"
+      ],
+      "experience_mentions": [
+        "6+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tychons.com)"
+      ]
+    },
+    {
+      "raw_index": 71,
+      "company_id": 353,
+      "company": "Tychon Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Project Lead Python",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tychons.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://tychons.com/jobs/project-lead-python/",
+      "application_url": "https://tychons.com/jobs/project-lead-python/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Machine Learning",
+        "Git"
+      ],
+      "experience_mentions": [
+        "6+ Years",
+        "5 years",
+        "3 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tychons.com)"
+      ]
+    },
+    {
+      "raw_index": 75,
+      "company_id": 376,
+      "company": "Verinite Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Join us as a Prime Test Lead",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (verinite.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.verinite.com/lead-tsys-prime.html",
+      "application_url": "https://www.verinite.com/lead-tsys-prime.html#tabscnt",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "5 to 7 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (verinite.com)"
+      ]
+    },
+    {
+      "raw_index": 76,
+      "company_id": 376,
+      "company": "Verinite Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Join us as a Switch & Online Tester",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (verinite.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.verinite.com/sr-switch-tester.html",
+      "application_url": "https://www.verinite.com/sr-switch-tester.html#tabscnt",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "5 to 7 years",
+        "5+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (verinite.com)"
+      ]
+    },
+    {
+      "raw_index": 78,
+      "company_id": 376,
+      "company": "Verinite Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Join us as a Powercard L2 Support",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (verinite.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.verinite.com/bau-analyst-2.html",
+      "application_url": "https://www.verinite.com/bau-analyst-2.html#tabscnt",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "3 to 5 years",
+        "3-5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (verinite.com)"
+      ]
+    },
+    {
+      "raw_index": 79,
+      "company_id": 376,
+      "company": "Verinite Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Join us as a Software Engineer/Developer – Front-End (Mobile development)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (verinite.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.verinite.com/frontend-dev.html",
+      "application_url": "https://www.verinite.com/frontend-dev.html#tabscnt",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL",
+        ".NET"
+      ],
+      "experience_mentions": [
+        "4 to 8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (verinite.com)"
+      ]
+    },
+    {
+      "raw_index": 80,
+      "company_id": 376,
+      "company": "Verinite Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Join us as a BAU ENGINEER",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (verinite.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.verinite.com/bau-engg.html",
+      "application_url": "https://www.verinite.com/bau-engg.html#tabscnt",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "experience_mentions": [
+        "4 to 6 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (verinite.com)"
+      ]
+    },
+    {
+      "raw_index": 81,
+      "company_id": 376,
+      "company": "Verinite Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Join us as a Backend Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (verinite.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.verinite.com/sr-dev-backend.html",
+      "application_url": "https://www.verinite.com/sr-dev-backend.html#tabscnt",
+      "ats_platform": null,
+      "required_skills": [
+        "Angular",
+        "SQL",
+        ".NET"
+      ],
+      "experience_mentions": [
+        "4 to 8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (verinite.com)"
+      ]
+    },
+    {
+      "raw_index": 82,
+      "company_id": 376,
+      "company": "Verinite Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Join us as a BAU Analyst",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (verinite.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.verinite.com/bau-analyst.html",
+      "application_url": "https://www.verinite.com/bau-analyst.html#tabscnt",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Angular",
+        "SQL",
+        ".NET"
+      ],
+      "experience_mentions": [
+        "2 to 4 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (verinite.com)"
+      ]
+    },
+    {
+      "raw_index": 83,
+      "company_id": 385,
+      "company": "Microchip Technology(India) Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "Intern and Graduate Programs at Microchip",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (microchip.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.microchip.com/en-us/about/careers/intern-and-graduate-programs",
+      "application_url": "https://www.microchip.com/en-us/about/careers/intern-and-graduate-programs",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (microchip.com)"
+      ]
+    },
+    {
+      "raw_index": 98,
+      "company_id": 387,
+      "company": "ThinkPalm Technologies Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "DotNet Architect – 10+ Years",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (thinkpalm.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://thinkpalm.com/jobs/dotnet-architect-10-years/",
+      "application_url": "https://thinkpalm.com/jobs/dotnet-architect-10-years/",
+      "ats_platform": null,
+      "required_skills": [
+        "React",
+        "Angular",
+        "SQL",
+        "AWS",
+        "Azure",
+        ".NET"
+      ],
+      "experience_mentions": [
+        "10+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (thinkpalm.com)"
+      ]
+    },
+    {
+      "raw_index": 99,
+      "company_id": 387,
+      "company": "ThinkPalm Technologies Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "Java Tech Lead – 7+ Years",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (thinkpalm.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://thinkpalm.com/jobs/java-tech-lead/",
+      "application_url": "https://thinkpalm.com/jobs/java-tech-lead/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "experience_mentions": [
+        "7+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (thinkpalm.com)"
+      ]
+    },
+    {
+      "raw_index": 100,
+      "company_id": 387,
+      "company": "ThinkPalm Technologies Pvt. Ltd",
+      "city": "Chennai",
+      "job_title": "Lead Cloud Engineer – 6+ Years",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (thinkpalm.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://thinkpalm.com/jobs/lead-cloud-engineer/",
+      "application_url": "https://thinkpalm.com/jobs/lead-cloud-engineer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "Docker",
+        "AWS"
+      ],
+      "experience_mentions": [
+        "6+ Years",
+        "6-10 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (thinkpalm.com)"
+      ]
+    },
+    {
+      "raw_index": 101,
+      "company_id": 389,
+      "company": "ORIGIN TECHSERVE PRIVATE LIMITED",
+      "city": "Chennai",
+      "job_title": "AV Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (origintechserve.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://origintechserve.in/av-engineer/",
+      "application_url": "https://origintechserve.in/av-engineer/",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "Freshers",
+        "2 to 3 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (origintechserve.in)"
+      ]
+    },
+    {
+      "raw_index": 103,
+      "company_id": 389,
+      "company": "ORIGIN TECHSERVE PRIVATE LIMITED",
+      "city": "Chennai",
+      "job_title": "MFD/Copier Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (origintechserve.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://origintechserve.in/mfd-copier-engineer/",
+      "application_url": "https://origintechserve.in/mfd-copier-engineer/",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "2-3 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (origintechserve.in)"
+      ]
+    },
+    {
+      "raw_index": 104,
+      "company_id": 389,
+      "company": "ORIGIN TECHSERVE PRIVATE LIMITED",
+      "city": "Chennai",
+      "job_title": "Presales Executive :",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (origintechserve.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://origintechserve.in/presales-executive/",
+      "application_url": "https://origintechserve.in/presales-executive/",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "1-2 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (origintechserve.in)"
+      ]
+    },
+    {
+      "raw_index": 109,
+      "company_id": 401,
+      "company": "Tagit India Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Senior Software Engineer – IOS",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tagitmobile.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.tagitmobile.com/jobs/senior-software-engineer-ios/",
+      "application_url": "https://www.tagitmobile.com/jobs/senior-software-engineer-ios/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "106 Years",
+        "4+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tagitmobile.com)"
+      ]
+    },
+    {
+      "raw_index": 110,
+      "company_id": 401,
+      "company": "Tagit India Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Senior Software Engineer – Java",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tagitmobile.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.tagitmobile.com/jobs/senior-software-engineer-java/",
+      "application_url": "https://www.tagitmobile.com/jobs/senior-software-engineer-java/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "SQL",
+        "MySQL",
+        "Git"
+      ],
+      "experience_mentions": [
+        "4+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tagitmobile.com)"
+      ]
+    },
+    {
+      "raw_index": 111,
+      "company_id": 401,
+      "company": "Tagit India Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Technical Project Manager",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tagitmobile.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.tagitmobile.com/jobs/project-manager/",
+      "application_url": "https://www.tagitmobile.com/jobs/project-manager/",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "10+ Years",
+        "10+ years",
+        "6 to 8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tagitmobile.com)"
+      ]
+    },
+    {
+      "raw_index": 112,
+      "company_id": 401,
+      "company": "Tagit India Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Lead – Software Engineer (Server)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tagitmobile.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.tagitmobile.com/jobs/lead-software-engineer-server/",
+      "application_url": "https://www.tagitmobile.com/jobs/lead-software-engineer-server/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript",
+        "SQL",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "12 years",
+        "8+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tagitmobile.com)"
+      ]
+    },
+    {
+      "raw_index": 117,
+      "company_id": 407,
+      "company": "Stradegi Solutions",
+      "city": "Chennai",
+      "job_title": "Business Analyst",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (stradegi.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.stradegi.com/careers/business-analyst",
+      "application_url": "https://www.stradegi.com/careers/business-analyst",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript"
+      ],
+      "experience_mentions": [
+        "1 to 2 years",
+        "2 to 3 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (stradegi.com)"
+      ]
+    },
+    {
+      "raw_index": 118,
+      "company_id": 407,
+      "company": "Stradegi Solutions",
+      "city": "Chennai",
+      "job_title": "Senior Java Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (stradegi.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.stradegi.com/careers/senior-java-developer",
+      "application_url": "https://www.stradegi.com/careers/senior-java-developer",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "JavaScript"
+      ],
+      "experience_mentions": [
+        "8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (stradegi.com)"
+      ]
+    },
+    {
+      "raw_index": 119,
+      "company_id": 407,
+      "company": "Stradegi Solutions",
+      "city": "Chennai",
+      "job_title": "Senior Automation Test Analyst",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (stradegi.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.stradegi.com/careers/senior-automation-test-analyst",
+      "application_url": "https://www.stradegi.com/careers/senior-automation-test-analyst",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript",
+        "Selenium",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 to 10 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (stradegi.com)"
+      ]
+    },
+    {
+      "raw_index": 120,
+      "company_id": 417,
+      "company": "SignaTech Services Private Limited",
+      "city": "Chennai",
+      "job_title": "Data Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (signatech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://signatech.com/blog/jobs/data-engineer/",
+      "application_url": "https://signatech.com/blog/jobs/data-engineer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "3 years",
+        "3+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (signatech.com)"
+      ]
+    },
+    {
+      "raw_index": 123,
+      "company_id": 420,
+      "company": "Soft Suave Technologies",
+      "city": "Chennai",
+      "job_title": "Apply Now : Trainee - Software Engineer",
+      "category": "GRADUATE_TRAINEE",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (softsuave.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.softsuave.com/softsuave-career?role=trainee-se",
+      "application_url": "https://www.softsuave.com/softsuave-career?role=trainee-se",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "0-2 years",
+        "1 Year",
+        "1-2 Years",
+        "2-3 Years",
+        "3-4 Years",
+        "4-5 Years",
+        "5 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (softsuave.com)"
+      ]
+    },
+    {
+      "raw_index": 127,
+      "company_id": 423,
+      "company": "Tectra Technologies",
+      "city": "Chennai",
+      "job_title": "UI/UX Developer Intern",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (tectratechnologies.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.tectratechnologies.com/careers/ui-ux-developer-intern",
+      "application_url": "https://www.tectratechnologies.com/careers/graphic-designer-intern",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "Entry Level"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (tectratechnologies.com)"
+      ]
+    },
+    {
+      "raw_index": 135,
+      "company_id": 425,
+      "company": "Psibertech Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Junior Software Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (psibertech.com.sg)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://psibertech.com.sg/careers/10",
+      "application_url": "https://psibertech.com.sg/careers/10",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Angular",
+        "JavaScript",
+        "HTML",
+        "C#",
+        ".NET"
+      ],
+      "experience_mentions": [
+        "1 years",
+        "1 to 4 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (psibertech.com.sg)"
+      ]
+    },
+    {
+      "raw_index": 136,
+      "company_id": 425,
+      "company": "Psibertech Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Sr. Database Developer / Database Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (psibertech.com.sg)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://psibertech.com.sg/careers/14",
+      "application_url": "https://psibertech.com.sg/careers/14",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL"
+      ],
+      "experience_mentions": [
+        "2 years",
+        "2 to 7 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (psibertech.com.sg)"
+      ]
+    },
+    {
+      "raw_index": 137,
+      "company_id": 425,
+      "company": "Psibertech Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Full Stack Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (psibertech.com.sg)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://psibertech.com.sg/careers/15",
+      "application_url": "https://psibertech.com.sg/careers/15",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "SQL",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Azure",
+        "C#",
+        ".NET",
+        "Git"
+      ],
+      "experience_mentions": [
+        "2 years",
+        "3 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (psibertech.com.sg)"
+      ]
+    },
+    {
+      "raw_index": 138,
+      "company_id": 425,
+      "company": "Psibertech Solutions Pvt Ltd",
+      "city": "Chennai",
+      "job_title": ".NET Developer (Fresher)",
+      "category": "FRESHER",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (psibertech.com.sg)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://psibertech.com.sg/careers/16",
+      "application_url": "https://psibertech.com.sg/careers/16",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "React",
+        "Angular",
+        "JavaScript",
+        "SQL",
+        "HTML",
+        "CSS",
+        "C#",
+        ".NET",
+        "Git"
+      ],
+      "experience_mentions": [
+        "Fresher",
+        "0 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (psibertech.com.sg)"
+      ]
+    },
+    {
+      "raw_index": 140,
+      "company_id": 429,
+      "company": "CODEWORK Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Kickstart Your Career with Our Internship Program",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (codework.ai)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://codework.ai/internship",
+      "application_url": "https://codework.ai/internship",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "React",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (codework.ai)"
+      ]
+    },
+    {
+      "raw_index": 142,
+      "company_id": 436,
+      "company": "Newt Global",
+      "city": "Chennai",
+      "job_title": "Senior Software Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (newtglobal.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://newtglobal.com/jobs/senior-software-engineer-3/",
+      "application_url": "https://newtglobal.com/jobs/senior-software-engineer-3/",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "5 - 8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (newtglobal.com)"
+      ]
+    },
+    {
+      "raw_index": 145,
+      "company_id": 440,
+      "company": "Arctic Turns Solutions",
+      "city": "Chennai",
+      "job_title": "NetSuite Functional consultant",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (arcticturns.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://arcticturns.com/jobs/netsuite-functional-consultant/",
+      "application_url": "https://arcticturns.com/jobs/netsuite-functional-consultant/",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "3 - 8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (arcticturns.com)"
+      ]
+    },
+    {
+      "raw_index": 146,
+      "company_id": 440,
+      "company": "Arctic Turns Solutions",
+      "city": "Chennai",
+      "job_title": "NetSuite Technical Consultant",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (arcticturns.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://arcticturns.com/jobs/netsuite-technical-consultant/",
+      "application_url": "https://arcticturns.com/jobs/netsuite-technical-consultant/",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "2 - 8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (arcticturns.com)"
+      ]
+    },
+    {
+      "raw_index": 147,
+      "company_id": 451,
+      "company": "THINKCOVE TECHNOLOGIES PRIVATE LIMITED",
+      "city": "Chennai",
+      "job_title": "Business Analyst",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (thinkcove.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.thinkcove.com/careers/business-analyst/",
+      "application_url": "https://www.thinkcove.com/careers/business-analyst/",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL"
+      ],
+      "experience_mentions": [
+        "2+ years",
+        "6+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (thinkcove.com)"
+      ]
+    },
+    {
+      "raw_index": 148,
+      "company_id": 451,
+      "company": "THINKCOVE TECHNOLOGIES PRIVATE LIMITED",
+      "city": "Chennai",
+      "job_title": "Technical Lead / Architect",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (thinkcove.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.thinkcove.com/careers/technical-lead-architect/",
+      "application_url": "https://www.thinkcove.com/careers/technical-lead-architect/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "React",
+        "Angular",
+        "SQL",
+        "AWS",
+        "Azure",
+        ".NET"
+      ],
+      "experience_mentions": [
+        "6+ years",
+        "2 years",
+        "2+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (thinkcove.com)"
+      ]
+    },
+    {
+      "raw_index": 149,
+      "company_id": 453,
+      "company": "Whirldata Labs Private Limited",
+      "city": "Chennai",
+      "job_title": "Experienced Full Stack Developer | Whirldata",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (whirldatascience.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://whirldatascience.com/career/experienced-full-stack-developer/",
+      "application_url": "https://whirldatascience.com/career/experienced-full-stack-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "HTML"
+      ],
+      "experience_mentions": [
+        "1 year"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (whirldatascience.com)"
+      ]
+    },
+    {
+      "raw_index": 162,
+      "company_id": 468,
+      "company": "Rasa.AI Labs - Development Centre",
+      "city": "Chennai",
+      "job_title": "Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Official employer email domain (rasaailabs.com)",
+      "application_link_status": "VALID_EMAIL",
+      "original_job_url": "https://www.rasaailabs.com/internship.php",
+      "application_url": "mailto:hr@rasaailabs.com",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Official employer email domain (rasaailabs.com)"
+      ]
+    },
+    {
+      "raw_index": 169,
+      "company_id": 507,
+      "company": "Vestel Telecom Services",
+      "city": "Chennai",
+      "job_title": "Inplant Training / Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (vestel.co.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://vestel.co.in/inplant-training-internship/",
+      "application_url": "https://vestel.co.in/inplant-training-internship/",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (vestel.co.in)"
+      ]
+    },
+    {
+      "raw_index": 187,
+      "company_id": 557,
+      "company": "FIIT",
+      "city": "Chennai",
+      "job_title": "Supervised Experiential Internships",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (fiit.co.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "http://www.fiit.co.in/internships",
+      "application_url": "http://www.fiit.co.in/internships",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (fiit.co.in)"
+      ]
+    },
+    {
+      "raw_index": 188,
+      "company_id": 559,
+      "company": "itTrident Software Development and Testing Company - Chennai",
+      "city": "Chennai",
+      "job_title": "DevOps Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (ittrident.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://ittrident.com/careers/devops-engineer",
+      "application_url": "https://ittrident.com/careers/devops-engineer",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "Docker",
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years",
+        "Fresher",
+        "1-2 Years",
+        "3-5 Years",
+        "5-8 Years",
+        "8-12 Years",
+        "12+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (ittrident.com)"
+      ]
+    },
+    {
+      "raw_index": 189,
+      "company_id": 559,
+      "company": "itTrident Software Development and Testing Company - Chennai",
+      "city": "Chennai",
+      "job_title": "Microsoft 365 and Power Platform Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (ittrident.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://ittrident.com/careers/microsoft-365-power-platform-developer",
+      "application_url": "https://ittrident.com/careers/microsoft-365-power-platform-developer",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Azure"
+      ],
+      "experience_mentions": [
+        "4 years",
+        "Fresher",
+        "1-2 Years",
+        "3-5 Years",
+        "5-8 Years",
+        "8-12 Years",
+        "12+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (ittrident.com)"
+      ]
+    },
+    {
+      "raw_index": 200,
+      "company_id": 599,
+      "company": "Space Zone India | Space Science to All",
+      "city": "Chennai",
+      "job_title": "Embedded System Engineer - Hardware",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (spacezoneindia.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.spacezoneindia.com/careers/apply.php?job_id=9",
+      "application_url": "https://www.spacezoneindia.com/careers/apply.php?job_id=9",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "2-4 Years",
+        "Fresher",
+        "0 years",
+        "1 Year",
+        "2 Years",
+        "5 Years",
+        "10 Years",
+        "10+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (spacezoneindia.com)"
+      ]
+    },
+    {
+      "raw_index": 201,
+      "company_id": 599,
+      "company": "Space Zone India | Space Science to All",
+      "city": "Chennai",
+      "job_title": "Education Program Manager",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (spacezoneindia.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.spacezoneindia.com/careers/apply.php?job_id=5",
+      "application_url": "https://www.spacezoneindia.com/careers/apply.php?job_id=5",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years",
+        "4-5 years",
+        "Fresher",
+        "0 years",
+        "1 Year",
+        "2 Years",
+        "5 Years",
+        "10 Years",
+        "10+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (spacezoneindia.com)"
+      ]
+    },
+    {
+      "raw_index": 215,
+      "company_id": 641,
+      "company": "Cads Software India Pvt ltd",
+      "city": "Chennai",
+      "job_title": "C# Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (cadsindia.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.cadsindia.com/job/c-sharp-developer/",
+      "application_url": "https://www.cadsindia.com/job/c-sharp-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "C#",
+        "C++"
+      ],
+      "experience_mentions": [
+        "4 years",
+        "3-5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (cadsindia.com)"
+      ]
+    },
+    {
+      "raw_index": 216,
+      "company_id": 641,
+      "company": "Cads Software India Pvt ltd",
+      "city": "Chennai",
+      "job_title": "C++ Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (cadsindia.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.cadsindia.com/job/c-plus-plus-developer/",
+      "application_url": "https://www.cadsindia.com/job/c-plus-plus-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "C#",
+        "C++"
+      ],
+      "experience_mentions": [
+        "4 years",
+        "3-5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (cadsindia.com)"
+      ]
+    },
+    {
+      "raw_index": 222,
+      "company_id": 721,
+      "company": "Dhyan Networks and Technologies",
+      "city": "Chennai",
+      "job_title": "Hardware Test & Validation Engineer – Smart Street Light Controllers and Smart City Devices",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (dhyan.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.dhyan.com/company/careers/hardware-test-validation-engineer-smart-street-light-controllers-and-smart-city-devices/",
+      "application_url": "https://www.dhyan.com/?post_type=popup&p=14311",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "3+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (dhyan.com)"
+      ]
+    },
+    {
+      "raw_index": 233,
+      "company_id": 788,
+      "company": "Rubixe - AI Company In Chennai",
+      "city": "Chennai",
+      "job_title": "AI Internship Projects",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (rubixe.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://rubixe.com/ai-internship-projects",
+      "application_url": "https://rubixe.com/ai-internship-projects",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (rubixe.com)"
+      ]
+    },
+    {
+      "raw_index": 235,
+      "company_id": 795,
+      "company": "CubenSquare",
+      "city": "Chennai",
+      "job_title": "Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (cubensquare.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://cubensquare.com/internships/",
+      "application_url": "https://cubensquare.com/internships/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "AWS"
+      ],
+      "experience_mentions": [
+        "fresher"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (cubensquare.com)"
+      ]
+    },
+    {
+      "raw_index": 238,
+      "company_id": 795,
+      "company": "CubenSquare",
+      "city": "Chennai",
+      "job_title": "Data Science Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (cubensquare.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://cubensquare.com/datascience-internship/",
+      "application_url": "https://cubensquare.com/datascience-internship/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "entry-level"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (cubensquare.com)"
+      ]
+    },
+    {
+      "raw_index": 239,
+      "company_id": 795,
+      "company": "CubenSquare",
+      "city": "Chennai",
+      "job_title": "Python Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (cubensquare.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://cubensquare.com/python-internship-chennai/",
+      "application_url": "https://cubensquare.com/python-internship-chennai/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (cubensquare.com)"
+      ]
+    },
+    {
+      "raw_index": 240,
+      "company_id": 795,
+      "company": "CubenSquare",
+      "city": "Chennai",
+      "job_title": "Linux Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (cubensquare.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://cubensquare.com/linux-internship/",
+      "application_url": "https://cubensquare.com/linux-internship/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (cubensquare.com)"
+      ]
+    },
+    {
+      "raw_index": 241,
+      "company_id": 795,
+      "company": "CubenSquare",
+      "city": "Chennai",
+      "job_title": "Full Stack Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (cubensquare.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://cubensquare.com/full-stack-internship-chennai/",
+      "application_url": "https://cubensquare.com/full-stack-internship-chennai/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "React",
+        "Angular",
+        "JavaScript",
+        "Node.js",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (cubensquare.com)"
+      ]
+    },
+    {
+      "raw_index": 249,
+      "company_id": 803,
+      "company": "Merfantz Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Full Stack AI Engineer (GenAI & Agentic AI)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (merfantz.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.merfantz.com/merfantz-careers/full-stack-ai-engineer-genai-agentic-ai/",
+      "application_url": "https://www.merfantz.com/merfantz-careers/full-stack-ai-engineer-genai-agentic-ai/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "FastAPI",
+        "Docker",
+        "AWS",
+        "Azure"
+      ],
+      "experience_mentions": [
+        "5 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (merfantz.com)"
+      ]
+    },
+    {
+      "raw_index": 251,
+      "company_id": 803,
+      "company": "Merfantz Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Salesforce Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (merfantz.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.merfantz.com/merfantz-careers/salesforce-developer/",
+      "application_url": "https://www.merfantz.com/merfantz-careers/salesforce-developer/",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "2-4 Years",
+        "3 to 4 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (merfantz.com)"
+      ]
+    },
+    {
+      "raw_index": 253,
+      "company_id": 834,
+      "company": "SRM Technologies Private Limited",
+      "city": "Chennai",
+      "job_title": "Python Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (srmtech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://careers.srmtech.com/jobs/Careers/664168000027353054/Python-Developer?source=CareerSite",
+      "application_url": "https://careers.srmtech.com/jobs/Careers/664168000027353054/Python-Developer?source=CareerSite",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Docker",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "3 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (srmtech.com)"
+      ]
+    },
+    {
+      "raw_index": 255,
+      "company_id": 834,
+      "company": "SRM Technologies Private Limited",
+      "city": "Chennai",
+      "job_title": "JAVA & SQL Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (srmtech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://careers.srmtech.com/jobs/Careers/664168000026718167/JAVA-SQL-Developer?source=CareerSite",
+      "application_url": "https://careers.srmtech.com/jobs/Careers/664168000026718167/JAVA-SQL-Developer?source=CareerSite",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "SQL",
+        "MySQL"
+      ],
+      "experience_mentions": [
+        "3-4 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (srmtech.com)"
+      ]
+    },
+    {
+      "raw_index": 256,
+      "company_id": 834,
+      "company": "SRM Technologies Private Limited",
+      "city": "Chennai",
+      "job_title": "Junior AI Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (srmtech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://careers.srmtech.com/jobs/Careers/664168000026596521/Junior-AI-Engineer?source=CareerSite",
+      "application_url": "https://careers.srmtech.com/jobs/Careers/664168000026596521/Junior-AI-Engineer?source=CareerSite",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "HTML",
+        "CSS",
+        "Docker",
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (srmtech.com)"
+      ]
+    },
+    {
+      "raw_index": 257,
+      "company_id": 834,
+      "company": "SRM Technologies Private Limited",
+      "city": "Chennai",
+      "job_title": "Senior Data Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (srmtech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://careers.srmtech.com/jobs/Careers/664168000024665025/Senior-Data-Engineer?source=CareerSite",
+      "application_url": "https://careers.srmtech.com/jobs/Careers/664168000024665025/Senior-Data-Engineer?source=CareerSite",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "8+ Years",
+        "8+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (srmtech.com)"
+      ]
+    },
+    {
+      "raw_index": 263,
+      "company_id": 850,
+      "company": "Terzo Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Senior Staff Platform Engineer (Remote)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Authorized ATS / hiring platform (job-boards.greenhouse.io)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://job-boards.greenhouse.io/terzo/jobs/4522129009",
+      "application_url": "https://job-boards.greenhouse.io/terzo/jobs/4522129009",
+      "ats_platform": "Greenhouse",
+      "required_skills": [
+        "Docker",
+        "Azure"
+      ],
+      "experience_mentions": [
+        "7+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Authorized ATS / hiring platform (job-boards.greenhouse.io)"
+      ]
+    },
+    {
+      "raw_index": 264,
+      "company_id": 850,
+      "company": "Terzo Technologies Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Senior Staff Product Manager (Remote)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Authorized ATS / hiring platform (job-boards.greenhouse.io)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://job-boards.greenhouse.io/terzo/jobs/4520308009",
+      "application_url": "https://job-boards.greenhouse.io/terzo/jobs/4520308009",
+      "ats_platform": "Greenhouse",
+      "required_skills": [],
+      "experience_mentions": [
+        "7+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Authorized ATS / hiring platform (job-boards.greenhouse.io)"
+      ]
+    },
+    {
+      "raw_index": 276,
+      "company_id": 30,
+      "company": "Nextbrain Technologies Pvt Ltd | Bangalore",
+      "city": "Bangalore",
+      "job_title": "Cybersecurity Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (nextbraintech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.nextbraintech.com/careers/cybersecurity-engineer",
+      "application_url": "https://www.nextbraintech.com/careers/cybersecurity-engineer#modal1",
+      "ats_platform": null,
+      "required_skills": [
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "2 - 3 years",
+        "2 - 3 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (nextbraintech.com)"
+      ]
+    },
+    {
+      "raw_index": 295,
+      "company_id": 6,
+      "company": "Soliton Technologies Pvt Ltd",
+      "city": "Coimbatore",
+      "job_title": "Senior Executive – Early Careers Programs",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (solitontech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.solitontech.com/careers/147",
+      "application_url": "https://www.solitontech.com/careers/147",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "6 years",
+        "25 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (solitontech.com)"
+      ]
+    },
+    {
+      "raw_index": 298,
+      "company_id": 7,
+      "company": "Vital Hosting India Private Limited",
+      "city": "Coimbatore",
+      "job_title": "Sales Manager – Website & Software Development | Vital Hosting India private limited",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (vitalhosting.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://vitalhosting.in/careers/sales-manager-website-software-development/",
+      "application_url": "https://vitalhosting.in/careers/sales-manager-website-software-development/",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "1+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (vitalhosting.in)"
+      ]
+    },
+    {
+      "raw_index": 302,
+      "company_id": 44,
+      "company": "Techvolt Software",
+      "city": "Coimbatore",
+      "job_title": "Final Year Students Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (techvoltcoimbatore.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.techvoltcoimbatore.com/final-year-internship-coimbatore.php",
+      "application_url": "https://www.techvoltcoimbatore.com/final-year-internship-coimbatore.php",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "Node.js",
+        "MongoDB",
+        "Machine Learning",
+        "Git"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (techvoltcoimbatore.com)"
+      ]
+    },
+    {
+      "raw_index": 321,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "WEB DEVELOPER",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/web-developer",
+      "application_url": "https://www.iqtechway.com/careers/web-developer",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "React",
+        "Angular",
+        "JavaScript",
+        "Node.js",
+        "HTML",
+        "CSS",
+        "Git",
+        "Vue"
+      ],
+      "experience_mentions": [
+        "2+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 322,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "IOS DEVELOPER",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/ios-developer",
+      "application_url": "https://www.iqtechway.com/careers/ios-developer",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "5+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 323,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "GRAPHIC DESIGNER",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/graphic-designer",
+      "application_url": "https://www.iqtechway.com/careers/graphic-designer",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "5+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 324,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "DIGITAL MARKETING EXECUTIVE",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/digital-marketing-executive",
+      "application_url": "https://www.iqtechway.com/careers/digital-marketing-executive",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "2+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 327,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "SCRIPT WRITER",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/script-writer",
+      "application_url": "https://www.iqtechway.com/careers/script-writer",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "1-2 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 328,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "HR EXECUTIVE",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/hr-executive",
+      "application_url": "https://www.iqtechway.com/careers/hr-executive",
+      "ats_platform": null,
+      "required_skills": [
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "1 Year"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 330,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "SOCIAL MEDIA EXECUTIVE",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/social-media-executive",
+      "application_url": "https://www.iqtechway.com/careers/social-media-executive",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "Fresher",
+        "2 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 331,
+      "company_id": 52,
+      "company": "Iqtechway",
+      "city": "Coimbatore",
+      "job_title": "SALES EXECUTIVE",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (iqtechway.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.iqtechway.com/careers/sales-executive",
+      "application_url": "https://www.iqtechway.com/careers/sales-executive",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "1-2 Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (iqtechway.com)"
+      ]
+    },
+    {
+      "raw_index": 332,
+      "company_id": 54,
+      "company": "Live Stream Technologies",
+      "city": "Coimbatore",
+      "job_title": "Internships",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (livestreamtechnologies.co.in)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://livestreamtechnologies.co.in/final-year-internship-coimbatore.php",
+      "application_url": "https://livestreamtechnologies.co.in/final-year-internship-coimbatore.php",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "React",
+        "SQL",
+        "MySQL",
+        "AWS",
+        "Machine Learning",
+        "Artificial Intelligence"
+      ],
+      "experience_mentions": [],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (livestreamtechnologies.co.in)"
+      ]
+    },
+    {
+      "raw_index": 352,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Data Engineering Manager – (GCP, AI/ML & GenAI)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/data-engineering-manager/",
+      "application_url": "https://naveeratech.com/jobs/data-engineering-manager/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15+ Years",
+        "15+ years",
+        "5+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 353,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Lead GCP Data Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/lead-gcp-data-engineer/",
+      "application_url": "https://naveeratech.com/jobs/lead-gcp-data-engineer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "AWS",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "8+ Years",
+        "8+ years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 354,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Sr AI-Forward Dot Net Full Stack Engineer (React & Claude Code)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/sr-ai-forward-dot-net-full-stack-engineer-react-claude-code/",
+      "application_url": "https://naveeratech.com/jobs/sr-ai-forward-dot-net-full-stack-engineer-react-claude-code/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "React",
+        "JavaScript",
+        "SQL",
+        "AWS",
+        "C#",
+        ".NET",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "8+ Years",
+        "8+ years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 355,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Senior AI FullStack Engineer (Python + Reactjs)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/senior-ai-fullstack-engineer-python-reactjs/",
+      "application_url": "https://naveeratech.com/jobs/senior-ai-fullstack-engineer-python-reactjs/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "5+ Years",
+        "5 years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 358,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Senior AI/ML Engineer – GenAI",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/senior-ai-ml-engineer-genai/",
+      "application_url": "https://naveeratech.com/jobs/senior-ai-ml-engineer-genai/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "React",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "Azure",
+        "C#",
+        ".NET",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15+ years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 359,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "AWS Data Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/aws-data-engineer/",
+      "application_url": "https://naveeratech.com/jobs/aws-data-engineer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "4-12 Years",
+        "3+ years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 361,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Senior Data Analyst (Looker)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/senior-data-analyst-looker/",
+      "application_url": "https://naveeratech.com/jobs/senior-data-analyst-looker/",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "12 Years",
+        "4+ Years",
+        "12 years",
+        "4+ years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 362,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Associate GCP Data Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/associate-gcp-data-engineer/",
+      "application_url": "https://naveeratech.com/jobs/associate-gcp-data-engineer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "AWS",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "2+ Years",
+        "2+ years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 364,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Semiconductor Business Analyst",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/semiconductor-business-analyst/",
+      "application_url": "https://naveeratech.com/jobs/semiconductor-business-analyst/",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "C++",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "3 years",
+        "2 to 10 Years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 365,
+      "company_id": 270,
+      "company": "Naveera IT Consulting Private Limited",
+      "city": "Madurai",
+      "job_title": "Senior Looker Administrator",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (naveeratech.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://naveeratech.com/jobs/senior-looker-and-lookml-developer/",
+      "application_url": "https://naveeratech.com/jobs/senior-looker-and-lookml-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL",
+        "Artificial Intelligence",
+        "Git"
+      ],
+      "experience_mentions": [
+        "15 years",
+        "12 Years",
+        "4+ Years",
+        "12 years",
+        "4+ years",
+        "15+ Years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (naveeratech.com)"
+      ]
+    },
+    {
+      "raw_index": 372,
+      "company_id": 286,
+      "company": "GegoSoft Technologies",
+      "city": "Madurai",
+      "job_title": "iOS Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (gegosoft.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://gegosoft.com/careers/ios-developer",
+      "application_url": "https://gegosoft.com/careers/ios-developer",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "1-3 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (gegosoft.com)"
+      ]
+    },
+    {
+      "raw_index": 373,
+      "company_id": 286,
+      "company": "GegoSoft Technologies",
+      "city": "Madurai",
+      "job_title": "PHP Developer – Entry Level",
+      "category": "FRESHER",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (gegosoft.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://gegosoft.com/careers/php-developer",
+      "application_url": "https://gegosoft.com/careers/php-developer",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "Entry Level"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (gegosoft.com)"
+      ]
+    },
+    {
+      "raw_index": 374,
+      "company_id": 286,
+      "company": "GegoSoft Technologies",
+      "city": "Madurai",
+      "job_title": "Web Developer – Fresher",
+      "category": "FRESHER",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (gegosoft.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://gegosoft.com/careers/web-developer-fresher",
+      "application_url": "https://gegosoft.com/careers/web-developer-fresher",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "Fresher"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (gegosoft.com)"
+      ]
+    },
+    {
+      "raw_index": 375,
+      "company_id": 288,
+      "company": "Codelattice Digital Solutions",
+      "city": "Madurai",
+      "job_title": "Codelattice Internship",
+      "category": "INTERNSHIP",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (codelattice.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.codelattice.com/internship-opportunities",
+      "application_url": "https://www.codelattice.com/internship-opportunities",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "fresher"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (codelattice.com)"
+      ]
+    },
+    {
+      "raw_index": 376,
+      "company_id": 297,
+      "company": "Sirahu Technologies Private Ltd",
+      "city": "Madurai",
+      "job_title": "Senior Angular Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (sirahu.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.sirahu.com/jobs/sr-angular-developer/",
+      "application_url": "https://www.sirahu.com/jobs/sr-angular-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "3+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (sirahu.com)"
+      ]
+    },
+    {
+      "raw_index": 377,
+      "company_id": 297,
+      "company": "Sirahu Technologies Private Ltd",
+      "city": "Madurai",
+      "job_title": "Software Test Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (sirahu.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.sirahu.com/jobs/software-test-engineer/",
+      "application_url": "https://www.sirahu.com/jobs/software-test-engineer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "SQL",
+        "Docker",
+        "Selenium"
+      ],
+      "experience_mentions": [
+        "2 to 5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (sirahu.com)"
+      ]
+    },
+    {
+      "raw_index": 378,
+      "company_id": 297,
+      "company": "Sirahu Technologies Private Ltd",
+      "city": "Madurai",
+      "job_title": "Senior Java Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (sirahu.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.sirahu.com/jobs/sr-java-developer/",
+      "application_url": "https://www.sirahu.com/jobs/sr-java-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "JavaScript",
+        "SQL",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (sirahu.com)"
+      ]
+    },
+    {
+      "raw_index": 379,
+      "company_id": 297,
+      "company": "Sirahu Technologies Private Ltd",
+      "city": "Madurai",
+      "job_title": "Mid Level – Angular Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (sirahu.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.sirahu.com/jobs/mid-level-angular-developer/",
+      "application_url": "https://www.sirahu.com/jobs/mid-level-angular-developer/",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "AWS",
+        "Git"
+      ],
+      "experience_mentions": [
+        "1+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (sirahu.com)"
+      ]
+    },
+    {
+      "raw_index": 389,
+      "company_id": 2,
+      "company": "Syncfusion Software Private Limited",
+      "city": "Chennai",
+      "job_title": "Motion Graphics Designer",
+      "category": "FRESHER",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (syncfusion.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.syncfusion.com/careers/motion-graphics-designer/",
+      "application_url": "https://www.syncfusion.com/careers/motion-graphics-designer/apply/",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "0-1 Year",
+        "1 year"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (syncfusion.com)"
+      ]
+    },
+    {
+      "raw_index": 401,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Senior NOC Engineer – Level 2",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/senior-noc-engineer-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/senior-noc-engineer-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Python"
+      ],
+      "experience_mentions": [
+        "7 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 402,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Backup Engineer – Level 2",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/backup-engineer-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/backup-engineer-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "AWS",
+        "Azure"
+      ],
+      "experience_mentions": [
+        "8 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 403,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Database Engineer – Level 2",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/database-engineer-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/database-engineer-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 404,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Collaboration / DevTools Engineer – Level 2",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/collaboration-devtools-engineer-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/collaboration-devtools-engineer-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "Docker",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 405,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Digital Workspace Support – L1 / L2",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/digital-workspace-support-l1-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/digital-workspace-support-l1-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "4 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 406,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Delivery Lead – Technical Operations",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/delivery-lead-technical-operations",
+      "application_url": "https://www.changepond.com/careers/hiring/delivery-lead-technical-operations",
+      "ats_platform": null,
+      "required_skills": [
+        "AWS",
+        "Azure",
+        "Git"
+      ],
+      "experience_mentions": [
+        "16 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 407,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Team Lead – IT Monitoring & First Level Operations",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/team-lead-it-monitoring-l1",
+      "application_url": "https://www.changepond.com/careers/hiring/team-lead-it-monitoring-l1",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "7 years",
+        "2 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 408,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Lead NOC Engineer – Network Operations",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/lead-noc-engineer",
+      "application_url": "https://www.changepond.com/careers/hiring/lead-noc-engineer",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "10 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 410,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Senior Site Reliability Engineer (SRE)",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/senior-sre",
+      "application_url": "https://www.changepond.com/careers/hiring/senior-sre",
+      "ats_platform": null,
+      "required_skills": [],
+      "experience_mentions": [
+        "10+ year",
+        "5+ year",
+        "3+ year"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 411,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "System Engineer – MFT (Managed File Transfer) – Level 2",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/system-engineer-mft-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/system-engineer-mft-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Python"
+      ],
+      "experience_mentions": [
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 412,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Windows System Engineer – Level 2 Operations",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/windows-system-engineer-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/windows-system-engineer-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 413,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Lead Business Analyst – Real-Time Market Data",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/lead-business-analyst-market-data",
+      "application_url": "https://www.changepond.com/careers/hiring/lead-business-analyst-market-data",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "experience_mentions": [
+        "8 years",
+        "5+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 415,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Linux System Engineer – Level 2 Operations",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/linux-system-engineer-l2",
+      "application_url": "https://www.changepond.com/careers/hiring/linux-system-engineer-l2",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 416,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Java Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/java-engineer",
+      "application_url": "https://www.changepond.com/careers/hiring/java-engineer",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "experience_mentions": [
+        "15 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 417,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "DevOps Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/devops-engineer",
+      "application_url": "https://www.changepond.com/careers/hiring/devops-engineer",
+      "ats_platform": null,
+      "required_skills": [
+        "Git"
+      ],
+      "experience_mentions": [
+        "10 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 418,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "IT Monitoring Specialist",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/it-monitoring-specialist",
+      "application_url": "https://www.changepond.com/careers/hiring/it-monitoring-specialist",
+      "ats_platform": null,
+      "required_skills": [
+        "SQL",
+        "MySQL"
+      ],
+      "experience_mentions": [
+        "6 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 419,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Linux System Engineer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/linux-system-engineer",
+      "application_url": "https://www.changepond.com/careers/hiring/linux-system-engineer",
+      "ats_platform": null,
+      "required_skills": [
+        "Python",
+        "Git"
+      ],
+      "experience_mentions": [
+        "6 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 420,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Junior Tester",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/junior-tester",
+      "application_url": "https://www.changepond.com/careers/hiring/junior-tester",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "SQL",
+        "Selenium",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5 years",
+        "2 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 421,
+      "company_id": 61,
+      "company": "Changepond Technologies",
+      "city": "Chennai",
+      "job_title": "Senior Tester",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Matches registered employer domain (changepond.com)",
+      "application_link_status": "VALID_ACTIVE",
+      "original_job_url": "https://www.changepond.com/careers/hiring/senior-tester",
+      "application_url": "https://www.changepond.com/careers/hiring/senior-tester",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "SQL",
+        "Azure",
+        "Selenium",
+        "Git"
+      ],
+      "experience_mentions": [
+        "10 years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Matches registered employer domain (changepond.com)"
+      ]
+    },
+    {
+      "raw_index": 432,
+      "company_id": 673,
+      "company": "Tonik Financial India Pvt Ltd",
+      "city": "Chennai",
+      "job_title": "Fullstack Developer",
+      "category": "EXPERIENCED",
+      "employer_verified": true,
+      "employer_check": "Official employer email domain (tonik.com)",
+      "application_link_status": "VALID_EMAIL",
+      "original_job_url": "https://www.tonik.com/job-offers/fullstack-developer",
+      "application_url": "mailto:Hello@tonik.com?subject=Contact%20from%20website",
+      "ats_platform": null,
+      "required_skills": [
+        "Java",
+        "Python",
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "Git"
+      ],
+      "experience_mentions": [
+        "5+ years"
+      ],
+      "duplicate_of_db_record_id": null,
+      "reasons": [
+        "Official employer email domain (tonik.com)"
+      ]
+    }
+  ]
+}

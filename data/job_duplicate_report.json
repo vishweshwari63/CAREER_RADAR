@@ -1,0 +1,23 @@
+{
+    "total_master_records": 57,
+    "total_ats_records": 0,
+    "total_input_records": 57,
+    "unique_records": 56,
+    "normalized_output_records": 56,
+    "duplicate_records": 1,
+    "manual_review_records": 6,
+    "total_duplicate_groups": 1,
+    "groups": [
+        {
+            "type": "CANONICAL_URL",
+            "company": "nxtlogic software solutions",
+            "canonical_url": "https://www.nxtlogic.com/internship-training",
+            "ats_platform": null,
+            "external_id": null,
+            "primary_record": "CR-d5d7eb8981698bac4ad9d11a",
+            "duplicate_records": [
+                "https://www.nxtlogic.com/internship-training.html"
+            ]
+        }
+    ]
+}

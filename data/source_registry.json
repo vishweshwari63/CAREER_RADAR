@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Greenhouse",
+    "category": "ATS",
+    "integration": "EXISTING",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "Lever",
+    "category": "ATS",
+    "integration": "EXISTING",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "Workday",
+    "category": "ATS",
+    "integration": "EXISTING",
+    "status": "RATE_LIMITED"
+  },
+  {
+    "name": "SimplyHired",
+    "category": "JOB_BOARD",
+    "integration": "PENDING_AUTHORIZATION",
+    "status": "NOT_CONNECTED"
+  },
+  {
+    "name": "Cutshort",
+    "category": "JOB_BOARD",
+    "integration": "API_ACCESS_REVIEW",
+    "status": "NOT_CONNECTED"
+  },
+  {
+    "name": "Internshala",
+    "category": "JOB_BOARD",
+    "integration": "PERMISSION_REQUIRED",
+    "status": "NOT_CONNECTED"
+  },
+  {
+    "name": "Glassdoor",
+    "category": "JOB_BOARD",
+    "integration": "PARTNER_ACCESS_REVIEW",
+    "status": "NOT_CONNECTED"
+  },
+  {
+    "name": "Wellfound",
+    "category": "JOB_BOARD",
+    "integration": "AUTHENTICATED_ACCESS_REVIEW",
+    "status": "NOT_CONNECTED"
+  }
+,
+{
+    "name": "LinkedIn",
+    "category": "JOB_BOARD",
+    "integration": "PARTNER_ACCESS_REVIEW",
+    "status": "NOT_CONNECTED"
+},
+{
+    "name": "Naukri",
+    "category": "JOB_BOARD",
+    "integration": "API_ACCESS_REVIEW",
+    "status": "NOT_CONNECTED"
+},
+{
+    "name": "Indeed",
+    "category": "JOB_BOARD",
+    "integration": "API_ACCESS_REVIEW",
+    "status": "NOT_CONNECTED"
+}
+]

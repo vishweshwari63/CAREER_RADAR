@@ -1,0 +1,55 @@
+{
+    "total_sources": 8,
+    "ready_sources": 0,
+    "not_connected": 8,
+    "results": [
+        {
+            "source": "SimplyHired",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        },
+        {
+            "source": "Cutshort",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        },
+        {
+            "source": "Internshala",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        },
+        {
+            "source": "Glassdoor",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        },
+        {
+            "source": "Wellfound",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        },
+        {
+            "source": "LinkedIn",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        },
+        {
+            "source": "Naukri",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        },
+        {
+            "source": "Indeed",
+            "status": "AUTHORIZATION_REQUIRED",
+            "adapter_available": false,
+            "registry_status": "NOT_CONNECTED"
+        }
+    ]
+}

@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-12-06T05:15:37.068113+00:00",
+  "working_adapters": [
+    {
+      "name": "GreenhouseAdapter",
+      "category": "ATS",
+      "status": "WORKING",
+      "companies_detected_in_db": 2,
+      "notes": "Public Greenhouse boards JSON API adapter ready"
+    },
+    {
+      "name": "LeverAdapter",
+      "category": "ATS",
+      "status": "WORKING",
+      "companies_detected_in_db": 0,
+      "notes": "Public Lever postings JSON API adapter ready"
+    },
+    {
+      "name": "WorkdayAdapter",
+      "category": "ATS",
+      "status": "RATE_LIMITED_READY",
+      "companies_detected_in_db": 4,
+      "notes": "Public Workday CXS adapter implemented with bounded 429 retry/backoff; Temenos hit HTTP 429 in last run",
+      "last_run_result": [
+        {
+          "company": "Temenos India Pvt. Ltd.",
+          "platform": "Workday",
+          "status": "RATE_LIMITED",
+          "jobs_collected": 0,
+          "error": "Client error '429 Too Many Requests' for url 'https://temenos.wd103.myworkdayjobs.com/wday/cxs/temenos/Temenoscareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+        }
+      ]
+    },
+    {
+      "name": "Company Career Page Pipeline (HTTPX + Playwright SPA + PDF)",
+      "category": "COMPANY_CAREER_PAGES",
+      "status": "WORKING",
+      "companies_detected_in_db": 359,
+      "notes": "Primary verified job source across static HTML, sitemapindex, SPA, and PDF descriptions"
+    },
+    {
+      "name": "LinkedIn Job Post Intelligence (Authorized Gmail OAuth + Manual Intake)",
+      "category": "AUTHORIZED_INGESTION",
+      "status": "READY_PENDING_OAUTH_AND_MIGRATION",
+      "companies_detected_in_db": null,
+      "notes": "Requires authorized Gmail OAuth sign-in and migrate_linkedin_opportunities.py for server sync"
+    }
+  ],
+  "disconnected_portals": [
+    {
+      "name": "SimplyHired",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "PENDING_AUTHORIZATION",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    },
+    {
+      "name": "Cutshort",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "API_ACCESS_REVIEW",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    },
+    {
+      "name": "Internshala",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "PERMISSION_REQUIRED",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    },
+    {
+      "name": "Glassdoor",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "PARTNER_ACCESS_REVIEW",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    },
+    {
+      "name": "Wellfound",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "AUTHENTICATED_ACCESS_REVIEW",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    },
+    {
+      "name": "LinkedIn",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "PARTNER_ACCESS_REVIEW",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    },
+    {
+      "name": "Naukri",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "API_ACCESS_REVIEW",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    },
+    {
+      "name": "Indeed",
+      "category": "JOB_BOARD",
+      "status": "DISCONNECTED",
+      "integration_state": "API_ACCESS_REVIEW",
+      "registry_status": "NOT_CONNECTED",
+      "adapter_available": false,
+      "reason": "Authorization / partner API access required; unauthorized scraping disabled"
+    }
+  ],
+  "disconnected_portal_count": 8,
+  "ats_platforms_without_dedicated_api_adapter": [
+    {
+      "platform": "Ashby",
+      "companies_detected_in_db": 1,
+      "collection_method": "HTML/SPA career-page fallback"
+    },
+    {
+      "platform": "Darwinbox",
+      "companies_detected_in_db": 3,
+      "collection_method": "HTML/SPA career-page fallback"
+    },
+    {
+      "platform": "Keka",
+      "companies_detected_in_db": 3,
+      "collection_method": "HTML/SPA career-page fallback"
+    },
+    {
+      "platform": "SAP SuccessFactors",
+      "companies_detected_in_db": 3,
+      "collection_method": "HTML/SPA career-page fallback"
+    },
+    {
+      "platform": "Workable",
+      "companies_detected_in_db": 1,
+      "collection_method": "HTML/SPA career-page fallback"
+    }
+  ],
+  "job_board_report_summary": {
+    "total_sources": 8,
+    "ready_sources": 0,
+    "not_connected": 8
+  }
+}

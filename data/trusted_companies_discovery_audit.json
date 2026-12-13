@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Zoho Corporation",
+    "aliases": [
+      "zoho",
+      "zoho corp"
+    ],
+    "city": "Chennai",
+    "industry": "SaaS / Enterprise Software",
+    "website": "https://www.zoho.com/",
+    "career_url": "https://www.zoho.com/careers/",
+    "website_status": 200,
+    "website_final": "https://www.zoho.com/",
+    "career_status": 200,
+    "career_final": "https://www.zoho.com/careers/",
+    "ats_platform": "Custom",
+    "verified_accessible": true
+  },
+  {
+    "name": "Ramco Systems",
+    "aliases": [
+      "ramco"
+    ],
+    "city": "Chennai",
+    "industry": "Enterprise Software / ERP",
+    "website": "https://www.ramco.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "SuperOps",
+    "aliases": [
+      "superops.ai"
+    ],
+    "city": "Chennai",
+    "industry": "SaaS / IT Management",
+    "website": "https://superops.com/",
+    "career_url": "https://superops.com/careers",
+    "website_status": 200,
+    "website_final": "https://superops.com/",
+    "career_status": 200,
+    "career_final": "https://superops.com/careers",
+    "ats_platform": "Custom",
+    "verified_accessible": true
+  },
+  {
+    "name": "Rocketlane",
+    "aliases": [],
+    "city": "Chennai",
+    "industry": "SaaS / Customer Onboarding",
+    "website": "https://www.rocketlane.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "Facilio",
+    "aliases": [],
+    "city": "Chennai",
+    "industry": "SaaS / PropTech",
+    "website": "https://facilio.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "SurveySparrow",
+    "aliases": [],
+    "city": "Chennai",
+    "industry": "SaaS / Experience Management",
+    "website": "https://surveysparrow.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "Hexaware Technologies",
+    "aliases": [
+      "hexaware"
+    ],
+    "city": "Chennai",
+    "industry": "IT Services & Consulting",
+    "website": "https://hexaware.com/",
+    "website_status": 200,
+    "website_final": "https://hexaware.com/",
+    "discovered_career_links": [
+      "https://hexaware.com/about-us/join-hexaware/",
+      "https://jobs.hexaware.com/",
+      "https://jobs.hexaware.com"
+    ],
+    "career_url": "https://hexaware.com/about-us/join-hexaware/",
+    "career_status": 200,
+    "ats_platform": "Custom",
+    "verified_accessible": true
+  },
+  {
+    "name": "Tech Mahindra",
+    "aliases": [
+      "techm"
+    ],
+    "city": "Chennai",
+    "industry": "IT Services & Consulting",
+    "website": "https://www.techmahindra.com/",
+    "website_status": 200,
+    "website_final": "https://www.techmahindra.com/",
+    "discovered_career_links": [
+      "https://www.techmahindra.com/careers/",
+      "https://www.techmahindra.com/careers/techm-way/",
+      "https://www.techmahindra.com/careers/diversity-inclusion/",
+      "https://careers.techmahindra.com/",
+      "https://www.techmahindra.com/search?search=Jobs"
+    ],
+    "career_url": "https://www.techmahindra.com/careers/",
+    "career_status": 200,
+    "ats_platform": "Custom",
+    "verified_accessible": true
+  },
+  {
+    "name": "Neeyamo",
+    "aliases": [
+      "neeyamo enterprise solutions"
+    ],
+    "city": "Madurai",
+    "industry": "HRTech / Payroll SaaS",
+    "website": "https://www.neeyamo.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "Postman",
+    "aliases": [
+      "getpostman"
+    ],
+    "city": "Bengaluru",
+    "industry": "Developer Tools / SaaS",
+    "website": "https://www.postman.com/",
+    "career_url": "https://www.postman.com/company/careers/open-positions/",
+    "website_status": 200,
+    "website_final": "https://www.postman.com/",
+    "career_status": 200,
+    "career_final": "https://www.postman.com/company/careers/open-positions/",
+    "ats_platform": "Custom",
+    "verified_accessible": true
+  },
+  {
+    "name": "Razorpay",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "FinTech / Payments",
+    "website": "https://razorpay.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "BrowserStack",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "Developer Tools / Testing SaaS",
+    "website": "https://www.browserstack.com/",
+    "career_url": "https://www.browserstack.com/careers",
+    "website_status": 200,
+    "website_final": "https://www.browserstack.com/",
+    "career_status": 200,
+    "career_final": "https://www.browserstack.com/careers",
+    "ats_platform": "Custom",
+    "verified_accessible": true
+  },
+  {
+    "name": "Hasura",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "Developer Tools / GraphQL SaaS",
+    "website": "https://hasura.io/",
+    "website_status": null,
+    "website_error": "RemoteProtocolError",
+    "verified_accessible": false
+  },
+  {
+    "name": "Zerodha",
+    "aliases": [
+      "zerodha broking"
+    ],
+    "city": "Bengaluru",
+    "industry": "FinTech",
+    "website": "https://zerodha.com/",
+    "website_status": null,
+    "website_error": "RemoteProtocolError",
+    "verified_accessible": false
+  },
+  {
+    "name": "Atlassian",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "Enterprise SaaS / Developer Tools",
+    "website": "https://www.atlassian.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "Bosch Global Software Technologies",
+    "aliases": [
+      "bgsw",
+      "robert bosch engineering"
+    ],
+    "city": "Coimbatore",
+    "industry": "Automotive & Embedded Software R&D",
+    "website": "https://www.bosch-softwaretechnologies.com/",
+    "career_url": "https://www.bosch-softwaretechnologies.com/en/careers/",
+    "website_status": null,
+    "website_error": "ReadTimeout",
+    "career_status": null,
+    "career_error": "ConnectTimeout",
+    "ats_platform": "Custom",
+    "verified_accessible": false
+  },
+  {
+    "name": "Mphasis",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "IT Services & Cloud Consulting",
+    "website": "https://www.mphasis.com/",
+    "career_url": "https://careers.mphasis.com/",
+    "website_status": null,
+    "website_error": "ReadTimeout",
+    "career_status": null,
+    "career_error": "ConnectError",
+    "ats_platform": "Custom",
+    "verified_accessible": false
+  },
+  {
+    "name": "Swiggy",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "Consumer Tech / Food & Quick Commerce",
+    "website": "https://www.swiggy.com/",
+    "career_url": "https://careers.swiggy.com/",
+    "website_status": 202,
+    "website_final": "https://www.swiggy.com/",
+    "career_status": null,
+    "career_error": "ConnectError",
+    "ats_platform": "Custom",
+    "verified_accessible": false
+  },
+  {
+    "name": "Flipkart",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "E-Commerce & Engineering",
+    "website": "https://www.flipkart.com/",
+    "website_status": null,
+    "website_error": "ConnectError",
+    "verified_accessible": false
+  },
+  {
+    "name": "PhonePe",
+    "aliases": [],
+    "city": "Bengaluru",
+    "industry": "FinTech / Digital Payments",
+    "website": "https://www.phonepe.com/",
+    "website_status": null,
+    "website_error": "ConnectTimeout",
+    "verified_accessible": false
+  }
+]
