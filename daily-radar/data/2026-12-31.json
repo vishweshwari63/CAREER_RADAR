@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-31",
+  "audit": "14 potential matches; no verified posting timestamps. Public web searches covered Chennai, Bengaluru, Coimbatore, Madurai, Kochi and remote roles, graduate, trainee, Java, Python, AI/ML and internships across employer, Lever, Greenhouse, Ashby, Workday, Infopark and Indeed pages. Search results can be stale. Lever/Ashby direct page reads were unavailable for some listings; indexed descriptions used, verify availability before applying. Excluded expired IVBM deadline and 9Commerce January 2026 joining date. Search did not exhaust all portals; fewer than 100 substantiated. No applications submitted.",
+  "jobs": [
+    {
+      "id": "advance-sensing-software-engineer",
+      "title": "Software Engineer",
+      "company": "Advance Sensing",
+      "location": "Bengaluru",
+      "experience": "0–2 Years",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://www.advancesensing.com/pages/careers/careers/software-engineer.html",
+      "posted": "Not verified"
+    },
+    {
+      "id": "enterpret-ml-intern",
+      "title": "Machine Learning Intern",
+      "company": "Enterpret",
+      "location": "Bengaluru",
+      "experience": "At least one substantial project where you owned a system end-to-end",
+      "classification": "YELLOW",
+      "category": "Potential",
+      "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
+      "posted": "Not verified"
+    },
+    {
+      "id": "apps-team-trainee",
+      "title": "Software Developer Trainee",
+      "company": "Apps Team Technologies Pvt.Ltd.",
+      "location": "Kochi",
+      "experience": "Freshers",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://infopark.in/jobs/apps-team-technologies-pvt-ltd/software-developer-trainee-4",
+      "posted": "Not verified",
+      "email": "careers@appsteamtechnologies.com",
+      "emailEvidence": "https://infopark.in/jobs/apps-team-technologies-pvt-ltd/software-developer-trainee-4"
+    },
+    {
+      "id": "altos-python",
+      "title": "Jr. Python developer",
+      "company": "ALTOS Technologies",
+      "location": "Remote India",
+      "experience": "Freshers only",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://infopark.in/jobs/altos-technologies/jr-python-developer-1",
+      "posted": "Not verified",
+      "email": "nimyarakesh@altostechnologies.in",
+      "emailEvidence": "https://infopark.in/jobs/altos-technologies/jr-python-developer-1"
+    },
+    {
+      "id": "mashuptech-python-intern",
+      "title": "Python Developer Internship (Freshers)",
+      "company": "Mashuptech",
+      "location": "Infopark Kerala",
+      "experience": "fresh graduates",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://infopark.in/jobs/mashuptech/python-developer-internship-freshers",
+      "posted": "Not verified",
+      "email": "career@mashuptech.in",
+      "emailEvidence": "https://infopark.in/jobs/mashuptech/python-developer-internship-freshers"
+    },
+    {
+      "id": "lucidplus-java-trainee",
+      "title": "Development Trainee - Java",
+      "company": "LucidPlus Infotech Pvt Ltd",
+      "location": "Infopark Kerala",
+      "experience": "Java Development Interns",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://infopark.in/jobs/lucidplus/development-trainee-java",
+      "posted": "Not verified",
+      "email": "career@lucidplus.com",
+      "emailEvidence": "https://infopark.in/jobs/lucidplus/development-trainee-java"
+    },
+    {
+      "id": "idatalytics-ai-fresher",
+      "title": "Applied AI Engineer (Fresher)",
+      "company": "iDatalytics Pvt. Ltd.",
+      "location": "Kochi",
+      "experience": "Experience: 0-1",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://infopark.in/jobs/idatalytics-pvt-ltd",
+      "posted": "Not verified",
+      "email": "hr@idatalytics.com",
+      "emailEvidence": "https://infopark.in/jobs/idatalytics-pvt-ltd"
+    },
+    {
+      "id": "spiralcode-python-intern",
+      "title": "Python Intern (Backend & Automation Support)",
+      "company": "Spiralcode Innovates LLP",
+      "location": "Kochi",
+      "experience": "Freshers / Students / Recent Graduates in CS / IT / Engineering",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://infopark.in/jobs/spiralcode-innovates-llp/python-intern-backend-automation-support",
+      "posted": "Not verified",
+      "email": "hr@spiralcode.in",
+      "emailEvidence": "https://infopark.in/jobs/spiralcode-innovates-llp/python-intern-backend-automation-support"
+    },
+    {
+      "id": "smec-junior-developer",
+      "title": "Junior Developer IT Domains (Freshers B-Tech / BE / Diploma, BCA)",
+      "company": "SMEC Automation Pvt Ltd",
+      "location": "Infopark Kerala",
+      "experience": "Looking for Freshers from B tech/ BE, BCA,MCA and BSc streams",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://infopark.in/jobs/smec-automation-pvt-ltd/junior-developer-it-domains-freshers-b-tech-be-diploma-bca",
+      "posted": "Not verified"
+    },
+    {
+      "id": "brillio-associate-platform",
+      "title": "Associate Engineer, Applications & Platforms - R01573613",
+      "company": "Brillio",
+      "location": "Chennai",
+      "experience": "Entry-level role with up to 2 years of experience",
+      "classification": "YELLOW",
+      "category": "Potential",
+      "url": "https://jobs.lever.co/brillio-2/0aa83771-4fc6-4ed0-8898-dc79d718d9f6",
+      "posted": "Not verified"
+    },
+    {
+      "id": "wayground-software-intern",
+      "title": "Software Engineer, Intern",
+      "company": "Wayground",
+      "location": "Bengaluru",
+      "experience": "Hands-on experience with AI through projects, internships, hackathons, or personal explorations",
+      "classification": "YELLOW",
+      "category": "Potential",
+      "url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "posted": "Not verified"
+    },
+    {
+      "id": "ik-backend-intern",
+      "title": "Intern - Software Development Engineer ( Backend )",
+      "company": "Interview Kickstart",
+      "location": "Remote India",
+      "experience": "Currently pursuing or recently completed a degree in CS or a related field.",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://jobs.ashbyhq.com/interview-kickstart/bf2a4802-4180-440b-b5bf-5f8058e69846",
+      "posted": "Not verified"
+    },
+    {
+      "id": "ik-software-intern",
+      "title": "Intern - Software Development Engineer",
+      "company": "Interview Kickstart",
+      "location": "Remote India",
+      "experience": "Intern",
+      "classification": "YELLOW",
+      "category": "Potential",
+      "url": "https://jobs.ashbyhq.com/interview-kickstart/75a4630b-8160-4d41-9612-7fe828771cc5",
+      "posted": "Not verified"
+    },
+    {
+      "id": "ik-agentic-intern",
+      "title": "Intern - Agentic AI",
+      "company": "Interview Kickstart",
+      "location": "Remote India",
+      "experience": "student or recent graduate",
+      "classification": "GREEN",
+      "category": "Potential",
+      "url": "https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916",
+      "posted": "Not verified"
+    }
+  ]
+}

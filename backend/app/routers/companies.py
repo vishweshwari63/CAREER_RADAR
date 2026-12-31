@@ -324,7 +324,12 @@ def get_companies(
             Company,
             func.count(Job.record_id).label("job_count")
         )
-        .outerjoin(Job, Company.id == Job.company_id)
+        .outerjoin(
+            Job,
+            (Company.id == Job.company_id)
+            & (Job.is_duplicate.is_(False))
+            & (Job.is_expired.is_(False)),
+        )
         .group_by(Company.id)
     )
 
@@ -463,9 +468,14 @@ def get_company(
             detail="Company not found"
         )
 
+    active_jobs = [
+        job for job in company.jobs
+        if not job.is_duplicate and not job.is_expired
+    ]
+
     result = serialize_company(
         company,
-        len(company.jobs),
+        len(active_jobs),
         industry=resolve_company_category(company),
     )
 
@@ -478,7 +488,7 @@ def get_company(
             "publication_status": job.publication_status,
             "review_status": job.review_status
         }
-        for job in company.jobs
+        for job in active_jobs
     ]
 
     return result

@@ -106,7 +106,7 @@ class GreenhouseAdapter:
                 item.get("name")
                 for item in job.get("offices", [])
             ],
-            "posted_date": job.get("updated_at"),
+            "posted_date": job.get("created_at"),
             "source_type": "ATS",
             "source_platform": "Greenhouse",
             "collected_at": datetime.now(

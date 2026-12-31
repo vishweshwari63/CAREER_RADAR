@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { MotionConfig } from 'motion/react'
+import { AnimatePresence, MotionConfig, motion } from 'motion/react'
 import {
   Activity,
   AlertCircle,
@@ -7,11 +7,13 @@ import {
   Bell,
   BriefcaseBusiness,
   Building2,
+  ChevronDown,
   Compass,
   ExternalLink,
   Globe,
   GraduationCap,
   LayoutDashboard,
+  LayoutGrid,
   Link2Off,
   Mail,
   MapPin,
@@ -29,6 +31,7 @@ import CompaniesExplorer from './CompaniesExplorer'
 import SourcesExplorer from './SourcesExplorer'
 import ActivityExplorer from './ActivityExplorer'
 import SettingsExplorer from './SettingsExplorer'
+import PersonalAgent from './PersonalAgent'
 import LinkedInOpportunitiesExplorer from './LinkedInOpportunitiesExplorer'
 import JobDetailModal from './components/JobDetailModal'
 import { CareerRadarOrbit } from './components/CareerRadarOrbit'
@@ -53,6 +56,8 @@ import type {
 } from './types'
 
 type PageId =
+  | 'daily-radar'
+  | 'personal-agent'
   | 'overview'
   | 'opportunities'
   | 'jobs'
@@ -61,6 +66,8 @@ type PageId =
   | 'sources'
   | 'activity'
   | 'settings'
+
+type DailyRadarView = 'jobs' | 'applications' | 'settings'
 
 interface SchedulerSummary {
   scheduler_running: boolean
@@ -121,6 +128,8 @@ const WORKSPACE_NAV: Array<{
   icon: typeof LayoutDashboard
 }> = [
   { id: 'overview', label: 'Overview', icon: LayoutDashboard },
+  { id: 'daily-radar', label: 'Daily Job Radar', icon: Radar },
+  { id: 'personal-agent', label: 'Personal Job Agent', icon: Radar },
   { id: 'jobs', label: 'Discover Jobs', icon: BriefcaseBusiness },
   { id: 'opportunities', label: 'Opportunities', icon: Compass },
   { id: 'companies', label: 'Companies', icon: Building2 },
@@ -150,6 +159,10 @@ const QUICK_TRACK_FILTERS = [
 
 function App() {
   const [activePage, setActivePage] = useState<PageId>('overview')
+  const [dailyRadarExpanded, setDailyRadarExpanded] = useState<boolean>(false)
+  const [dailyRadarView, setDailyRadarView] = useState<DailyRadarView>('jobs')
+  const [dailyRadarAppliedCount, setDailyRadarAppliedCount] = useState<number>(0)
+  const [dailyRadarFrameHeight, setDailyRadarFrameHeight] = useState<number>(980)
   const [sidebarMinimized, setSidebarMinimized] = useState(false)
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false)
 
@@ -172,6 +185,71 @@ function App() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [reloadTick, setReloadTick] = useState(0)
+  const [jobLiveReady, setJobLiveReady] = useState(false)
+
+  useEffect(() => {
+    let active = true
+    fetch('http://127.0.0.1:8787/api/dashboard', { cache: 'no-store' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((payload: { statuses?: Array<{ status: string }> } | null) => {
+        if (!active || !payload?.statuses) return
+        const sent = payload.statuses.filter((s) => s.status === 'Sent by email').length
+        setDailyRadarAppliedCount(sent)
+      })
+      .catch(() => {
+        // Daily Job Radar service may be stopped until launched
+      })
+
+    const onMessage = (event: MessageEvent) => {
+      if (event.origin !== 'http://127.0.0.1:8787' && event.origin !== 'http://localhost:8787') {
+        return
+      }
+      const msg = event.data as {
+        type?: string
+        height?: number
+        appliedCount?: number
+        view?: DailyRadarView
+      } | null
+      if (!msg || msg.type !== 'careerradar-daily-radar-meta') return
+      if (typeof msg.height === 'number' && msg.height > 200) {
+        setDailyRadarFrameHeight(Math.ceil(msg.height))
+      }
+      if (typeof msg.appliedCount === 'number') {
+        setDailyRadarAppliedCount(msg.appliedCount)
+      }
+      if (msg.view === 'jobs' || msg.view === 'applications' || msg.view === 'settings') {
+        setDailyRadarView(msg.view)
+      }
+    }
+    window.addEventListener('message', onMessage)
+    return () => {
+      active = false
+      window.removeEventListener('message', onMessage)
+    }
+  }, [])
+
+  useEffect(() => {
+    let active = true
+    let lastChecked = ''
+    let pending = false
+    const update = async (force = false) => {
+      if (pending) return
+      pending = true
+      try {
+        const { data } = await api.post<{ fresh: boolean; checked_at: string | null }>('/api/jobs/live-refresh', null, { params: { force } })
+        if (active) setJobLiveReady(data.fresh)
+        if (active && data.fresh && data.checked_at && data.checked_at !== lastChecked) {
+          lastChecked = data.checked_at
+          setReloadTick(t => t + 1)
+          window.dispatchEvent(new Event('careerradar-live-jobs-updated'))
+        }
+      } catch { if (active) setJobLiveReady(false) }
+      finally { pending = false }
+    }
+    void update()
+    const timer = setInterval(() => void update(), 5000)
+    return () => { active = false; clearInterval(timer) }
+  }, [])
 
   const [selectedJob, setSelectedJob] = useState<Job | null>(null)
   const [detailLoading, setDetailLoading] = useState(false)
@@ -187,9 +265,10 @@ function App() {
         limit: 6,
         sort_by: 'newest',
         include_expired: false,
+        live_only: true,
       }
       if (feedMode === 'fresher_first') {
-        jobParams.fresher_first = true
+        jobParams.category_view = 'fresher'
       }
 
       try {
@@ -202,7 +281,7 @@ function App() {
           activityRes,
           appsRes,
         ] = await Promise.allSettled([
-          api.get<DashboardStatsType>('/api/dashboard/stats'),
+          api.get<DashboardStatsType>('/api/dashboard/stats', { params: { live_only: true } }),
           api.get<JobsResponse>('/api/jobs', { params: jobParams }),
           api.get<CompaniesResponse>('/api/companies', {
             params: { limit: 4, offset: 0, sort_by: 'jobs_desc' },
@@ -274,9 +353,36 @@ function App() {
 
   const handleNavigate = useCallback((page: PageId) => {
     setActivePage(page)
+    if (page === 'daily-radar') {
+      setDailyRadarExpanded(true)
+    }
     setMobileSidebarOpen(false)
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }, [])
+
+  const openDailyRadarView = useCallback((view: DailyRadarView) => {
+    setDailyRadarView(view)
+    setDailyRadarExpanded(true)
+    setActivePage('daily-radar')
+    setMobileSidebarOpen(false)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }, [])
+
+  const toggleDailyRadarAccordion = useCallback(() => {
+    if (sidebarMinimized) {
+      setSidebarMinimized(false)
+      setDailyRadarExpanded(true)
+      setActivePage('daily-radar')
+      return
+    }
+    if (activePage !== 'daily-radar') {
+      setDailyRadarExpanded(true)
+      setActivePage('daily-radar')
+      setMobileSidebarOpen(false)
+      return
+    }
+    setDailyRadarExpanded((prev) => !prev)
+  }, [activePage, sidebarMinimized])
 
   const openJobsWithCategory = useCallback(
     (category: string, query = '', city = '') => {
@@ -301,7 +407,7 @@ function App() {
     if (!job.record_id || job.is_shortlist_preview) return
     setDetailLoading(true)
     try {
-      const response = await api.get<Job>(`/api/jobs/${job.record_id}`)
+      const response = await api.get<Job>(`/api/jobs/${job.record_id}`, { params: { live_only: true } })
       setSelectedJob(response.data)
     } catch {
       // Fall back cleanly to the card payload if detail endpoint fails
@@ -443,6 +549,87 @@ function App() {
                 {WORKSPACE_NAV.map((item) => {
                   const Icon = item.icon
                   const isActive = activePage === item.id
+
+                  if (item.id === 'daily-radar') {
+                    const isSubOpen = dailyRadarExpanded && !sidebarMinimized
+                    return (
+                      <div key={item.id} className="cr-nav-accordion">
+                        <button
+                          type="button"
+                          className={`cr-nav-item cr-nav-accordion__trigger ${
+                            isActive ? 'cr-nav-item--parent-active' : ''
+                          }`}
+                          onClick={toggleDailyRadarAccordion}
+                          aria-expanded={isSubOpen}
+                          aria-controls="daily-radar-submenu"
+                          title={sidebarMinimized ? item.label : undefined}
+                        >
+                          <Icon size={18} className="cr-nav-item__icon" aria-hidden="true" />
+                          {!sidebarMinimized && (
+                            <>
+                              <span className="cr-nav-item__label">{item.label}</span>
+                              <ChevronDown
+                                size={15}
+                                className={`cr-nav-chevron ${isSubOpen ? 'cr-nav-chevron--open' : ''}`}
+                                aria-hidden="true"
+                              />
+                            </>
+                          )}
+                        </button>
+
+                        <AnimatePresence initial={false}>
+                          {isSubOpen && (
+                            <motion.div
+                              id="daily-radar-submenu"
+                              className="cr-nav-submenu"
+                              initial={{ height: 0, opacity: 0 }}
+                              animate={{ height: 'auto', opacity: 1 }}
+                              exit={{ height: 0, opacity: 0 }}
+                              transition={{ duration: 0.2, ease: 'easeOut' }}
+                            >
+                              <button
+                                type="button"
+                                className={`cr-nav-subitem ${
+                                  isActive && dailyRadarView === 'jobs' ? 'cr-nav-subitem--active' : ''
+                                }`}
+                                onClick={() => openDailyRadarView('jobs')}
+                                aria-current={isActive && dailyRadarView === 'jobs' ? 'page' : undefined}
+                              >
+                                <LayoutGrid size={15} className="cr-nav-subitem__icon" aria-hidden="true" />
+                                <span className="cr-nav-subitem__label">Job dashboard</span>
+                              </button>
+
+                              <button
+                                type="button"
+                                className={`cr-nav-subitem ${
+                                  isActive && dailyRadarView === 'applications' ? 'cr-nav-subitem--active' : ''
+                                }`}
+                                onClick={() => openDailyRadarView('applications')}
+                                aria-current={isActive && dailyRadarView === 'applications' ? 'page' : undefined}
+                              >
+                                <BriefcaseBusiness size={15} className="cr-nav-subitem__icon" aria-hidden="true" />
+                                <span className="cr-nav-subitem__label">Applications</span>
+                                <span className="cr-nav-subitem__badge">{dailyRadarAppliedCount}</span>
+                              </button>
+
+                              <button
+                                type="button"
+                                className={`cr-nav-subitem ${
+                                  isActive && dailyRadarView === 'settings' ? 'cr-nav-subitem--active' : ''
+                                }`}
+                                onClick={() => openDailyRadarView('settings')}
+                                aria-current={isActive && dailyRadarView === 'settings' ? 'page' : undefined}
+                              >
+                                <Settings size={15} className="cr-nav-subitem__icon" aria-hidden="true" />
+                                <span className="cr-nav-subitem__label">Application settings</span>
+                              </button>
+                            </motion.div>
+                          )}
+                        </AnimatePresence>
+                      </div>
+                    )
+                  }
+
                   return (
                     <button
                       key={item.id}
@@ -547,7 +734,10 @@ function App() {
           </header>
 
           <main className="cr-main">
-            {activePage === 'overview' ? (
+            {!jobLiveReady && ['overview', 'jobs', 'opportunities', 'personal-agent'].includes(activePage) ? (
+              <div className="explorer-state" role="status"><h2>Live job verification</h2>
+                <p>Waiting for the backend to finish checking current employer listings. Ensure the updated CareerRadar backend is running.</p></div>
+            ) : activePage === 'overview' ? (
               <div className="cr-overview">
                 {error && (
                   <div className="cr-error-banner" role="alert">
@@ -969,6 +1159,33 @@ function App() {
 
                 <FinalCTA onStartExploring={() => handleNavigate('jobs')} />
               </div>
+            ) : activePage === 'daily-radar' ? (
+              <section className="cr-daily-radar-section">
+                <header className="cr-daily-radar-header">
+                  <div>
+                    <span className="cr-kicker">AUTOMATED DAILY FEED</span>
+                    <h1>Daily Job Radar</h1>
+                  </div>
+                  <a
+                    className="cr-btn cr-btn--secondary cr-btn--sm"
+                    href={`http://127.0.0.1:8787/?view=${dailyRadarView}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Open separately</span>
+                    <ExternalLink size={15} aria-hidden="true" />
+                  </a>
+                </header>
+                <iframe
+                  title="Daily Job Radar"
+                  className="cr-daily-radar-frame"
+                  src={`http://127.0.0.1:8787/?embed=true&view=${dailyRadarView}`}
+                  scrolling="no"
+                  style={{ height: `${dailyRadarFrameHeight}px` }}
+                />
+              </section>
+            ) : activePage === 'personal-agent' ? (
+              <PersonalAgent />
             ) : activePage === 'opportunities' ? (
               <OpportunitiesExplorer />
             ) : activePage === 'jobs' ? (

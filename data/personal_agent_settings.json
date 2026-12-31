@@ -1,0 +1,14 @@
+{
+  "auto_apply_enabled": true,
+  "daily_target": 10,
+  "discovery_interval_hours": 3,
+  "report_recipient": null,
+  "weights": {
+    "skills": 30,
+    "eligibility": 25,
+    "experience": 15,
+    "location": 15,
+    "role": 10,
+    "salary": 5
+  }
+}

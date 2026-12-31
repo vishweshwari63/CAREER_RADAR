@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from backend.app.matching.profile_details import extract_profile_details
 from pathlib import Path
 from typing import Any
 
@@ -92,6 +93,7 @@ def normalize_profile(raw: dict[str, Any] | None) -> dict[str, Any]:
             val = [item.strip() for item in val.split(",") if item.strip()]
         data[list_key] = list(dict.fromkeys(str(item).strip() for item in val if str(item).strip()))
 
+    data.update(extract_profile_details(raw or {}))
     return data
 
 
@@ -99,12 +101,12 @@ def load_candidate_profile(profile_path: Path | None = None) -> dict[str, Any]:
     """Load the configured candidate profile from disk, falling back to default."""
     target = profile_path or PROFILE_FILE
     if not target.exists():
-        return dict(DEFAULT_CANDIDATE_PROFILE)
+        return normalize_profile(None)
     try:
         raw = json.loads(target.read_text(encoding="utf-8"))
         return normalize_profile(raw)
     except (OSError, json.JSONDecodeError):
-        return dict(DEFAULT_CANDIDATE_PROFILE)
+        return normalize_profile(None)
 
 
 def save_candidate_profile(payload: dict[str, Any], profile_path: Path | None = None) -> dict[str, Any]:

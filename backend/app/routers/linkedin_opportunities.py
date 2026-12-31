@@ -24,6 +24,12 @@ from backend.app.linkedin_intel.collector import (
     GMAIL_TOKEN_ENDPOINT,
     get_gmail_oauth_status,
 )
+from backend.app.linkedin_intel.live_feed import (
+    checked_at_for,
+    deduplicate_rows,
+    feed_state,
+    start_refresh,
+)
 from backend.app.linkedin_intel.pipeline import (
     ingest_email_notification_text,
     ingest_single_candidate,
@@ -76,7 +82,7 @@ class UpdateUserStatusRequest(BaseModel):
     user_status: Literal["NEW", "SAVED", "APPLIED", "DISMISSED"]
 
 
-def serialize_linkedin_opportunity(item: LinkedInOpportunity) -> dict:
+def serialize_linkedin_opportunity(item: LinkedInOpportunity, *, live=False) -> dict:
     snap = compute_linkedin_verification_snapshot(item)
     return {
         "id": item.id,
@@ -124,11 +130,22 @@ def serialize_linkedin_opportunity(item: LinkedInOpportunity) -> dict:
         "applied_at": item.applied_at,
         "created_at": item.created_at,
         "updated_at": item.updated_at,
+        **({
+            "verification_status": "VERIFIED",
+            "application_availability": "DIRECT_APPLICATION_OPEN",
+            "has_valid_application_destination": True,
+            "resolved_application_url": item.application_url,
+            "verification_reason": "Employer listing checked live for matching title and application signals",
+            "live_checked_at": checked_at_for(item.id),
+        } if live else {}),
     }
 
 
-def _compute_tab_counts(db: Session) -> dict[str, int]:
-    all_rows = db.scalars(select(LinkedInOpportunity)).all()
+def _compute_tab_counts(db: Session, live_ids: set[int] | None = None) -> dict[str, int]:
+    query = select(LinkedInOpportunity)
+    if live_ids is not None:
+        query = query.where(LinkedInOpportunity.id.in_(live_ids))
+    all_rows = deduplicate_rows(db.scalars(query).all())
     return {
         "all": len(all_rows),
         "new": sum(1 for r in all_rows if r.user_status == "NEW" and not r.is_expired),
@@ -145,6 +162,16 @@ def _compute_tab_counts(db: Session) -> dict[str, int]:
         "saved": sum(1 for r in all_rows if r.user_status == "SAVED"),
         "applied": sum(1 for r in all_rows if r.user_status == "APPLIED"),
     }
+
+
+@router.get("/live-status")
+async def live_status():
+    return feed_state()[0]
+
+
+@router.post("/live-refresh")
+async def live_refresh(force: bool = False):
+    return start_refresh(force=force)
 
 
 @router.get("/gmail/status")
@@ -185,7 +212,7 @@ async def gmail_connect():
         "client_id": client_id,
         "redirect_uri": GOOGLE_REDIRECT_URI,
         "response_type": "code",
-        "scope": " ".join(GMAIL_REQUIRED_SCOPES),
+        "scope": GMAIL_READONLY_SCOPE,
         "access_type": "offline",
         "prompt": "consent",
         "state": state,
@@ -294,6 +321,7 @@ def list_linkedin_opportunities(
         pattern="^(all|new|fresher|internship|needs_verification|expired|saved|applied)$",
     ),
     search: str | None = None,
+    live_only: bool = False,
     classification: str | None = None,
     verification_status: str | None = None,
     limit: int = Query(20, ge=1, le=100),
@@ -302,6 +330,9 @@ def list_linkedin_opportunities(
 ):
     try:
         query = select(LinkedInOpportunity)
+        live_ids = feed_state()[1] if live_only else None
+        if live_ids is not None:
+            query = query.where(LinkedInOpportunity.id.in_(live_ids))
 
         if tab == "new":
             query = query.where(LinkedInOpportunity.user_status == "NEW", LinkedInOpportunity.is_expired.is_(False))
@@ -345,20 +376,23 @@ def list_linkedin_opportunities(
         if verification_status:
             query = query.where(LinkedInOpportunity.verification_status == verification_status.upper())
 
-        total = db.scalar(select(func.count()).select_from(query.order_by(None).subquery())) or 0
-        items = db.scalars(
+        all_matched = db.scalars(
             query.order_by(LinkedInOpportunity.created_at.desc(), LinkedInOpportunity.id.desc())
-            .limit(limit)
-            .offset(offset)
         ).all()
+        deduped = deduplicate_rows(all_matched)
+        # Preserve original newest-first ordering across kept unique opportunities
+        kept_ids = {r.id for r in deduped}
+        ordered_unique = [r for r in all_matched if r.id in kept_ids]
+        total = len(ordered_unique)
+        items = ordered_unique[offset : offset + limit]
 
         return {
             "table_ready": True,
             "total": total,
             "limit": limit,
             "offset": offset,
-            "tab_counts": _compute_tab_counts(db),
-            "results": [serialize_linkedin_opportunity(i) for i in items],
+            "tab_counts": _compute_tab_counts(db, live_ids),
+            "results": [serialize_linkedin_opportunity(i, live=live_only) for i in items],
         }
     except (ProgrammingError, OperationalError):
         db.rollback()

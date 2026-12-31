@@ -1,4 +1,4 @@
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, suppress
 from datetime import datetime, timedelta
 import asyncio
 import logging
@@ -12,11 +12,13 @@ from fastapi.responses import JSONResponse
 from sqlalchemy import text
 
 from backend.app.core.database import SessionLocal
+from backend.app.linkedin_intel.live_feed import monitor_live_feed
 from backend.app.discovery.company_discovery import (
     get_configured_locations,
     run_discovery,
 )
 from backend.app.routers import (
+    personal_agent,
     activity,
     applications,
     collection_notifications,
@@ -32,6 +34,10 @@ from backend.app.routers import (
 from backend.app.scraper.ats_collection_engine import ATSCollectionEngine
 from backend.app.scraper.company_monitor import run_monitor
 from backend.app.services.notification_service import process_pending_notifications
+from backend.app.routers import company_outreach
+from backend.app.services.company_outreach import scheduled_outreach
+from backend.app.routers import smart_search
+from backend.app.routers.smart_search import run_cycle
 
 logger = logging.getLogger("careerradar.scheduler")
 
@@ -164,16 +170,53 @@ def register_scheduled_jobs(target_scheduler: BackgroundScheduler) -> None:
         )
 
 
+async def outreach_loop():
+    await asyncio.sleep(30)
+    while True:
+        try:
+            await scheduled_outreach()
+        except Exception:
+            logger.exception("Company outreach preparation failed")
+        await asyncio.sleep(3 * 60 * 60)
+
+
+async def smart_search_loop():
+    await asyncio.sleep(45)
+    while True:
+        started = asyncio.get_running_loop().time()
+        try:
+            await run_cycle()
+        except Exception:
+            logger.exception("Smart search failed")
+        await asyncio.sleep(max(0, 900 - (asyncio.get_running_loop().time() - started)))
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    register_scheduled_jobs(scheduler)
-    if not scheduler.running:
-        scheduler.start()
+    if os.getenv('LEGACY_SCHEDULER_ENABLED', 'true').lower() == 'true':
+        register_scheduled_jobs(scheduler)
+        if not scheduler.running:
+            scheduler.start()
 
-    yield
-
-    if scheduler.running:
-        scheduler.shutdown(wait=False)
+    smart_task = asyncio.create_task(smart_search_loop()) if AUTOMATION_ENABLED else None
+    outreach_task = asyncio.create_task(outreach_loop()) if AUTOMATION_ENABLED else None
+    live_monitor = asyncio.create_task(monitor_live_feed())
+    try:
+        yield
+    finally:
+        if smart_task:
+            smart_task.cancel()
+            with suppress(asyncio.CancelledError):
+                await smart_task
+        if outreach_task:
+            outreach_task.cancel()
+            with suppress(asyncio.CancelledError):
+                await outreach_task
+        live_monitor.cancel()
+        with suppress(asyncio.CancelledError):
+            await live_monitor
+        if scheduler.running:
+            scheduler.shutdown(wait=False)
 
 
 app = FastAPI(
@@ -201,8 +244,21 @@ app.include_router(activity.router)
 app.include_router(sources.router)
 app.include_router(discovery.router)
 app.include_router(applications.router)
+app.include_router(company_outreach.router)
+app.include_router(smart_search.router)
 app.include_router(linkedin_opportunities.router)
 app.include_router(profile.router)
+app.include_router(personal_agent.router)
+from backend.app.routers import personal_reports
+app.include_router(personal_reports.router)
+from backend.app.routers import personal_worker
+app.include_router(personal_worker.router)
+from backend.app.routers import agent_settings
+app.include_router(agent_settings.router)
+from backend.app.routers import report_delivery
+app.include_router(report_delivery.router)
+from backend.app.routers import personal_preparation
+app.include_router(personal_preparation.router)
 app.include_router(verification.router)
 app.include_router(collection_notifications.collection_router)
 app.include_router(collection_notifications.notifications_router)

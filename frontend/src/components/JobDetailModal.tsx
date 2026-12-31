@@ -14,7 +14,7 @@ import {
   X,
 } from 'lucide-react'
 import type { Job } from '../types'
-import { verifyJobRecord } from '../services/api'
+import api, { verifyJobRecord } from '../services/api'
 import { VerificationBadge } from './VerificationBadge'
 
 interface JobDetailModalProps {
@@ -40,6 +40,17 @@ export default function JobDetailModal({
 }: JobDetailModalProps) {
   const isOpen = Boolean(job || loading)
   const [verifying, setVerifying] = useState(false)
+  const [match, setMatch] = useState<{ total: number; category: string; points: Record<string, number>; weights: Record<string, number>; notes: string[] } | null>(null)
+  const [scoreError, setScoreError] = useState('')
+  const recordId = job?.record_id
+  useEffect(() => {
+    let active = true
+    setMatch(null); setScoreError('')
+    if (recordId) api.post(`/api/personal-agent/jobs/${encodeURIComponent(recordId)}/score`, {})
+      .then(r => { if (active) setMatch(r.data) })
+      .catch(() => { if (active) setScoreError('Match score unavailable') })
+    return () => { active = false }
+  }, [recordId])
 
   useEffect(() => {
     if (!isOpen) return
@@ -112,6 +123,11 @@ export default function JobDetailModal({
               )}
             </p>
 
+            {match && <section className="pa-panel"><h3>Resume match · {match.total}/100</h3>
+              <p>{match.category}</p><div className="pa-score-grid">{Object.entries(match.points).map(([key, value]) =>
+                <span key={key}>{key} {value}/{match.weights[key]}</span>)}</div>
+              {match.notes.map(note => <p className="pa-muted" key={note}>{note}</p>)}</section>}
+            {scoreError && <p className="pa-muted">{scoreError}</p>}
             <div className="modal-badges">
               <VerificationBadge
                 status={job.verification_status || job.publication_status}

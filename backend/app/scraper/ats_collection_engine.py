@@ -277,6 +277,7 @@ class ATSCollectionEngine:
         resolve_embedded_url: bool = True,
         verify_live_urls: bool = False,
         notify_on_updates: bool = False,
+        queue_notifications: bool = True,
     ) -> dict[str, Any]:
         """Collect jobs across supported ATS boards, persist to PostgreSQL, and log ScanHistory."""
         if not COLLECTION_LOCK.acquire(blocking=False):
@@ -323,6 +324,7 @@ class ATSCollectionEngine:
                     scan_type="ATS_JOB_COLLECTION",
                     verify_live_urls=verify_live_urls,
                     notify_on_updates=notify_on_updates,
+                    queue_notifications=queue_notifications,
                 )
 
             if write_json_artifacts:

@@ -7,6 +7,7 @@ from typing import Any
 from urllib.parse import urlparse
 
 import httpx
+from careerradar_probe_limits import host_limited, record_limit
 
 from backend.app.linkedin_intel.extractor import (
     clean_extracted_url,
@@ -129,7 +130,11 @@ async def resolve_application_url(
     access_restricted = False
     resolution_error: str | None = None
 
-    if follow_live_redirects:
+    if follow_live_redirects and transport is None and host_limited(probe_target):
+        http_status = 429
+        access_restricted = True
+        resolution_error = 'Host rate-limit cooldown'
+    elif follow_live_redirects:
         try:
             async with httpx.AsyncClient(
                 follow_redirects=True,
@@ -140,6 +145,9 @@ async def resolve_application_url(
             ) as client:
                 resp = await client.get(probe_target)
                 http_status = resp.status_code
+                if http_status == 429 and transport is None:
+                    record_limit(probe_target, resp.headers.get('Retry-After'))
+                    record_limit(str(resp.url), resp.headers.get('Retry-After'))
                 raw_final = str(resp.url)
                 cleaned_final = clean_extracted_url(raw_final) or raw_final
                 redirect_followed = cleaned_final != probe_target

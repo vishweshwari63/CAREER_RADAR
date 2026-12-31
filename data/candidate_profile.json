@@ -27,5 +27,35 @@
         "Bengaluru",
         "Coimbatore"
     ],
-    "preferred_industries": []
+    "preferred_industries": [],
+    "full_name": "Vishweshwari R",
+    "email": "vishweshwarir63@gmail.com",
+    "phone": "+91 6382610623",
+    "college": "Anna University Regional Campus, Madurai",
+    "cgpa": 8.3,
+    "internship_company": "L&T Precision Engineering Systems",
+    "internship_designation": "Full Stack Developer Intern",
+    "internship_start": "2026-02-23",
+    "internship_end": "2026-04-24",
+    "projects": [
+        "JUST US",
+        "WANDERLIT",
+        "CareerRadar",
+        "Boutique E-Commerce Platform",
+        "StyleSphere AI – Multi-Agent Fashion Stylist"
+    ],
+    "skill_details": [],
+    "expected_salary": null,
+    "joining_availability": null,
+    "work_mode": null,
+    "relocation_preference": null,
+    "shift_preference": null,
+    "internship_preference": null,
+    "notice_period": null,
+    "resume_paths": [
+        "C:\\Users\\vishw\\Downloads\\Vishweshwari R – Resume (Full Stack Developer Fresher).pdf"
+    ],
+    "github_url": "https://github.com/vishweshwari63",
+    "linkedin_url": "https://linkedin.com/in/vishweshwari-r",
+    "portfolio_url": null
 }

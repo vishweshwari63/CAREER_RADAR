@@ -7,6 +7,7 @@ from sqlalchemy import Text, and_, case, cast, func, or_, select
 from sqlalchemy.orm import Session, selectinload
 
 from backend.app.core.database import get_db
+from backend.app.linkedin_intel.live_jobs_feed import job_checked_at, job_feed_state, start_job_refresh
 from backend.app.matching.job_classifier import (
     CANDIDATE_ELIGIBILITY_STATES,
     EMPLOYMENT_TYPES,
@@ -61,7 +62,7 @@ def _format_experience_display(job: Job) -> str | None:
     return exp_mentions[0] if exp_mentions else None
 
 
-def serialize_job(job: Job) -> dict:
+def serialize_job(job: Job, *, live_checked_at=None) -> dict:
     snap = compute_job_verification_snapshot(job)
     application_url = snap["resolved_application_url"] or job.application_url
     if not application_url and job.sources:
@@ -147,6 +148,11 @@ def serialize_job(job: Job) -> dict:
         "last_verified_at": job.last_verified_at,
         "created_at": job.created_at,
         "updated_at": job.updated_at,
+        **({"verification_status": "VERIFIED", "application_availability": "DIRECT_APPLICATION_OPEN",
+            "has_valid_application_destination": True, "resolved_application_url": job.application_url,
+            "last_verified_at": live_checked_at,
+            "verification_reason": "Employer listing checked live for matching title and application signals"}
+           if live_checked_at else {}),
     }
 
 
@@ -229,6 +235,9 @@ def _apply_category_view(query, category_view: str):
         return query
     if view == "fresher":
         return query.where(
+            or_(Job.experience_min_months.is_(None), Job.experience_min_months < 12),
+            or_(Job.candidate_eligibility.is_(None), Job.candidate_eligibility != "NOT_ELIGIBLE"),
+            or_(Job.experience_level.is_(None), ~Job.experience_level.in_(["SENIOR", "MID_LEVEL", "LEAD_PRINCIPAL", "JUNIOR_MID"])),
             or_(
                 Job.experience_level.in_(["FRESHER", "ENTRY_LEVEL", "INTERNSHIP"]),
                 Job.employment_type.in_(["TRAINEE", "INTERNSHIP"]),
@@ -320,6 +329,16 @@ def _parse_iso_date(value: str | None) -> datetime | None:
         return None
 
 
+@router.get("/live-status")
+async def live_job_status():
+    return job_feed_state()[0]
+
+
+@router.post("/live-refresh")
+async def refresh_live_jobs(force: bool = False):
+    return start_job_refresh(force)
+
+
 @router.get("")
 def get_jobs(
     search: str | None = None,
@@ -349,6 +368,7 @@ def get_jobs(
     source: str | None = None,
     discovered_from: str | None = None,
     discovered_to: str | None = None,
+    live_only: bool = False,
     include_expired: bool = False,
     is_duplicate: bool | None = None,
 
@@ -371,6 +391,9 @@ def get_jobs(
             selectinload(Job.skills),
         )
     )
+
+    if live_only:
+        query = query.where(Job.record_id.in_(job_feed_state()[1]))
 
     # Deduplication guarantee: never repeatedly display duplicate records by default
     if is_duplicate is None:
@@ -601,7 +624,7 @@ def get_jobs(
         "count": len(jobs),
         "has_next": offset + len(jobs) < total,
         "has_previous": offset > 0,
-        "results": [serialize_job(job) for job in jobs],
+        "results": [serialize_job(job, live_checked_at=job_checked_at(job.record_id) if live_only else None) for job in jobs],
     }
 
 
@@ -740,7 +763,7 @@ def get_fresher_shortlist():
 
 
 @router.get("/{record_id}")
-def get_job(record_id: str, db: Session = Depends(get_db)):
+def get_job(record_id: str, live_only: bool = False, db: Session = Depends(get_db)):
     job = db.scalar(
         select(Job)
         .where(Job.record_id == record_id)
@@ -751,7 +774,7 @@ def get_job(record_id: str, db: Session = Depends(get_db)):
         )
     )
 
-    if not job:
-        raise HTTPException(status_code=404, detail="Job record not found")
+    if not job or (live_only and record_id not in job_feed_state()[1]):
+        raise HTTPException(status_code=404, detail="Current job record not found")
 
-    return serialize_job(job)
+    return serialize_job(job, live_checked_at=job_checked_at(record_id) if live_only else None)

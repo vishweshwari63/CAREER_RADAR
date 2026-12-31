@@ -26,7 +26,6 @@ import api, {
   applyToJob,
   deleteApplication,
   fetchApplications,
-  fetchFresherShortlist,
   saveJobApplication,
   updateApplicationStatus,
 } from './services/api'
@@ -35,7 +34,6 @@ import { VerificationBadge } from './components/VerificationBadge'
 import type {
   ApplicationRecord,
   ApplicationStatus,
-  FresherShortlistItem,
   Job,
   JobFilters,
   JobsResponse,
@@ -131,50 +129,6 @@ function getApplicationKey(job: Job): string {
   return `role:${(job.company || 'company').toLowerCase()}-${job.job_title.toLowerCase()}`
 }
 
-function mapShortlistToJob(item: FresherShortlistItem): Job {
-  const url = item.application_url || item.job_url || ''
-  return {
-    record_id: item.record_id,
-    company_id: item.company_id ?? null,
-    company: item.company,
-    city: item.city ?? null,
-    location: item.city ?? null,
-    job_title: item.job_title,
-    normalized_title: item.job_title.toLowerCase(),
-    description: item.reasons?.join(' • ') || `${item.job_title} at ${item.company}`,
-    opportunity_type: item.opportunity_type,
-    employment_type: item.opportunity_type === 'INTERNSHIP' ? 'INTERNSHIP' : 'FULL_TIME',
-    eligibility_status: item.eligibility_status,
-    candidate_eligibility: item.shortlist_bucket === 'READY_TO_APPLY' ? 'ELIGIBLE' : 'NEEDS_REVIEW',
-    publication_status: item.publication_status,
-    review_status: item.verification_status || 'SHORTLIST_PREVIEW',
-    industry: 'IT and Software',
-    industries: ['IT and Software'],
-    experience_level: item.opportunity_type === 'INTERNSHIP' ? 'INTERNSHIP' : 'FRESHER',
-    technologies: item.technologies || item.skills || [],
-    experience_mentions: item.experience ? [item.experience] : [],
-    experience: item.experience ?? null,
-    is_fresher_eligible: item.shortlist_bucket === 'READY_TO_APPLY',
-    application_url: item.application_url ?? null,
-    job_url: item.job_url ?? null,
-    shortlist_bucket: item.shortlist_bucket,
-    is_shortlist_preview: item.is_shortlist_preview,
-    verification_status: item.verification_status ?? null,
-    ats_platform: item.ats_platform ?? null,
-    reasons: item.reasons || [],
-    graduation_eligibility: item.graduation_eligibility ?? null,
-    quality_issues: [],
-    is_duplicate: false,
-    duplicate_of: null,
-    sources: url
-      ? [{ source_url: url, canonical_url: url, source_type: item.ats_platform || 'Career page' }]
-      : [],
-    skills: item.skills || [],
-    created_at: null,
-    updated_at: null,
-  }
-}
-
 function loadLocalApplications(): Record<string, ApplicationRecord> {
   try {
     const raw = window.localStorage.getItem(LOCAL_APPS_KEY)
@@ -207,7 +161,6 @@ function JobExplorer({
   initialCity = '',
 }: JobExplorerProps) {
   const [jobs, setJobs] = useState<Job[]>([])
-  const [shortlistJobs, setShortlistJobs] = useState<Job[]>([])
   const [filters, setFilters] = useState<JobFilters>(emptyFilters)
   const [applicationsMap, setApplicationsMap] = useState<Record<string, ApplicationRecord>>(
     () => loadLocalApplications(),
@@ -218,7 +171,6 @@ function JobExplorer({
   const [categoryView, setCategoryView] = useState<CategoryView>(
     (initialCategoryView as CategoryView) || 'all',
   )
-  const [includeShortlist, setIncludeShortlist] = useState<boolean>(false)
   const [includeExpired, setIncludeExpired] = useState<boolean>(false)
 
   const [search, setSearch] = useState(initialSearch)
@@ -241,6 +193,11 @@ function JobExplorer({
   const [page, setPage] = useState(0)
   const [total, setTotal] = useState(0)
   const [reloadKey, setReloadKey] = useState(0)
+  useEffect(() => {
+    const refresh = () => setReloadKey(k => k + 1)
+    window.addEventListener('careerradar-live-jobs-updated', refresh)
+    return () => window.removeEventListener('careerradar-live-jobs-updated', refresh)
+  }, [])
 
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -252,14 +209,6 @@ function JobExplorer({
       .then(response => setFilters(prev => ({ ...prev, ...response.data })))
       .catch(() => {
         console.error('Could not load job filter options')
-      })
-
-    fetchFresherShortlist()
-      .then(data => {
-        setShortlistJobs((data.results || []).map(mapShortlistToJob))
-      })
-      .catch(() => {
-        setShortlistJobs([])
       })
 
     fetchApplications()
@@ -289,6 +238,7 @@ function JobExplorer({
       try {
         const response = await api.get<JobsResponse>('/api/jobs', {
           params: {
+            live_only: true,
             category_view: categoryView !== 'all' && categoryView !== 'tracked' ? categoryView : undefined,
             search: search.trim() || undefined,
             company: company.trim() || undefined,
@@ -341,26 +291,10 @@ function JobExplorer({
     [applicationsMap],
   )
 
-  const filteredShortlist = useMemo(() => {
-    if (!includeShortlist && categoryView !== 'tracked') return []
-    const dbIds = new Set(jobs.map(j => j.record_id))
-    return shortlistJobs.filter(j => {
-      if (dbIds.has(j.record_id)) return false
-      if (categoryView === 'tracked') return trackedKeys.has(getApplicationKey(j))
-      if (search.trim()) {
-        const q = search.trim().toLowerCase()
-        if (!`${j.job_title} ${j.company || ''} ${j.description || ''}`.toLowerCase().includes(q)) {
-          return false
-        }
-      }
-      return true
-    })
-  }, [includeShortlist, categoryView, jobs, shortlistJobs, trackedKeys, search])
-
   const displayedJobs = useMemo(() => {
     if (categoryView === 'tracked') {
       const baseDbJobs = jobs.filter(j => trackedKeys.has(getApplicationKey(j)))
-      const presentKeys = new Set([...filteredShortlist, ...baseDbJobs].map(j => getApplicationKey(j)))
+      const presentKeys = new Set(baseDbJobs.map(j => getApplicationKey(j)))
       const orphanTracked: Job[] = Object.values(applicationsMap)
         .filter(app => !presentKeys.has(app.application_key))
         .map(app => ({
@@ -390,18 +324,13 @@ function JobExplorer({
           created_at: app.saved_at ?? null,
           updated_at: app.updated_at ?? null,
         }))
-      return [...filteredShortlist, ...baseDbJobs, ...orphanTracked]
-    }
-    if (page === 0 && includeShortlist) {
-      return [...filteredShortlist, ...jobs]
+      return [...baseDbJobs, ...orphanTracked]
     }
     return jobs
-  }, [categoryView, jobs, trackedKeys, applicationsMap, filteredShortlist, page, includeShortlist])
+  }, [categoryView, jobs, trackedKeys, applicationsMap])
 
   const displayedTotal =
-    categoryView === 'tracked'
-      ? displayedJobs.length
-      : total + (includeShortlist ? filteredShortlist.length : 0)
+    categoryView === 'tracked' ? displayedJobs.length : total
 
   const updateLocalTracker = (
     key: string,
@@ -549,7 +478,7 @@ function JobExplorer({
     setSelectedJob(null)
 
     try {
-      const response = await api.get<Job>(`/api/jobs/${job.record_id}`)
+      const response = await api.get<Job>(`/api/jobs/${job.record_id}`, { params: { live_only: true } })
       setSelectedJob(response.data)
     } catch {
       setError('Could not load job details.')
@@ -565,7 +494,6 @@ function JobExplorer({
 
   const resetFilters = () => {
     setCategoryView('all')
-    setIncludeShortlist(false)
     setIncludeExpired(false)
     setSearch('')
     setCompany('')
@@ -936,30 +864,20 @@ function JobExplorer({
           <div className="filter-toggles-row">
             <span>
               {hasActiveFilters
-                ? 'Filtered across stored vacancies'
-                : 'Showing all non-expired stored vacancies across IT, non-IT, and all experience levels'}
+                ? 'Filtered across live verified vacancies'
+                : 'Showing only real-time verified, non-duplicate active vacancies'}
             </span>
             <label className="shortlist-toggle-label">
               <input
                 type="checkbox"
-                checked={includeShortlist}
-                onChange={event => {
-                  setIncludeShortlist(event.target.checked)
-                  setPage(0)
-                }}
-              />
-              Include 2026 shortlist preview ({shortlistJobs.length})
-            </label>
-            <label className="shortlist-toggle-label">
-              <input
-                type="checkbox"
+                disabled
                 checked={includeExpired}
                 onChange={event => {
                   setIncludeExpired(event.target.checked)
                   setPage(0)
                 }}
               />
-              Include expired listings
+              Expired &amp; duplicate listings excluded
             </label>
           </div>
 

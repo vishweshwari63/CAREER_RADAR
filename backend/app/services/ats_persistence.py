@@ -3,9 +3,11 @@
 from __future__ import annotations
 
 from datetime import datetime, timezone
+from backend.app.matching.posting_dates import save_posted_dates
 import logging
 import re
 import threading
+from urllib.parse import urlsplit
 from typing import Any
 
 from sqlalchemy import select
@@ -109,6 +111,7 @@ def _find_existing_job(
     normalized_title: str,
     candidate_urls: list[str],
     external_id: str | None,
+    location: str | None = None,
 ) -> Job | None:
     canon_set = {c for c in (_canon_url(u) for u in candidate_urls if u) if c}
 
@@ -127,14 +130,6 @@ def _find_existing_job(
                     .options(selectinload(Job.company), selectinload(Job.sources), selectinload(Job.skills))
                     .where(Job.record_id == src.job_id)
                 )
-            if external_id:
-                src_ext = extract_ats_job_id(src.canonical_url or src.source_url)
-                if src_ext and src_ext == str(external_id).strip().lower():
-                    return db.scalar(
-                        select(Job)
-                        .options(selectinload(Job.company), selectinload(Job.sources), selectinload(Job.skills))
-                        .where(Job.record_id == src.job_id)
-                    )
 
     company_jobs = db.scalars(
         select(Job)
@@ -151,9 +146,13 @@ def _find_existing_job(
             return job
         if external_id:
             j_ext = extract_ats_job_id(job.application_url or job.source_url)
-            if j_ext and j_ext == str(external_id).strip().lower():
+            hosts = {urlsplit(u).hostname for u in candidate_urls if u}
+            job_host = urlsplit(job.application_url or job.source_url or "").hostname
+            if job_host and job_host in hosts and j_ext and j_ext == str(external_id).strip().lower():
                 return job
-        if normalized_title and normalize_text(job.normalized_title or job.job_title) == normalized_title:
+        if (normalized_title and location and job.location
+                and normalize_text(location) == normalize_text(job.location)
+                and normalize_text(job.normalized_title or job.job_title) == normalized_title):
             return job
 
     return None
@@ -306,12 +305,13 @@ async def persist_collected_jobs(
     notify_on_updates: bool = False,
     verify_live_urls: bool = False,
     record_scan_history: bool = True,
+    queue_notifications: bool = True,
 ) -> dict[str, Any]:
     """Normalize, verify, deduplicate, and persist collected ATS jobs into PostgreSQL."""
     now = datetime.now(timezone.utc)
     profile = load_candidate_profile()
     next_num = _next_record_id_start(db)
-    effective_recipient = recipient_email or get_notification_recipient()
+    effective_recipient = (recipient_email or get_notification_recipient()) if queue_notifications else None
 
     scan_row: ScanHistory | None = None
     if record_scan_history:
@@ -327,6 +327,7 @@ async def persist_collected_jobs(
         db.commit()
         db.refresh(scan_row)
 
+    pending_dates = {}
     new_jobs_saved = 0
     jobs_updated = 0
     duplicates_skipped = 0
@@ -349,7 +350,7 @@ async def persist_collected_jobs(
                 raw_company = (raw.get("company") or "").strip() or None
                 raw_url = raw.get("application_url") or raw.get("apply_url") or raw.get("job_url")
                 board_url = raw.get("board_url") or raw.get("source_url")
-                platform = raw.get("source_platform") or (detect_ats_platform(url=raw_url or "") if raw_url else None)
+                platform = None if raw.get("source_type") == "CAREER_PAGE" else (raw.get("source_platform") or (detect_ats_platform(url=raw_url or "") if raw_url else None))
                 ext_id = str(raw.get("external_id")).strip() if raw.get("external_id") is not None else None
 
                 if not raw_title:
@@ -433,11 +434,13 @@ async def persist_collected_jobs(
                     normalized_title=norm_title,
                     candidate_urls=dedup_urls,
                     external_id=ext_id,
+                    location=location,
                 )
 
-                source_label = f"ATS_{platform.upper()}" if platform else "ATS"
+                source_label = "CAREER_PAGE" if raw.get("source_type") == "CAREER_PAGE" else (f"ATS_{platform.upper()}" if platform else "ATS")
 
                 if existing is not None:
+                    pending_dates[existing.record_id] = raw.get("posted_date")
                     mat_changed, _ = _apply_safe_updates_to_existing_job(
                         db,
                         existing,
@@ -596,6 +599,7 @@ async def persist_collected_jobs(
 
                 new_jobs_saved += 1
                 saved_record_ids.append(new_job.record_id)
+                pending_dates[new_job.record_id] = raw.get("posted_date")
 
             # Non-destructive reconciliation for vacancies removed from successfully collected ATS boards
             for br in (board_results or []):
@@ -648,6 +652,7 @@ async def persist_collected_jobs(
             scan_row.completed_at = datetime.now(timezone.utc)
 
         db.commit()
+        save_posted_dates(pending_dates)
     except Exception:
         db.rollback()
         if scan_row is not None and scan_row.id is not None:

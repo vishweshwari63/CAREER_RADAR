@@ -45,6 +45,11 @@ export default function OpportunitiesExplorer() {
   const [sortBy, setSortBy] = useState('newest')
   const [page, setPage] = useState(0)
   const [reloadKey, setReloadKey] = useState(0)
+  useEffect(() => {
+    const refresh = () => setReloadKey(k => k + 1)
+    window.addEventListener('careerradar-live-jobs-updated', refresh)
+    return () => window.removeEventListener('careerradar-live-jobs-updated', refresh)
+  }, [])
 
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -55,7 +60,7 @@ export default function OpportunitiesExplorer() {
     let cancelled = false
 
     api
-      .get<DashboardStats>('/api/dashboard/stats')
+      .get<DashboardStats>('/api/dashboard/stats', { params: { live_only: true } })
       .then(response => {
         if (!cancelled) {
           setStats(response.data)
@@ -80,6 +85,7 @@ export default function OpportunitiesExplorer() {
       try {
         const response = await api.get<JobsResponse>('/api/jobs', {
           params: {
+            live_only: true,
             opportunity_type: opportunityType || undefined,
             eligibility_status: eligibility || undefined,
             search: search.trim() || undefined,
@@ -116,7 +122,7 @@ export default function OpportunitiesExplorer() {
     setSelectedJob(null)
 
     try {
-      const response = await api.get<Job>(`/api/jobs/${recordId}`)
+      const response = await api.get<Job>(`/api/jobs/${recordId}`, { params: { live_only: true } })
       setSelectedJob(response.data)
     } catch {
       setError('Could not load opportunity details.')

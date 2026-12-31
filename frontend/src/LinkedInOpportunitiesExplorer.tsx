@@ -25,6 +25,9 @@ import {
 import {
   applyLinkedInOpportunity,
   fetchGmailOAuthStatus,
+  fetchLinkedInLiveStatus,
+  refreshLinkedInLive,
+  type LinkedInLiveStatus,
   fetchLinkedInOpportunities,
   parseJobAlertEmail,
   saveLinkedInOpportunity,
@@ -62,6 +65,8 @@ function getValidUrl(url?: string | null): string | null {
 }
 
 export default function LinkedInOpportunitiesExplorer() {
+  const [liveStatus, setLiveStatus] = useState<LinkedInLiveStatus | null>(null)
+  const [liveError, setLiveError] = useState('')
   const [items, setItems] = useState<LinkedInOpportunity[]>([])
   const [tableReady, setTableReady] = useState(true)
   const [migrationHint, setMigrationHint] = useState('')
@@ -100,6 +105,7 @@ export default function LinkedInOpportunitiesExplorer() {
       const [oppRes, gmailRes] = await Promise.all([
         fetchLinkedInOpportunities({
           tab: activeTab,
+          live_only: true,
           search: search.trim() || undefined,
           limit: 50,
           offset: 0,
@@ -120,12 +126,38 @@ export default function LinkedInOpportunitiesExplorer() {
     }
   }, [activeTab, search])
 
+  const refreshLive = useCallback(async (force = false) => {
+    try {
+      const status = await refreshLinkedInLive(force)
+      setLiveError('')
+      setLiveStatus(status)
+    } catch {
+      setLiveStatus(null)
+      setLiveError('Live verification is unavailable. No unverified listings are shown.')
+    }
+  }, [])
+
   useEffect(() => {
-    const timer = setTimeout(() => {
-      loadData()
-    }, 200)
+    const initial = setTimeout(() => void refreshLive(), 0)
+    const timer = setInterval(() => void refreshLive(), 300000)
+    return () => { clearTimeout(initial); clearInterval(timer) }
+  }, [refreshLive])
+
+  useEffect(() => {
+    if (!liveStatus?.refreshing) return
+    const timer = setInterval(() => {
+      fetchLinkedInLiveStatus().then(setLiveStatus).catch(() => {
+        setLiveStatus(null)
+        setLiveError('Live verification status could not be retrieved.')
+      })
+    }, 3000)
+    return () => clearInterval(timer)
+  }, [liveStatus?.refreshing])
+
+  useEffect(() => {
+    const timer = setTimeout(() => void loadData(), 200)
     return () => clearTimeout(timer)
-  }, [loadData])
+  }, [loadData, liveStatus?.checked_at, liveStatus?.fresh])
 
   const handleSubmitPost = async (event: React.FormEvent) => {
     event.preventDefault()
@@ -238,8 +270,6 @@ export default function LinkedInOpportunitiesExplorer() {
     { id: 'new', label: 'New opportunities', count: tabCounts.new },
     { id: 'fresher', label: 'Fresher jobs', count: tabCounts.fresher },
     { id: 'internship', label: 'Internships', count: tabCounts.internship },
-    { id: 'needs_verification', label: 'Needs verification', count: tabCounts.needs_verification },
-    { id: 'expired', label: 'Expired', count: tabCounts.expired },
     { id: 'saved', label: 'Saved', count: tabCounts.saved },
     { id: 'applied', label: 'Applied', count: tabCounts.applied },
     { id: 'all', label: 'All', count: tabCounts.all },
@@ -289,6 +319,14 @@ export default function LinkedInOpportunitiesExplorer() {
           </button>
         </div>
       </motion.div>
+
+      <div className="explorer-banner" role="status">
+        <span>{liveError || (liveStatus?.refreshing ? 'Checking current employer listings…' :
+          liveStatus?.error ? 'Live checks failed. No unverified listings are shown.' :
+          liveStatus?.fresh && liveStatus.checked_at ? `Live employer checks completed ${new Date(liveStatus.checked_at).toLocaleString()}. Duplicates hidden.` :
+          'Waiting for live employer verification. Unverified listings are hidden.')}</span>
+        <button type="button" disabled={!!liveStatus?.refreshing} onClick={() => void refreshLive(true)}>Refresh live</button>
+      </div>
 
       {!tableReady && (
         <div className="explorer-error">
@@ -453,11 +491,11 @@ export default function LinkedInOpportunitiesExplorer() {
           <RefreshCw className="spin" size={24} />
           <p>Loading LinkedIn opportunities...</p>
         </div>
-      ) : items.length === 0 ? (
+      ) : !liveStatus?.fresh || liveError || items.length === 0 ? (
         <div className="explorer-state">
           <BriefcaseBusiness size={34} />
           <h3>No LinkedIn opportunities in this view</h3>
-          <p>Submit a LinkedIn post, parse a job-alert email, or run Gmail alert sync to populate this feed.</p>
+          <p>Only listings with a recent successful employer-page check appear here. Add an authorized alert or post, then refresh live.</p>
         </div>
       ) : (
         <div className="job-card-list">
@@ -590,6 +628,7 @@ export default function LinkedInOpportunitiesExplorer() {
                         <Clock3 size={15} /> Employer unverified
                       </>
                     )}
+                    {opp.live_checked_at && ` · Checked ${new Date(opp.live_checked_at).toLocaleTimeString()}`}
                     {opp.deadline ? ` · Deadline: ${opp.deadline}` : ''}
                   </div>
 

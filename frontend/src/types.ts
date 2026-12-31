@@ -312,6 +312,7 @@ export interface CompanyDetails extends Company {
 }
 
 export interface LinkedInOpportunity {
+  live_checked_at?: string | null
   id: number
   opportunity_uid: string
   collection_source: string

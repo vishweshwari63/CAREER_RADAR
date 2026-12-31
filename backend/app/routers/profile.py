@@ -65,7 +65,7 @@ def update_profile(
     recompute: bool = True,
     db: Session = Depends(get_db),
 ):
-    saved = save_candidate_profile(payload.model_dump())
+    saved = save_candidate_profile({**load_candidate_profile(), **payload.model_dump()})
     recomputed_count = recompute_all_job_eligibility(db, saved) if recompute else 0
     return {
         "profile": saved,

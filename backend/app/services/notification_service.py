@@ -254,6 +254,7 @@ async def send_gmail_message(
     raw_b64_message: str,
     access_token_override: str | None = None,
     transport: httpx.AsyncBaseTransport | None = None,
+    thread_id: str | None = None,
 ) -> dict[str, Any]:
     """Send a base64url MIME payload using the authorized Gmail REST API."""
     if access_token_override:
@@ -281,7 +282,7 @@ async def send_gmail_message(
                 "Authorization": f"Bearer {access_token}",
                 "Content-Type": "application/json",
             },
-            json={"raw": raw_b64_message},
+            json={"raw": raw_b64_message, **({"threadId": thread_id} if thread_id else {})},
         )
         if response.status_code in (401, 403):
             raise PermissionError(f"Gmail API send authorization rejected (HTTP {response.status_code})")

@@ -85,6 +85,7 @@ export async function deleteApplication(id: number): Promise<{ deleted: boolean;
 
 export async function fetchLinkedInOpportunities(params: {
   tab?: string
+  live_only?: boolean
   search?: string
   limit?: number
   offset?: number
@@ -92,6 +93,23 @@ export async function fetchLinkedInOpportunities(params: {
   const response = await api.get<LinkedInOpportunitiesResponse>('/api/linkedin-opportunities', {
     params,
   })
+  return response.data
+}
+
+export interface LinkedInLiveStatus {
+  fresh: boolean
+  refreshing: boolean
+  checked_at: string | null
+  error: boolean
+}
+
+export async function refreshLinkedInLive(force = false): Promise<LinkedInLiveStatus> {
+  const response = await api.post<LinkedInLiveStatus>('/api/linkedin-opportunities/live-refresh', null, { params: { force } })
+  return response.data
+}
+
+export async function fetchLinkedInLiveStatus(): Promise<LinkedInLiveStatus> {
+  const response = await api.get<LinkedInLiveStatus>('/api/linkedin-opportunities/live-status')
   return response.data
 }
 

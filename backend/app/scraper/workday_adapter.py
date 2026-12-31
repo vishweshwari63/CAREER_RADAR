@@ -119,7 +119,9 @@ class WorkdayAdapter:
                 json=payload
             )
 
-            if response.status_code in (429, 503) and attempt < self.MAX_RATE_LIMIT_RETRIES:
+            if response.status_code == 429:
+                response.raise_for_status()
+            if response.status_code == 503 and attempt < self.MAX_RATE_LIMIT_RETRIES:
                 retry_after = response.headers.get("Retry-After")
                 try:
                     delay = float(retry_after) if retry_after else 1.5 * (attempt + 1)
